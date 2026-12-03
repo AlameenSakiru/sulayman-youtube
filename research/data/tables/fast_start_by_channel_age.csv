@@ -1,0 +1,5 @@
+channel_age_days,channels,with_1000_subs,pct_1000_subs,ci95_subs,with_250k_total_views,pct_250k_views,median_total_views,median_subs
+0-14,20,1,5.0,1-24,0,0.0,269.0,2.0
+15-30,60,4,7.0,3-16,6,10.0,2021.0,8.0
+31-61,106,16,15.0,10-23,16,15.0,8249.5,37.0
+62-92,44,6,14.0,6-27,10,23.0,15810.0,42.0

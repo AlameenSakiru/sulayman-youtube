@@ -51,10 +51,10 @@ def pick_channels(per_niche, per_base, only):
     rng = random.Random(20261203)
     chosen = []
     for niche in sorted(by_niche):
+        ids = sorted(by_niche[niche])
+        rng.shuffle(ids)   # shuffle before filtering so a later, deeper run extends the same random order
         if only and niche not in only:
             continue
-        ids = sorted(by_niche[niche])
-        rng.shuffle(ids)
         k = per_base if niche in BASELINE else per_niche
         for cid in ids[:k]:
             chosen.append((cid, niche, sorted(kws[cid]), sum(niche_count[cid].values())))
@@ -138,6 +138,7 @@ def parse_about(html):
     out["total_views"] = "" if tv is None else tv
     out["country"] = a.get("country") or ""
     out["video_count_exact"] = parse_count(a.get("videoCountText") or "")
+    out["subscribers_text"] = a.get("subscriberCountText") or ""
     return out
 
 
@@ -195,6 +196,10 @@ def main():
             about = {}
         if about.get("video_count_exact") is not None:
             ch["total_videos"] = about["video_count_exact"]
+        if ch["subscribers"] is None and about.get("subscribers_text"):
+            # some /videos responses arrive without the header line; /about carries the same count
+            ch["subscribers_text"] = about["subscribers_text"]
+            ch["subscribers"] = parse_count(about["subscribers_text"])
         vids = ch.pop("videos")
         views = [v["views"] for v in vids if v["views"] is not None]
         ages = [(v["age_days_mid"], v["age_text"]) for v in vids if v["age_days_mid"] is not None]
