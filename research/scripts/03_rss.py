@@ -1,5 +1,5 @@
-"""Step 2c. For channels that look young (first listed video under ~3 months old and a
-complete video list), read the public RSS feed once to get EXACT upload dates and exact
+"""Step 2c. For channels that are new (joined 92 days ago or less) or look restarted
+(complete video list whose first video is under ~3 months old), read the public RSS feed once to get EXACT upload dates and exact
 view counts of the latest 15 uploads. Resumable. Stops on a bot check."""
 import csv
 import datetime
@@ -24,7 +24,12 @@ def main():
             oldest = float(r["oldest_listed_age_days"]) if r["oldest_listed_age_days"] else None
         except ValueError:
             continue
-        if n >= 1 and n < 28 and oldest is not None and oldest <= 110:
+        try:
+            joined = float(r["days_since_joined"])
+        except ValueError:
+            joined = 1e9
+        # new by "Joined" date, or an older account whose whole listing is under ~3 months old
+        if n >= 1 and (joined <= 92 or (n < 28 and oldest is not None and oldest <= 110)):
             cand.append(r["channel_id"])
     done = set()
     if os.path.exists(OUT):
