@@ -37,6 +37,8 @@ R5 = {
     "inventions and everyday technology": r"how .{0,40}\bworks?\b|how it.s made|invent\w*|technolog\w*|\btech\b|engineer\w*|machines?|computers?|gadgets?|devices?|electric\w*|engines?|mechanical|transistors?|microchips?|radios?|telephones?|television|internet|clocks?|typewriters?|vacuum tubes?|batter(?:y|ies)|refrigerat\w*|light ?bulbs?",
 }
 SLEEP = "sleep history"
+WHOLE = r"entire (?:history|story)|complete history|full (?:history|story)|whole story|(?:explained|history|story).{0,25}in (?:under )?\d+ minutes|in \d+ minutes"
+WHOLE_NAME = "FORMAT: 'the whole history of X in N minutes' (any subject)"
 REAL = B.REAL + r"|alan watts|jordan peterson|dolores cannon|joe dispenza|denzel|jim rohn|bob proctor|sadhguru|eckhart tolle|mel robbins|huberman|gabor mat|[|\-–—]\s*carl jung\s*$|warren buffett|morgan freeman"
 P, E, W = "physics and space explainers", "everyday life in the past", "Cold War and military machines"
 OLD = [P, E, W, "one US state (for comparison)", "machines and industry (for comparison)"]
@@ -81,15 +83,23 @@ def main():
     ch["flag_flood"] = (ch.per_week >= 7) | ((ch.total_videos >= 60) & (ch.days_since_joined <= 92))
     ch["clean"] = ~(ch.flag_copied | ch.flag_real_name | ch.flag_claims | ch.flag_flood)
 
+    # a cross-topic FORMAT, rated alongside the directions: channels where 40%+ of titles promise a whole story in a stated time
+    whole = lvc.title.str.contains(WHOLE, case=False, regex=True).groupby(lvc.channel_id).mean()
+    ch["whole_share"] = ch.channel_id.map(whole).fillna(0)
+    ch["whole_format"] = (ch.whole_share >= 0.4) & (ch.n_titles >= 3) & ~ch.is_sleep
+
     recent = lvc[(lvc.age_days_floor <= 92) & (lvc.age_days_floor >= 3)].merge(ch[["channel_id", "subscribers"]], on="channel_id")
     recent = recent[recent.subscribers < 20000]
     rows = []
-    for d in dirs:
-        g = ch[ch.direction == d]
+    wid = set(ch[ch.whole_format].channel_id)
+    for d in dirs + [WHOLE_NAME]:
+        g = ch[ch.direction == d] if d != WHOLE_NAME else ch[ch.whole_format]
         if not len(g):
             continue
         s = D.summary(g, d)
-        n, vg, rv = g[g.new], lvc[lvc.direction == d], recent[recent.direction == d]
+        n = g[g.new]
+        vg = lvc[lvc.direction == d] if d != WHOLE_NAME else lvc[lvc.channel_id.isin(wid)]
+        rv = recent[recent.direction == d] if d != WHOLE_NAME else recent[recent.channel_id.isin(wid)]
         nt = n[n.total_views >= 50000]
         y45, y30, y21 = g[g.days_since_joined <= 45], g[g.days_since_joined <= 30], g[g.days_since_joined <= 21]
         f14 = g[(g.n < 15) & (g["first"] <= 14.99)]
