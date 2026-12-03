@@ -133,7 +133,7 @@ def parse_about(html):
     if m:
         dt = datetime.date(int(m.group(3)), MONTHS[m.group(1)], int(m.group(2)))
         out["joined_date"] = dt.isoformat()
-        out["days_since_joined"] = (datetime.datetime.utcnow().date() - dt).days
+        out["days_since_joined"] = (datetime.datetime.now(datetime.timezone.utc).date() - dt).days
     tv = parse_count(a.get("viewCountText") or "")
     out["total_views"] = "" if tv is None else tv
     out["country"] = a.get("country") or ""
@@ -156,8 +156,8 @@ def read_page(url, parser):
             if re.search(r"unusual traffic|recaptcha/api|not a robot", html, re.I):
                 raise BotCheck("bot-check page for " + url)
         if attempt == 1:
-            print("empty response, waiting 45s then one re-read:", url, flush=True)
-            time.sleep(45)
+            print("empty response, waiting 30s then one re-read:", url, flush=True)
+            time.sleep(30)
     return None
 
 
@@ -219,7 +219,7 @@ def main():
             "median_views_listed": statistics.median(views) if views else "",
             "max_views_listed": max(views) if views else "",
             "description": ch["description"],
-            "fetched_at": datetime.datetime.utcnow().isoformat(timespec="seconds")})
+            "fetched_at": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S")})
         for idx, v in enumerate(vids, 1):
             wvid.writerow({"channel_id": cid, "idx": idx, **v})
         fch.flush()
