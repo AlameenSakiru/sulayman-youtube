@@ -1,0 +1,33 @@
+## Step 8. Policy and safety check
+
+**How this was gathered, and its limit.** YouTube's help pages (`support.google.com`), its blog and the news sites are blocked by this session's network policy. Everything below comes from web-search extracts of those pages; quoted text is what the search tool returned and is probably verbatim, but I could not check it against the live pages or see their "last updated" dates. Please confirm the two items marked **CHECK** yourself before relying on them. Full notes with every link: `data/notes/step8_policy_research_raw.md`.
+
+### The rules that matter for an AI-voiced documentary channel
+
+**1. Entry thresholds, and a reported change on 1 February 2027 (CHECK).**
+- Today: 1,000 subscribers plus 4,000 qualified public watch hours in 12 months (long videos only; Shorts, unlisted, deleted and ad-campaign views do not count). The lower tier (500 subscribers, 3 uploads in 90 days, 3,000 hours) gives fan funding only, no ad revenue. [YPP overview](https://support.google.com/youtube/answer/72851?hl=en)
+- Reported, announced August 2026: "Starting Feb. 1, 2027, YPP entry thresholds for new creators are changing to 8,000 qualified watch hours in the last 365 days ... in addition to still needing 1k subscribers." [Help page](https://support.google.com/youtube/answer/12843009?hl=en), [Search Engine Journal](https://www.searchenginejournal.com/youtube-updates-partner-program-terms-shorts-payout-rules/585331/). Whether an application submitted before 1 February but reviewed after is judged on 4,000 or 8,000 hours is not confirmed.
+- Review usually takes about a month and looks at the channel as a whole: main theme, most-viewed and newest videos, titles, thumbnails, descriptions and the About section. [Monetization policies](https://support.google.com/youtube/answer/1311392?hl=en)
+
+**2. Inauthentic content (renamed from "repetitious content" in July 2025; split into three named categories in July 2026).**
+- *Generic or repetitive content:* "AI-generated content made with generic or unoriginal templates, giving the impression of mass production, without adding the creator's original, authentic insights or perspective"; also image slideshows or scrolling text with little narrative, and near-identical videos.
+- *Unsatisfying or off-putting content* (**this is a real category since July 2026**): content that "relies heavily on emotionally manipulative formulas, mimics existing formats or stories to a degree that the videos feel interchangeable, or appears designed to shock or surprise viewers for the sole purpose of getting views", plus "deceptive or misleading imagery or narratives".
+- *AI personas on sensitive topics:* an AI "expert" giving health, legal, financial or political advice.
+- Allowed: "a unique, well-researched, or creative narrative"; using AI "to edit your video scripts or generate a unique background visual". YouTube's stated position: "channels that use AI in their content remain eligible for monetization."
+- Enforcement is at channel level, with no published threshold. [Tubefilter, July 2026](https://www.tubefilter.com/2026/07/13/youtube-inauthentic-content-monetization-policy-update/), [TechCrunch](https://techcrunch.com/2026/07/20/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos/)
+
+**3. Reused content.** "Reused content refers to channels that repurpose content that's already on YouTube or another online source without adding significant original commentary, substantive modifications, or educational or entertainment value." It "is separate from YouTube's Copyright enforcement ... it's not based on copyright, permission, or fair use." So public-domain or stock footage does not by itself make a video safe; the script, structure and edit must be your own. Narrating someone else's article over footage fails.
+
+**4. AI disclosure.** You must tick the "AI use" box for content that "Makes a real person appear to say or do something they didn't do. Alters footage of a real event or place. Generates a realistic scene that didn't actually occur." Not required for scripts, outlines, thumbnails or titles made with AI help. The page does not mention a stock text-to-speech narrator; reading the lists together, a generic AI voice reading your own script is not a listed trigger, but **a photorealistic AI picture of a real ship, town, mine or event is** (this reading is my inference, **CHECK**). Since May 2026 YouTube also applies the label automatically when it detects photorealistic AI. A label alone does "not affect how our videos are recommended or whether they can earn money." [Disclosure page](https://support.google.com/youtube/answer/14328491?hl=en)
+
+**5. Enforcement record (why this is not theoretical).**
+- January 2026: 16 to 18 large AI channels terminated or wiped (about 4.7 billion views combined, per Kapwing/Tubefilter). [Tubefilter](https://www.tubefilter.com/2026/01/29/youtube-ai-slop-channel-crackdown-bans/)
+- February 2025: "True Crime Case Files", AI-invented murders presented as real, terminated.
+- June 2026: reports of human-made faceless channels caught as collateral damage. [Hollywood Reporter](https://www.hollywoodreporter.com/business/digital/faceless-creators-youtube-ai-damage-1236617586/)
+- November 2026: creators reported a demonetization wave (creator posts only, no YouTube statement); one creator using an AI voice was demonetized for "unsatisfying or off-putting content" after uploading 13 similar long videos in a week, then reinstated.
+
+**6. Advertiser-friendly rules for historical tragedy.** Educational or historical content with non-graphic treatment of deaths can earn full ads; graphic bodies, visible suffering and graphic thumbnails get limited or no ads. Shipwrecks, mine accidents and old disasters are fine when told non-graphically.
+
+**7. Titles and thumbnails.** A title or thumbnail must not promise something the video does not deliver; AI thumbnails showing things that are not in the video fall under the misleading-metadata policy, which has been used for terminations.
+
+**8. Pictures and footage.** US federal government works (NASA, NOAA, USGS, Library of Congress, National Archives, Navy) are generally public domain only when made by federal employees; contractor and third-party items inside those archives are not, and each archive says the checking is your job. Wikimedia Commons needs author and licence credit (prefer public domain, CC0 or CC BY over BY-SA). Pexels and Pixabay allow commercial use without credit. The Internet Archive "does not make guarantees as to the copyright status of items". False Content ID claims on public-domain footage are a known problem, so keep proof of source.
