@@ -8,7 +8,9 @@ Stops immediately on a bot check."""
 import csv
 import datetime
 import os
+import re
 import sys
+import time
 import urllib.parse
 
 sys.path.insert(0, os.path.dirname(__file__))
@@ -46,20 +48,28 @@ def main():
                 continue
             url = ("https://www.youtube.com/results?search_query="
                    + urllib.parse.quote_plus(kw["keyword"]) + "&hl=en&gl=US&sp=" + sp)
-            try:
-                html, code = fetch(url)
-            except BotCheck as e:
-                print("BOT CHECK - stopping:", e, flush=True)
-                return 2
+            vids = None
+            for attempt in (1, 2):
+                try:
+                    html, code = fetch(url)
+                except BotCheck as e:
+                    print("BOT CHECK - stopping:", e, flush=True)
+                    return 2
+                d = initial_data(html) if html else None
+                if html and re.search(r"unusual traffic|recaptcha/api|not a robot", html, re.I) and d is None:
+                    print("BOT CHECK page - stopping", url, flush=True)
+                    return 2
+                vids = walk(d, "videoRenderer", []) if d else []
+                if vids:
+                    break
+                # an occasional response arrives without results; wait and re-read once
+                if attempt == 1:
+                    print("empty response, waiting 45s then one re-read:", kw["keyword"], variant, flush=True)
+                    time.sleep(45)
             now = datetime.datetime.utcnow().isoformat(timespec="seconds")
-            if not html:
-                print("fail", code, url, flush=True)
-                continue
-            d = initial_data(html)
             if d is None:
-                print("BOT CHECK? no ytInitialData - stopping", url, flush=True)
+                print("no page data twice in a row - stopping to be safe", url, flush=True)
                 return 2
-            vids = walk(d, "videoRenderer", [])
             n = 0
             for rank, v in enumerate(vids, 1):
                 owner = (v.get("ownerText") or {}).get("runs") or [{}]

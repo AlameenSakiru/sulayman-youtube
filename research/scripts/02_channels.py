@@ -12,6 +12,7 @@ import random
 import re
 import statistics
 import sys
+import time
 from collections import Counter, defaultdict
 
 sys.path.insert(0, os.path.dirname(__file__))
@@ -140,6 +141,26 @@ def parse_about(html):
     return out
 
 
+def read_page(url, parser):
+    """Fetch + parse one public page. An occasional response arrives without the
+    data block; wait 45 s and re-read once. Explicit bot-check pages raise BotCheck."""
+    for attempt in (1, 2):
+        html, code = fetch(url, pause=(1.8, 3.0))
+        if html is None:
+            if code == 404:
+                return "gone"
+        else:
+            parsed = parser(html)
+            if parsed is not None:
+                return parsed
+            if re.search(r"unusual traffic|recaptcha/api|not a robot", html, re.I):
+                raise BotCheck("bot-check page for " + url)
+        if attempt == 1:
+            print("empty response, waiting 45s then one re-read:", url, flush=True)
+            time.sleep(45)
+    return None
+
+
 def main():
     per_niche = int(sys.argv[1]) if len(sys.argv) > 1 else 30
     per_base = int(sys.argv[2]) if len(sys.argv) > 2 else 15
@@ -158,29 +179,20 @@ def main():
     todo = [c for c in chosen if c[0] not in done]
     print(f"chosen {len(chosen)}, already done {len(chosen) - len(todo)}, to fetch {len(todo)}", flush=True)
     for i, (cid, niche, kws, hits) in enumerate(todo, 1):
-        url = f"https://www.youtube.com/channel/{cid}/videos?hl=en&gl=US"
         try:
-            html, code = fetch(url, pause=(1.8, 3.0))
+            ch = read_page(f"https://www.youtube.com/channel/{cid}/videos?hl=en&gl=US", parse_channel)
+            about = read_page(f"https://www.youtube.com/channel/{cid}/about?hl=en&gl=US", parse_about)
         except BotCheck as e:
             print("BOT CHECK - stopping:", e, flush=True)
             return 2
-        if not html:
-            print("fail", code, cid, flush=True)
+        if ch == "gone":
+            print("unavailable", cid, flush=True)
             continue
-        ch = parse_channel(html)
-        if ch is None:
-            print("BOT CHECK? no ytInitialData - stopping", cid, flush=True)
+        if ch is None or about is None:
+            print("no page data twice in a row - stopping to be safe", cid, flush=True)
             return 2
-        try:
-            ahtml, _ = fetch(f"https://www.youtube.com/channel/{cid}/about?hl=en&gl=US",
-                             pause=(1.8, 3.0))
-        except BotCheck as e:
-            print("BOT CHECK - stopping:", e, flush=True)
-            return 2
-        about = parse_about(ahtml) if ahtml else {}
-        if about is None:
-            print("BOT CHECK? no ytInitialData on about - stopping", cid, flush=True)
-            return 2
+        if about == "gone":
+            about = {}
         if about.get("video_count_exact") is not None:
             ch["total_videos"] = about["video_count_exact"]
         vids = ch.pop("videos")
