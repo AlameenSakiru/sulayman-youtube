@@ -156,7 +156,7 @@ I avoided names that imitate channels in the sample ("The Entire War", "The Oper
 1. **The Cold War From Start to Finish: 1945 to 1991** (the channel's anchor video)
 2. **How the Berlin Airlift Fed a City by Air** (June 1948 to September 1949)
 3. **Inside the SR-71 Blackbird: The Jet Built to Outrun Missiles** (first flew 1964; cruised above Mach 3)
-4. **The Cuban Missile Crisis Explained Day by Day** (thirteen days in October 1962; it ended without fighting)
+4. **How the Cuban Missile Crisis Was Defused: Thirteen Days in October 1962** (it ended without fighting)
 5. **Inside a Typhoon-Class Submarine: The Largest Submarine Ever Built** (Soviet, 1980s; no title in my data mentions it)
 6. **What America Found Inside the MiG-25 After a Soviet Pilot Defected** (Viktor Belenko landed in Japan in September 1976)
 7. **The Space Race, From Sputnik to the Handshake in Orbit** (Sputnik 1957 to Apollo-Soyuz 1975)

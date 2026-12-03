@@ -2,11 +2,22 @@
 
 Handover document, written 3 December 2026. It is self-contained: someone who has seen none of the earlier conversation can work from it. All numbers were measured from YouTube's public pages on 3 December 2026 unless marked as an estimate, an assumption or general knowledge.
 
+## Start here: research the niche yourself before producing anything
+
+This brief tells you what was decided and why. It does not replace knowing the niche. Before writing a script, a title or a plan, do your own research and report back to the owner.
+
+1. **Read this whole brief first.** Sections 3, 5 and 6 are rules, not suggestions.
+2. **Study the niche as it is today.** The numbers here are a snapshot from 3 December 2026 and this niche moves fast (56% of its channels were under three months old). Look at what small channels in it are publishing now, which recent videos passed 10,000 views, and whether new copied formats have appeared. Use whatever you have: the YouTube Data API if a key is available, web search, or public search and channel pages read slowly (section 14 has the limits).
+3. **Study the benchmark channels in section 9** for how they open a video, how they pace it, what their thumbnails show and how they describe their sources. The aim is to understand why they work, not to reproduce them.
+4. **Learn the subject.** Build a working timeline of the Cold War and the Second World War and a list of the major machines, crises and campaigns, with reliable sources for each. Scripts will be judged on accuracy.
+5. **Read YouTube's current rules on their official pages:** the monetization policies (inauthentic content, reused content), the advertiser-friendly guidelines and the AI disclosure rules. Section 6 was written from search extracts, not the live pages. Settle the three open items in section 11.
+6. **Then report to the owner:** what you confirmed, what has changed since this brief was written, and anything that contradicts it, with the evidence. If your research disagrees with this brief, say so; do not quietly follow either one.
+
 ## 1. What we are building
 
 **A faceless YouTube channel that explains wars and military machines from start to finish.** Each video tells one complete story (a war, a crisis, a campaign or a machine) in 18 to 24 minutes, with an AI voice over maps, archive film and photographs. The channel leans toward the Cold War (1945 to 1991) and also covers the Second World War.
 
-**Working name:** Steel and Strategy. The handle @SteelAndStrategy returned "no channel page" on 3 December 2026. Another channel could still be using the same display name. Backups whose handles were also free: The Whole Campaign, Flight Deck History.
+**Working name:** Steel and Strategy. The handle @SteelAndStrategy returned "no channel page" on 3 December 2026. Another channel could still be using the same display name. Backups whose handles were also free: The Whole Campaign, Flight Deck History. Before committing, search the name on YouTube and check it is not someone's trademark.
 
 ## 2. What the channel is working toward
 
@@ -30,7 +41,7 @@ Aim for 14 days; plan money and effort for four to eight weeks. Most new channel
 ## 3. The owner's fixed choices
 
 - **Audience:** United States, Canada, United Kingdom, Australia.
-- **Production:** AI voice with AI or stock visuals. No face, no filming.
+- **Production:** AI voice with AI or stock visuals. No face, no filming. For this channel, AI visuals are for maps, diagrams and clearly illustrative art only; anything meant to look like a photograph or film of a real event must be real archive material (section 6).
 - **Pace:** one video every two to three days.
 - **Subjects to avoid:** true crime; finance and AI tools; disasters and tragedy.
 - **Cannot accept:** a meaningful risk that YouTube refuses monetization.
@@ -71,7 +82,7 @@ Five rounds of research measured 3,240 channels across 13 directions. Each direc
 
 1. **Promise one complete story, in your own words.**
 2. **"Inside the…" for machines:** 18.9%.
-3. **The other side's view** ("What Soviet pilots thought of…"): 18%, and only with a real source.
+3. **The other side's view** (how the opposing side saw a weapon, a battle or a decision): 18%, and only when a real memoir, interview or declassified report supports it. Without a source, do not make the video.
 4. **Do not open with "Why":** 5.8%.
 5. **Skip "Every…" roundups (3.4%) and top-10 rankings (4.9%).**
 6. **Never use the formula "The ENTIRE History of X in N Minutes".** 118 channels are built on it, 65 of them under three months old, and 25% of their titles are copies. It is a cloned template.
@@ -92,6 +103,11 @@ Approval could not be measured from outside. These rules come from YouTube's mon
 - **Use real archive film and photographs with a credit, and maps.** Keep a record of where each item came from.
 - **Vary structure between videos.** A day-by-day crisis, a machine tour and a 40-year overview should not share the same outline.
 - **Publish three to four videos a week.**
+- **Fact-check every script before recording.** Check each date, number, name and quotation against at least two reliable sources. AI-drafted scripts contain errors, and a history channel is judged on accuracy. (Good practice; not measured.)
+- **Put the sources and picture credits in every video description.** YouTube's review looks at the channel as a whole: its theme, most-viewed and newest videos, titles, thumbnails, descriptions and About section. Visible sourcing is the clearest evidence that each video is original work.
+- **Write an About section that says what the channel covers and how the videos are made** (researched scripts, archive material, maps).
+- **Tick the AI disclosure box whenever a video contains a realistic AI-generated scene.**
+- **Use licensed music only** (for example YouTube's own audio library), and keep the licence.
 
 **Do not:**
 - **Reuse a script outline with the nouns swapped.**
@@ -99,6 +115,10 @@ Approval could not be measured from outside. These rules come from YouTube's mon
 - **Present AI images as photographs of real events.** That also triggers the AI disclosure requirement.
 - **Flood.** 15% of channels in this niche upload seven or more videos a week; that is the mass-production pattern.
 - **Use thumbnails or titles that promise something the video does not show.**
+- **Use graphic images, or Nazi and other extremist symbols, in thumbnails.** They bring ad limits. (General knowledge of the advertiser-friendly rules; check the current page.)
+- **Buy views or subscribers, or trade subscriptions.** Fake engagement is a policy violation and can end the channel. (General knowledge; check the current page.)
+- **Copy or closely paraphrase another channel's script, or narrate someone else's article.** That is the definition of reused content.
+- **Delete or unlist videos that have earned watch hours.** Hours on deleted and unlisted videos stop counting toward the threshold. Shorts do not count toward it either.
 
 **Pictures and footage (general knowledge; check each item):** works made by United States federal employees (National Archives, Navy, NASA) are generally public domain; contractor and third-party items inside those archives are not. Soviet and other foreign footage is not automatically free.
 
@@ -109,7 +129,7 @@ None of these titles existed in the collected data (70,418 distinct titles) in t
 1. **The Cold War From Start to Finish: 1945 to 1991** (anchor video)
 2. **How the Berlin Airlift Fed a City by Air** (June 1948 to September 1949)
 3. **Inside the SR-71 Blackbird: The Jet Built to Outrun Missiles** (first flew 1964; cruised above Mach 3)
-4. **The Cuban Missile Crisis Explained Day by Day** (thirteen days in October 1962; ended without fighting)
+4. **How the Cuban Missile Crisis Was Defused: Thirteen Days in October 1962** (ended without war)
 5. **Inside a Typhoon-Class Submarine: The Largest Submarine Ever Built** (Soviet, 1980s)
 6. **What America Found Inside the MiG-25 After a Soviet Pilot Defected** (Viktor Belenko, Japan, September 1976)
 7. **The Space Race, From Sputnik to the Handshake in Orbit** (Sputnik 1957 to Apollo-Soyuz 1975)
@@ -119,10 +139,12 @@ None of these titles existed in the collected data (70,418 distinct titles) in t
 
 ## 8. Launch plan and targets
 
-- **First 14 days:** seven videos, one every two days, in the order above. Rotate the three title families.
+- **First 14 days:** seven videos, one every two days, in the order above. Mix story types (an overview, a machine, a crisis) so that no two consecutive videos share a title shape or an outline.
 - **Views needed:** about 280,000 for 1,000 subscribers (range 170,000 to 450,000; this niche gains about 0.36 subscribers per 100 views). About 55,000 views for 4,000 watch hours at 22 minutes per video, **assuming** viewers watch 20%. Subscribers are the harder threshold.
 - **What a 14-day result takes:** one video past roughly 250,000 views, or two or three past 100,000. 7 of 88 new channels in the niche have a 250,000-view video; 9 of 88 have a 100,000-view video.
 - **Early signal:** of 9 new channels with a 10,000-view video whose whole history is visible, 6 got it within their first three uploads.
+- **Measure what the research could not.** After each upload, record from YouTube Studio the click-through rate, the average view duration and the views at 48 hours and 7 days. Replace the 20% watch assumption with the real figure as soon as there is one, and use the click-through rate to judge thumbnails and titles.
+- **Apply for monetization as soon as both thresholds are met.** Review was reported to take about a month. If the reported rise to 8,000 watch hours on 1 February 2027 is real (section 11), applying before that date matters.
 - **Checkpoint after the sixth upload:** if nothing has passed 1,000 views, change the title style and thumbnails before making more. This cut-off is a judgement, not a measured threshold.
 
 ## 9. Benchmarks: recent videos that worked
@@ -139,7 +161,7 @@ All on channels under 20,000 subscribers and under three months old, as read on 
 
 - **Each winner has one angle of its own:** AWM Cold War tells it from the Soviet side, Battle Calendar goes day by day, Iron Behemoth tours one machine per video.
 - **Copying a winner's wording did not carry its views.** A channel using the same "ENTIRE History of…" wording as a successful one has a typical video of about 108 views.
-- **Not models to follow:** channels covering current conflicts (The Frontline File), and channels uploading seven or more videos a week (Logistics of Victory, WW2 Watchkeepers).
+- **Not models to follow, however many views they have:** channels covering current conflicts, channels uploading seven or more videos a week, and channels telling dramatic single-soldier stories that cannot be sourced.
 - The typical recent video on a small channel here has about 140 views. The table shows a good outcome, not the expected one.
 
 ## 10. Money
@@ -186,3 +208,4 @@ All on channels under 20,000 subscribers and under three months old, as read on 
 - **Do not promise 14 days or approval.** The owner has been told plainly that 14 days is unlikely (about 1 in 17) and that approval cannot be guaranteed.
 - **Keep to the avoid list in section 3** when proposing videos.
 - **Check every new title against the title rules in section 5**, especially rule 6.
+- **Before each script, run the per-video checklist:** sources found and logged; facts checked twice; outline differs from the last video; pictures real and credited; title searched and not already in use; thumbnail shows something that is in the video; description lists sources.
