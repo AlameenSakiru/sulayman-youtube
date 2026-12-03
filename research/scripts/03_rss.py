@@ -16,7 +16,12 @@ COLS = ["channel_id", "video_id", "title", "published", "days_ago", "views_exact
 
 
 def main():
-    ch = list(csv.DictReader(open(os.path.join(DATA, "channels.csv"))))
+    # optional arguments: channels file and output file (used by the deeper pass)
+    global OUT
+    src = sys.argv[1] if len(sys.argv) > 1 else "channels.csv"
+    if len(sys.argv) > 2:
+        OUT = os.path.join(DATA, sys.argv[2])
+    ch = list(csv.DictReader(open(os.path.join(DATA, src))))
     cand = []
     for r in ch:
         try:
