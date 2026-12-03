@@ -41,7 +41,7 @@ def main():
                                   "ranked pages only": "Found only on a ranked page"})
     flip(c, [l for l in LAB if l[0] not in ("small_median_of_median_views", "subs_per_100_views")], "deep_how_found.md")
 
-    s = pd.read_csv(os.path.join(T, "deep_2_list_vs_not.csv"))
+    s = pd.read_csv(os.path.join(T, "deep2_b_list_vs_not_clean.csv"))
     flip(s, LAB, "deep_lists.md")
 
     f = pd.read_csv(os.path.join(T, "deep_5_fast_start_one_state.csv"))
@@ -49,7 +49,7 @@ def main():
                  "95% range %", "Median subscribers", "Median views on listed videos"]
     md(f, "deep_fast_start.md")
 
-    d = pd.read_csv(os.path.join(T, "deep2_d_days_since_first_upload.csv"))
+    d = pd.read_csv(os.path.join(T, "deep2_d_days_since_first_upload.csv")).head(3)   # later rows miss channels with 15+ uploads
     d.columns = ["Days since first upload (exact)", "Channels", "Median uploads", "Median total views (exact)", "With 100,000+ views",
                  "With 240,000+ views", "With 1,000+ subs", "With both thresholds", "Median subscribers"]
     md(d, "deep_first_upload.md")

@@ -5,7 +5,7 @@ import re
 HERE = os.path.dirname(__file__)
 P = os.path.join(HERE, "..", "parts")
 ORDER = ["summary.md", "step1.md", "step2.md", "step3.md", "step4.md", "step5.md", "step6.md", "step7.md",
-         "step8_rules.md", "step8_lanes.md", "step9_options.md", "step9_pick.md", "limits.md", "files.md"]
+         "step8_rules.md", "step8_lanes.md", "step9_options.md", "deeper.md", "step9_pick.md", "limits.md", "files.md"]
 
 
 def main():

@@ -1,18 +1,18 @@
-| Measure | mostly not lists (under 20%) | mixed (20-60% lists) | mostly lists (over 60%) |
+| Measure | mixed (20-60% lists) | mostly lists (over 60%) | mostly not lists (under 20%) |
 |---|---|---|---|
-| Channels measured | 75 | 114 | 216 |
-| Small active channels (under 20K subs, 3+ long videos in 6 months) | 54 | 109 | 211 |
-| …with a 50,000+ video | 10 | 45 | 69 |
-| Breakout share % | 19 | 41 | 33 |
-| 95% range % | 10-31 | 32-51 | 27-39 |
-| Typical video of a small channel (median of medians) | 2,250 | 1,000 | 887 |
-| New channels (joined ≤ 92 days) | 12 | 48 | 112 |
-| New with ≤ 30 videos | 10 | 42 | 100 |
-| …with a hit (30,000+ views) | 5 | 19 | 36 |
-| Hit share % | 50 | 45 | 36 |
-| 95% range %  | 24-76 | 31-60 | 27-46 |
-| Struggling share % | 50 | 45 | 53 |
-| New channels at 1,000 subs and an estimated 4,000 hours | 4 | 20 | 31 |
-| …as % of new channels | 33 | 42 | 28 |
-| 95% range %   | 14-61 | 29-56 | 20-37 |
-| Subscribers per 100 views (median, under 100K subs) | 0.39 | 0.5 | 0.5 |
+| Channels measured | 114 | 221 | 34 |
+| Small active channels (under 20K subs, 3+ long videos in 6 months) | 110 | 214 | 30 |
+| …with a 50,000+ video | 45 | 68 | 10 |
+| Breakout share % | 41 | 32 | 33 |
+| 95% range % | 32-50 | 26-38 | 19-51 |
+| Typical video of a small channel (median of medians) | 1,063.5 | 831 | 1,096 |
+| New channels (joined ≤ 92 days) | 51 | 116 | 14 |
+| New with ≤ 30 videos | 45 | 104 | 11 |
+| …with a hit (30,000+ views) | 19 | 36 | 5 |
+| Hit share % | 42 | 35 | 45 |
+| 95% range %  | 29-57 | 26-44 | 21-72 |
+| Struggling share % | 42 | 55 | 55 |
+| New channels at 1,000 subs and an estimated 4,000 hours | 20 | 30 | 4 |
+| …as % of new channels | 39 | 26 | 29 |
+| 95% range %   | 27-53 | 19-35 | 12-55 |
+| Subscribers per 100 views (median, under 100K subs) | 0.49 | 0.5 | 0.65 |

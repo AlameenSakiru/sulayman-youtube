@@ -6,36 +6,41 @@ Measured on 3 December 2026 from YouTube's public pages. Every number below is f
 
 **Your Step 0 answers:** audience US, Canada, UK and Australia; AI voice with AI or stock visuals; one video every two to three days; target 1,000 subscribers and 4,000 watch hours. You ticked "no restrictions" together with three subjects to avoid, so I avoided true crime, finance and AI tools, and disasters and tragedy, and measured them only for comparison.
 
-**The pick: a documentary channel about one US region. My suggestion is Michigan and the Great Lakes** (working name "Michigan Explained"), made of "why" videos about its land, water, industry and past, not another "10 towns" list channel.
+**This report was revised after a second, deeper round of measurement** (you asked for it because the first recommendation did not sound confident). The second round added 207 search pages and 642 channels, all aimed at the recommended format. It confirmed the format, and it overturned two things I had recommended: the state (Michigan) and the kind of video ("why" documentaries about land and water). The first-round steps are kept below as they were; "Round two" and the recommendation after it are new.
 
-**The three options, with the numbers that decided it** (small channels are under 20,000 subscribers; a breakout is a 50,000-view video in the last six months; new means joined in the last 92 days):
+**The pick: a channel about one US state, and the state is Oregon** (Washington is the alternative). Roughly half to two thirds list videos and the rest single-subject explainers, on the ideas that measurably work in state after state: local food, places you cannot go, local habits and names, shops that vanished, and "why" questions.
 
-| | A. One US state or region | B. Industry, machines and megaprojects | C. Everyday life in past decades | Every other measured channel |
-|---|---|---|---|---|
-| Small channels that broke out | **32 of 73 (44%)** | 22 of 64 (34%) | 12 of 42 (29%) | 112 of 524 (21%) |
-| 95% range | 33 to 55% | 24 to 47% | 17 to 44% | 18 to 25% |
-| New channels (30 videos or fewer) with a 30,000-view video | 7 of 22 (32%) | 3 of 14 (21%) | 5 of 19 (26%) | 26 of 201 (13%) |
-| New channels already at 1,000 subscribers and an estimated 4,000 hours | 8 of 29 (28%) | 5 of 20 (25%) | 3 of 22 (14%) | 26 of 257 (10%) |
-| Subscribers per 100 views (median) | 0.42 | 0.30 | 0.32 | 0.43 |
-| Views needed for 1,000 subscribers | about 240,000 | about 330,000 | about 310,000 | |
+**The numbers that decide it** (new means the channel was created in the last 92 days; "both thresholds" means 1,000 subscribers and an estimated 4,000 watch hours):
+
+| | Channels about one US state | Channels on other subjects, found the same way |
+|---|---|---|
+| Channels measured | 369, in all 50 states | 744 |
+| Small channels with a 50,000-view video in six months | 123 of 354 (35%, range 30 to 40%) | 113 of 473 (24%, range 20 to 28%) |
+| New channels with a 30,000-view video | 60 of 160 (38%) | 32 of 198 (16%) |
+| New channels already past both thresholds | **54 of 181 (30%, range 24 to 37%)** | 30 of 251 (12%, range 9 to 17%) |
+| Subscribers per 100 views | 0.50 | 0.38 |
 
 **The honest answer on 14 days.** It has been done, and it is rare.
-- Of 33 measured channels aged 14 days or less, **1** had 1,000 subscribers and an estimated 4,000 watch hours. Of 84 aged 15 to 30 days, **4** had. Of 68 aged two to three months, 18 had (26%).
-- Three channels in the sample reached the numbers within about 15 days of their first upload: [American Archive](https://www.youtube.com/channel/UCdDi0cLCIPWP-gXjBfFqsoA) (everyday life in 1926), [AWM Cold War](https://www.youtube.com/channel/UCSXgV7_wwR2KcQoMAoopcrg) and [Iowa Views](https://www.youtube.com/channel/UCrft5lwwlZwOXvXllwNzyiA) (Iowa towns, 5 videos).
-- **Subscribers are the hard half.** 1,000 subscribers needs roughly 170,000 to 330,000 views. 4,000 watch hours needs only about 50,000 views of a 24-minute video if viewers watch a fifth of it (that fifth is my assumption).
-- **Four new channels in five get almost nothing:** of 259 new channels with 30 or fewer videos, 207 have no hit and a typical video under 1,000 views.
-- So plan for the numbers to arrive between week 2 and week 8 if the channel works, and treat 14 days as the good case.
+- Of 36 one-state channels within two weeks of their first upload, **3 had 1,000 subscribers and 1 also had the estimated watch hours.** Within 30 days: 8 of 86 had the subscribers.
+- Of 36 that are two to three months old, **28 have both (78%).** That share is flattering, because channels that gave up stop appearing in search.
+- Counting only channels found on newest-uploads pages, which are less tilted towards winners, 7 of 40 new ones (18%) have both.
+- So: if the channel works, expect the numbers in **six to ten weeks**. Treat two weeks as the best case, about one chance in ten for the subscribers.
+- 1,000 subscribers takes about 200,000 views in this format (0.49 subscribers per 100 views, 87 channels). 4,000 watch hours takes about 50,000 views of a 24-minute video if viewers watch a fifth of it (that fifth is my assumption). Subscribers are the hard half.
 
-**Other findings you should know before starting.**
-- **Your earlier 39 to 55% for Great Lakes and places still shows up, but as a format, not a keyword.** The "Great Lakes" and "places" keyword lanes now score 23% and 16%; channels dedicated to a US state or region score 44%.
-- **The towns-list slot is being copied state by state.** One search page per state showed 5 to 12 dedicated channels in every one of 17 states, often with identical titles. That is why I recommend the same format with a different kind of video.
-- **Title words matter less than expected.** Across 6,011 titles from 291 small channels, almost every feature sits within 3 points of the 19% baseline. "Why…" openers and "hidden" help a little in place videos; "abandoned / forgotten / lost" and "still" now do worse than average.
-- **Pay:** the $10.22 figure is the median for the broad Education & Science category in one 300-channel study, not for US documentaries specifically. New small channels in their first six months had a median RPM of $0.88 to $1.40, or about $3.46 with mostly US viewers. I estimate $3 to $10 per 1,000 views once established.
-- **Policy:** invented-story channels and "scientists just found" titles are among the fastest growers in the sample and are the ones YouTube's July 2026 rules target. I dropped them.
+**Why Oregon.** It is the state where recent entrants most consistently get views: 4 of 5 recently started Oregon channels have a typical video above 2,000 views (33% across all states), their median typical video is 14,000 views, and all four channels under three months old are past both thresholds. Oregon and Washington are the only states near the top on both this measure and the search pages. The evidence is five channels, so it is moderate, and the state matters less than the channel: about 72% of the spread in views is between channels and at most 23% between states.
+
+**Why not Michigan any more.** It has the most one-state channels of any state (18), its new channels' videos have a median of 1,700 views against 16,500 in Oregon, and it ranks about 26th of 50 on the combined state measures.
+
+**The main risk, stated plainly.** This is a copied format. 211 of the 369 channels share a name pattern with a channel in another state ("Hello [State]", "[State] Uncovered"), and the same titles appear word for word in dozens of states. That is what YouTube's July 2026 "inauthentic content" wording describes, and I cannot see whether these channels get approved for monetization. The views and subscribers are measured; approval is not. The recommendation below keeps the ideas that work and drops the copying.
+
+**Other findings.**
+- **Pay:** the $10.22 figure is the median for the broad Education & Science category in one 300-channel study, not for this format. New small channels in their first six months had a median RPM of $0.88 to $1.40, or about $3.46 with mostly US viewers. List videos about towns and restaurants may be classed with entertainment and pay less; nobody publishes that number.
+- **Policy:** invented-story channels and "scientists just found" titles are among the fastest growers in the first-round sample and are what the July 2026 rules target. I dropped them.
+- **Pace:** new channels past both thresholds publish 3.5 videos a week (same-age channels that are not there: 2.6). Video length is 24 minutes in both groups.
 
 **Two things to check yourself** because I could not open the source pages from here: the reported rise in the watch-hour threshold to 8,000 for new applicants on 1 February 2027, and whether a stock AI voice needs the AI disclosure box (my reading is that it does not).
 
-The sections below follow your nine steps in order and end with "What this research cannot tell you".
+The sections below follow your nine steps in order as first measured, then "Round two", the revised recommendation, and "What this research cannot tell you".
 
 ## Step 1. What pays (real earnings, not advertiser bids)
 
@@ -647,6 +652,8 @@ Three samples, all larger than the 1,000 titles from 50 channels you asked for:
 
 ## Step 9. The top three options, and the pick
 
+*This is the first-round comparison of the three formats. Option A was re-measured on a much larger sample afterwards; see "Round two" below, which replaces its state and video-type advice.*
+
 The three options are formats, not keyword lanes, because Step 3 showed the format cut separates channels far better. All numbers come from the finalist table in Step 6.
 
 ### Option A. One US state or region: its towns, land, water and local history
@@ -765,65 +772,370 @@ The three options are formats, not keyword lanes, because Step 3 showed the form
 | Countries, economies and maps | 12% (2 of 17) | Below average, and close to the finance subject you excluded. |
 | Sleep history, invented stories, ancient mysteries, wildlife films | See Step 8 | Dropped for policy or production reasons. |
 
-### The recommendation
+## Round two. The pick tested harder
 
-**Pick Option A, and do it as a documentary channel about one region rather than as another "10 towns" list channel. My suggested region is Michigan and the Great Lakes.**
+You said the first recommendation did not sound confident. It was not: the format rested on 73 small channels, the state on one search page each, and the advice to avoid lists on a few hundred titles. So I collected a second, larger sample aimed only at one-state channels and re-tested each part. **The format came out much firmer. The state and the kind of video I had suggested did not survive, and both are changed below.**
 
-**Why Option A.** It is the only format whose small-channel breakout share is clearly above the rest (44% against about 20%, ranges not overlapping), on the largest sample (73 small channels). It has the best new-channel record of the three (28% past both thresholds inside three months) and the best subscriber conversion of the three (0.42 per 100 views). It also fits your production choice: maps, archive photographs and stock footage with an AI voice is how most of the proof channels are made.
+**What was added (same public pages, same slow single-stream reading, no bot check):**
+- 207 more search pages: for each of the 50 states, "[State] towns" (ranked and newest-uploads versions), "why [State]" and "[State] history documentary", all limited to long videos from the last month; plus 24 pages of Michigan and Great Lakes topics.
+- 642 more channels measured (every channel on those pages whose name contains the state, or that had two or more videos about it, and that was not already in the first sample), with 13,309 of their videos.
+- Exact upload dates and view counts from the public feed for 356 of them.
+- A channel is called **one-state** when at least half of its long-video titles name the same state. After removing 58 sports shows, radio and TV stations, estate agents and similar by name and size (listed in `data/tables/deep2_removed_not_explainer.csv`), 369 one-state channels remain, in all 50 states.
 
-**Why not a towns-list channel.** After choosing the format I read one more search page for each of 18 large states ("[State] towns", long videos from the last month). Every state already has 5 to 12 channels dedicated to it on that single page, many with the same titles word for word (Minnesota alone shows "No One Wants to Live in These 12 Minnesota Towns Anymore" from three different channels, with small variations). The copies still get views, so demand is real, but that slot is filling fast and is the part of the lane most exposed to the "generic or repetitive" rule. Inside the format, the less-copied angles also score better in Step 7: "Why…" titles 28% and land-and-water subjects 24%, against 18% for numbered lists.
+### 1. The format holds on a sample ten times larger
 
-**Why Michigan and the Great Lakes. This is the weakest-supported part of the recommendation**, because state-level samples are tiny and dominated by single channels.
+| Measure | One-state channels, first sample | One-state channels, new sample | One-state channels, both samples | All other channels | All other channels found on this-month pages |
+|---|---|---|---|---|---|
+| Channels measured | 35 | 334 | 369 | 1,237 | 744 |
+| Small active channels (under 20K subs, 3+ long videos in 6 months) | 32 | 322 | 354 | 668 | 473 |
+| …with a 50,000+ video | 14 | 109 | 123 | 162 | 113 |
+| Breakout share % | 44 | 34 | 35 | 24 | 24 |
+| 95% range % | 28-61 | 29-39 | 30-40 | 21-28 | 20-28 |
+| Typical video of a small channel (median of medians) | 544.75 | 949 | 931.75 | 223 | 188 |
+| New channels (joined ≤ 92 days) | 13 | 168 | 181 | 315 | 251 |
+| New with ≤ 30 videos | 10 | 150 | 160 | 246 | 198 |
+| …with a hit (30,000+ views) | 4 | 56 | 60 | 37 | 32 |
+| Hit share % | 40 | 37 | 38 | 15 | 16 |
+| 95% range %  | 17-69 | 30-45 | 30-45 | 11-20 | 12-22 |
+| Struggling share % | 60 | 51 | 51 | 81 | 80 |
+| New channels at 1,000 subs and an estimated 4,000 hours | 6 | 48 | 54 | 36 | 30 |
+| …as % of new channels | 46 | 29 | 30 | 11 | 12 |
+| 95% range %   | 23-71 | 22-36 | 24-37 | 8-15 | 9-17 |
+| Subscribers per 100 views (median, under 100K subs) | 0.47 | 0.5 | 0.5 | 0.41 | 0.38 |
 
-| State | Population 2020 (millions) | One-state channels on the search page | Median views of this month's long videos on the page | …videos with 10,000+ views | …out of | Main sample: videos by small channels naming the state | …from this many channels | …% with 10,000+ views | …% with 50,000+ views |
+- The first sample had 35 such channels; the new one has 334 that were not in it. The two agree: small-channel breakout share 44% then 34%, new-channel hit share 40% then 37%.
+- The last column is the fairest comparison: channels on other subjects that were found the same way (on this-month search pages). One-state channels beat them on every line, and the ranges do not overlap.
+- **A new one-state channel was about two and a half times as likely to be past both thresholds as a new channel on another subject: 54 of 181 (30%) against 30 of 251 (12%).**
+- Half of the new one-state channels are still "struggling" (no hit, typical video under 1,000 views). The format raises the odds; it does not remove the risk.
+
+**How much of this is because I found the channels through search?** Search shows winners first. The newest-uploads pages are less tilted, so I split the new sample by where each channel appeared:
+
+| Measure | Found on both kinds of page | Found only on a newest-uploads page | Found only on a ranked page |
+|---|---|---|---|
+| Channels measured | 182 | 92 | 60 |
+| Small active channels (under 20K subs, 3+ long videos in 6 months) | 177 | 89 | 56 |
+| …with a 50,000+ video | 66 | 29 | 14 |
+| Breakout share % | 37 | 33 | 25 |
+| 95% range % | 31-45 | 24-43 | 16-38 |
+| New channels (joined ≤ 92 days) | 100 | 40 | 28 |
+| New with ≤ 30 videos | 91 | 36 | 23 |
+| …with a hit (30,000+ views) | 44 | 8 | 4 |
+| Hit share % | 48 | 22 | 17 |
+| 95% range %  | 38-58 | 12-38 | 7-37 |
+| Struggling share % | 36 | 72 | 74 |
+| New channels at 1,000 subs and an estimated 4,000 hours | 33 | 7 | 8 |
+| …as % of new channels | 33 | 18 | 29 |
+| 95% range %   | 25-43 | 9-32 | 15-47 |
+
+Among channels that appeared **only** on a newest-uploads page, 7 of 40 new ones (18%) were past both thresholds and 72% were struggling. That is the pessimistic end. The honest range for "a new one-state channel reaches both thresholds within three months" is **about 18% to 30%**, against about 12% elsewhere.
+
+### 2. How long it takes, and what 14 days looks like
+
+By days since the channel was created:
+
+| Channel age (days since joined) | One-state channels | With 1,000+ subs | With both thresholds | % with both | 95% range % | Median subscribers | Median views on listed videos |
+|---|---|---|---|---|---|---|---|
+| 0-14 | 14 | 0 | 0 | 0 | 0-22 | 22.5 | 964.5 |
+| 15-30 | 39 | 3 | 3 | 8 | 3-20 | 37 | 4,979 |
+| 31-61 | 94 | 26 | 25 | 27 | 19-36 | 255.5 | 44,861.5 |
+| 62-92 | 36 | 28 | 28 | 78 | 62-88 | 2,220 | 313,774.5 |
+| 93-183 | 31 | 24 | 22 | 71 | 53-84 | 2,770 | 369,596 |
+| 184-365 | 33 | 11 | 10 | 30 | 17-47 | 151.5 | 19,468 |
+
+By days since the **first upload** (exact dates; only channels whose whole history fits in the feed, which is nearly all of them at this age):
+
+| Days since first upload (exact) | Channels | Median uploads | Median total views (exact) | With 100,000+ views | With 240,000+ views | With 1,000+ subs | With both thresholds | Median subscribers |
+|---|---|---|---|---|---|---|---|---|
+| 0-14 | 36 | 5 | 1,051 | 2 | 1 | 3 | 1 | 15.5 |
+| 15-21 | 27 | 9 | 2,493 | 5 | 1 | 3 | 3 | 11 |
+| 22-30 | 23 | 10 | 8,745 | 2 | 1 | 2 | 2 | 49 |
+
+- **Inside two weeks of the first upload, 3 of 36 one-state channels had 1,000 subscribers (8%, range 3 to 22%), and 1 of them also had the estimated watch hours.** Inside 30 days: 8 of 86 (9%).
+- **Among channels two to three months old, 28 of 36 had both (78%).** This figure flatters: a channel that gave up after a month no longer uploads, so it does not show on this-month search pages and is not counted.
+- The typical successful channel therefore gets there in **six to ten weeks**, not two. Two weeks has been done ([Iowa Views](https://www.youtube.com/channel/UCrft5lwwlZwOXvXllwNzyiA): 5 videos, 1,470 subscribers and 286,000 views 15 days after its first upload), and it is the exception.
+- Subscribers per 100 views for new one-state channels with real traffic: **0.49** (middle half 0.37 to 0.64, 87 channels). So 1,000 subscribers takes about 200,000 views (156,000 to 270,000). Of the 49 new channels past 240,000 views, 45 had their 1,000 subscribers.
+
+**What the new channels that got there did, against those that have not (yet):**
+
+| Measure | at 1,000 subs and est. 4,000 hours | not there yet |
+|---|---|---|
+| Channels | 54 | 127 |
+| Median age (days since joined) | 61.5 | 38 |
+| Median videos published | 23 | 11 |
+| Uploads per week, median | 3.5 | 3.1 |
+| …25th percentile | 2.5 | 2.3 |
+| …75th percentile | 5.4 | 4.2 |
+| Video length, median minutes | 24 | 24 |
+| …25th percentile | 22 | 21 |
+| …75th percentile | 29 | 28 |
+| Share of titles that are numbered lists, median % | 68 | 77 |
+| Median subscribers | 2,100 | 59 |
+| Median total views | 407,436.5 | 9,380 |
+| Subscribers per 100 views, median | 0.54 | 0.49 |
+
+Video length is the same in both groups (24 minutes). Among channels of the same age (31 to 92 days) the ones past the thresholds publish 3.5 videos a week against 2.6, and have 23 videos out against 13. Your plan of one video every two to three days is 2.3 to 3.5 a week; **every two days is the measured pace of the channels that got there.**
+
+### 3. Lists against other videos: my earlier advice was wrong
+
+In round one I advised a "why" documentary channel and treated numbered lists as something to limit. Tested on the larger sample:
+
+| Measure | mixed (20-60% lists) | mostly lists (over 60%) | mostly not lists (under 20%) |
+|---|---|---|---|
+| Channels measured | 114 | 221 | 34 |
+| Small active channels (under 20K subs, 3+ long videos in 6 months) | 110 | 214 | 30 |
+| …with a 50,000+ video | 45 | 68 | 10 |
+| Breakout share % | 41 | 32 | 33 |
+| 95% range % | 32-50 | 26-38 | 19-51 |
+| Typical video of a small channel (median of medians) | 1,063.5 | 831 | 1,096 |
+| New channels (joined ≤ 92 days) | 51 | 116 | 14 |
+| New with ≤ 30 videos | 45 | 104 | 11 |
+| …with a hit (30,000+ views) | 19 | 36 | 5 |
+| Hit share % | 42 | 35 | 45 |
+| 95% range %  | 29-57 | 26-44 | 21-72 |
+| Struggling share % | 42 | 55 | 55 |
+| New channels at 1,000 subs and an estimated 4,000 hours | 20 | 30 | 4 |
+| …as % of new channels | 39 | 26 | 29 |
+| 95% range %   | 27-53 | 19-35 | 12-55 |
+| Subscribers per 100 views (median, under 100K subs) | 0.49 | 0.5 | 0.65 |
+
+- **Channels that mix the two do best** (41% broke out, range 32 to 50%; 39% of new ones are past both thresholds). All-list channels come in at 32% and 26%. Channels with almost no lists are too few to judge (30 small channels, 33%).
+- **Inside the same channel, a list video and a non-list video do equally well.** In 158 small channels that have at least four of each, the non-list videos had the higher median in 67 (42%, range 35 to 50%). Pooled: 24.3% of list videos pass 10,000 views, 23.9% of the others.
+- So the measured answer is: **about half to two thirds lists, the rest single-subject videos.** Not "avoid lists".
+
+### 4. Which video ideas work in state after state
+
+I grouped 5,310 long videos from 352 small one-state channels into idea families by their titles (rules in `scripts/12_title_families.py`; a video can be in more than one family; 1,650 fit none). "Beat own channel 3x" is the Step 7 breakout test.
+
+| Video idea (title family) | Videos | Channels | States | Median views | % with 10,000+ | 95% range % | % with 50,000+ | Beat own channel 3x, % | 95% range %  |
 |---|---|---|---|---|---|---|---|---|---|
-| California | 39.5 | 11 | 20,546 | 12 | 20 | 161 | 60 | 14 | 3 |
-| Ohio | 11.8 | 11 | 11,208 | 11 | 20 | 50 | 25 | 8 | 6 |
-| Minnesota | 5.7 | 5 | 10,939.5 | 10 | 20 | 35 | 9 | 0 | 0 |
-| Michigan | 10.1 | 8 | 10,245 | 10 | 19 | 22 | 19 | 27 | 14 |
-| Pennsylvania | 13 | 9 | 5,912 | 9 | 20 | 88 | 30 | 12 | 2 |
-| Texas | 29.1 | 12 | 5,630 | 8 | 20 | 165 | 60 | 14 | 5 |
-| Illinois | 12.8 | 7 | 5,294 | 8 | 19 | under 15 videos | under 15 videos | under 15 videos | under 15 videos |
-| Missouri | 6.2 | 8 | 5,016 | 9 | 19 | 16 | 11 | 38 | 19 |
-| Florida | 21.5 | 6 | 4,569 | 8 | 20 | 74 | 39 | 12 | 5 |
-| Colorado | 5.8 | 7 | 4,180.5 | 5 | 20 | 24 | 19 | 17 | 4 |
-| Indiana | 6.8 | 10 | 3,798.5 | 6 | 20 | 15 | 9 | 20 | 0 |
-| Arizona | 7.2 | 9 | 3,627.5 | 7 | 20 | 45 | 28 | 2 | 0 |
-| Alabama | 5 | 5 | 3,579 | 8 | 20 | under 15 videos | under 15 videos | under 15 videos | under 15 videos |
-| Virginia | 8.6 | 5 | 1,917.5 | 8 | 20 | 31 | 18 | 10 | 3 |
-| North Carolina | 10.4 | 5 | 1,348 | 5 | 19 | 24 | 8 | 50 | 4 |
-| Tennessee | 6.9 | 8 | 515 | 2 | 20 | under 15 videos | under 15 videos | under 15 videos | under 15 videos |
-| New York | 20.2 | 6 | 242 | 2 | 17 | 83 | 44 | 6 | 0 |
+| ALL VIDEOS | 5,310 | 352 | 50 | 1,700 | 25 |  | 6.5 | 20.9 |  |
+| Forbidden places / not allowed to visit | 48 | 43 | 29 | 13,500 | 54.2 | 40-67 | 25 | 51.2 | 36-66 |
+| Winter / weather outlook | 56 | 36 | 25 | 10,500 | 51.8 | 39-64 | 21.4 | 29.6 | 19-43 |
+| Foods only this state eats | 85 | 52 | 30 | 7,800 | 44.7 | 35-55 | 7.1 | 23.3 | 15-34 |
+| Restaurants, diners, burger / pizza / BBQ joints (other) | 541 | 181 | 50 | 5,600 | 39 | 35-43 | 9.1 | 20 | 17-24 |
+| Why ... (explainer question) | 167 | 78 | 35 | 3,800 | 36.5 | 30-44 | 9 | 24.2 | 18-31 |
+| Stores, malls and chains that closed or vanished | 109 | 79 | 36 | 5,000 | 35.8 | 27-45 | 7.3 | 17 | 11-26 |
+| Most hated towns | 141 | 106 | 45 | 4,400 | 35.5 | 28-44 | 10.6 | 42.7 | 35-51 |
+| Rich towns / old money / mansions | 160 | 95 | 40 | 3,200 | 35 | 28-43 | 8.8 | 17.4 | 12-24 |
+| Food places locals drive hours for | 289 | 156 | 50 | 4,500 | 34.9 | 30-41 | 12.1 | 24.9 | 20-30 |
+| Best / most beautiful / charming small towns | 348 | 144 | 47 | 4,850 | 34.2 | 29-39 | 6.3 | 20.2 | 16-25 |
+| Weird / strange / bizarre things | 112 | 95 | 35 | 2,750 | 32.1 | 24-41 | 8 | 22.9 | 16-32 |
+| Places the mob controlled / mafia | 222 | 132 | 49 | 2,250 | 30.6 | 25-37 | 11.7 | 24.3 | 19-31 |
+| How people here talk / things only they say or do | 49 | 42 | 26 | 3,400 | 30.6 | 20-45 | 6.1 | 21.3 | 12-35 |
+| Only locals know / tourists never see | 494 | 218 | 50 | 3,050 | 29.4 | 26-34 | 6.9 | 19.9 | 17-24 |
+| Megaprojects / construction that will change the state | 118 | 106 | 48 | 764.5 | 26.3 | 19-35 | 14.4 | 29.2 | 22-38 |
+| History of a place / rise and fall / what happened to | 277 | 135 | 41 | 1,000 | 26 | 21-31 | 6.9 | 13.3 | 10-18 |
+| Things that are gone / remember when | 367 | 215 | 50 | 1,800 | 25.6 | 21-30 | 8.4 | 24.5 | 20-29 |
+| Abandoned places | 60 | 44 | 26 | 853 | 25 | 16-37 | 6.7 | 6 | 2-16 |
+| Nobody wants to live here / empty towns / cheap homes | 300 | 158 | 45 | 1,400 | 24.3 | 20-29 | 8 | 19.3 | 15-24 |
+| State is hiding something / nobody notices | 25 | 22 | 16 | 3,200 | 24 | 11-43 | 4 | 4.2 | 1-20 |
+| Roads and highways | 52 | 43 | 27 | 974 | 23.1 | 14-36 | 1.9 | 17 | 9-30 |
+| People are leaving / exodus | 89 | 70 | 35 | 996 | 20.2 | 13-30 | 4.5 | 28.2 | 19-39 |
+| Dangerous / safest places | 113 | 90 | 40 | 1,200 | 19.5 | 13-28 | 4.4 | 26.4 | 19-36 |
+| Dying / disappearing / ghost towns | 264 | 142 | 44 | 1,000 | 18.2 | 14-23 | 2.7 | 16 | 12-21 |
+| Lakes, rivers, parks, land | 315 | 143 | 42 | 958 | 18.1 | 14-23 | 5.4 | 18.5 | 14-23 |
+| Retire here / cheap living / off grid | 441 | 155 | 44 | 1,200 | 14.5 | 12-18 | 2.5 | 16.4 | 13-20 |
+| New laws / things now illegal | 97 | 96 | 50 | 199 | 14.4 | 9-23 | 6.2 | 13 | 8-21 |
+| Poorest / struggling towns | 20 | 17 | 13 | 1,200 | 5 | 1-24 | 0 | 15 | 5-36 |
 
-Left side: the 18-page check (one page per state, about 20 videos each). Right side: the main sample (long videos, at least 7 days old, from channels under 20,000 subscribers, whose title names the state; the baseline for all such videos is 14% with 10,000+ views and 5% with 50,000+). Populations are 2020 census figures from memory, rounded. Georgia returned no results and is left out.
+- **Food leads by volume and consistency:** 541 restaurant videos across all 50 states, 39% past 10,000 views against 25% for all videos.
+- **"Forbidden places"** is the strongest single idea (54% past 10,000; half of them beat their own channel threefold), on 48 videos in 29 states.
+- **"Why…" explainers hold up** (36.5%, 167 videos, 35 states), so that part of the first recommendation stands.
+- **The subjects I recommended in round one are near the bottom:** lakes, rivers and land 18%; history of a place 26% with only 13% beating their own channel. The round-one finding that "hidden / secret" titles help did not repeat either (13% beat their own channel against 20% for all titles, 223 titles).
+- **Ideas that do not work even though many channels make them:** retiring cheaply (14.5%, 441 videos), new laws (14.4%, median 199 views), dying and ghost towns (18%), dangerous places (19.5%).
+- **Two ideas work and I still advise against them:** "most hated towns" (35.5%, and 43% beat their own channel) ranks real places on no source, and "places the mob controlled" (30.6%) is the true-crime subject you ruled out.
 
-- Michigan is the only state that is clearly above baseline on **both** measures: on the check page a median of 10,245 views with 10 of 19 videos over 10,000; in the main sample 27% of videos over 10,000 and 14% over 50,000, spread across 19 different channels rather than one.
-- The biggest states (California, Texas, Florida, New York) are the most crowded and sit at or below baseline in the main sample.
-- Minnesota shows how fragile this is: best-in-class on the check page, 0% in the main sample.
-- Michigan and the lakes have material for all three winning formats at once, which lets you avoid the list template: land and water (the lakes, the Upper Peninsula), industry and machines (Detroit, iron and copper mining, lake freighters), and everyday life in the past. Videos of exactly those kinds are already among the hits in the sample: "Why Is a 1953 Coal-Burning Steamship Still Carrying Cars Across Lake Michigan?" (226,000 views in 11 days, on a 31-day-old channel), "Michigan's Upper Peninsula Is Sitting on Something Worth Trillions" (159,000), "Inside a 1960s–70s Great Lakes Freighter: 20 Things Only the Crew Knew" (138,000), and "Why So Few People Live In Northern Michigan" (104,000 in two weeks).
-- Other defensible choices on the same table and the Step 7 list: Missouri, North Carolina, or a Pacific Northwest channel (Washington and Oregon titles are above baseline across 26 and 17 channels, though two new Washington channels are already established).
+### 5. Which state: not Michigan
+
+Michigan was the weakest-supported part of the first recommendation, and the larger sample goes against it:
+
+- It has **more one-state channels than any other state** (18 found; 13 started recently, 5 of them already past both thresholds).
+- Its new channels' videos have a median of **1,700 views** (126 videos), against 16,500 in Oregon and 7,900 in Washington.
+- On the search pages, videos naming Michigan had a median of 2,883 views (57 videos, 41 channels); it ranks about 26th of 50 states when four measures are combined.
+- The Great Lakes topic pages are healthier than the Michigan state pages ("Lake Superior" this month: median 21,170; "Detroit history": 17,268) but "Michigan geology", "Michigan copper mining history" and "Detroit auto industry history" all have medians under 400.
+
+**No state is empty.** Every one of the 50 already has at least one channel of this kind, so the choice is between occupied states.
+
+**How much does the state matter?** Less than the channel. Of the spread in views between videos of new one-state channels, about 72% is between channels and at most 23% between states (2,678 videos). Neither a state's population nor the number of channels already in it predicts views (rank correlations of about zero across 37 states). So the state is a second-order choice, and I looked for the one signal that is harder to fake: **states where every recent entrant gets views, not just one.**
+
+| State | People (millions) | One-state channels found | …started recently | …with 5+ long videos | …whose typical video has 2,000+ views | Share % | Median typical video (views) | Recent channels at both thresholds | Search pages: median views | Search pages: % with 10,000+ | Score on four measures (0 to 1) |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Colorado | 5.8 | 9 | 7 | 6 | 5 | 83 | 5,225 | 5 | 1,735 | 22 | 0.54 |
+| Oregon | 4.2 | 5 | 5 | 5 | 4 | 80 | 14,000 | 4 | 9,841 | 49 | 0.85 |
+| Washington | 7.7 | 9 | 9 | 8 | 5 | 62 | 5,000 | 4 | 9,710 | 47 | 0.84 |
+| Kansas | 2.9 | 5 | 5 | 5 | 3 | 60 | 7,000 | 3 | 5,446.5 | 35 | 0.62 |
+| Alabama | 5 | 5 | 5 | 5 | 3 | 60 | 6,850 | 3 | 6,931 | 44 | 0.72 |
+| Iowa | 3.2 | 5 | 5 | 5 | 3 | 60 | 5,450 | 2 | 8,672 | 47 | 0.8 |
+| New Mexico | 2.1 | 7 | 7 | 5 | 3 | 60 | 2,400 | 2 | 3,764 | 39 | 0.51 |
+| Minnesota | 5.7 | 9 | 7 | 7 | 4 | 57 | 2,250 | 1 | 8,322 | 46 | 0.74 |
+| Vermont | 0.6 | 4 | 4 | 4 | 2 | 50 | 2,439.75 | 2 | 759 | 29 | 0.26 |
+| Nevada | 3.1 | 5 | 5 | 4 | 2 | 50 | 2,016.5 | 1 | 2,729.5 | 39 | 0.68 |
+| Indiana | 6.8 | 12 | 10 | 9 | 4 | 44 | 1,900 | 3 | 4,338 | 41 | 0.63 |
+| Wisconsin | 5.9 | 12 | 9 | 9 | 4 | 44 | 1,120 | 2 | 5,998 | 35 | 0.69 |
+| Oklahoma | 4 | 9 | 7 | 7 | 3 | 43 | 431 | 2 | 5,065.5 | 37 | 0.59 |
+| Kentucky | 4.5 | 8 | 7 | 5 | 2 | 40 | 1,350 | 0 | 3,527 | 41 | 0.51 |
+| Illinois | 12.8 | 12 | 11 | 11 | 4 | 36 | 992 | 4 | 5,333 | 41 | 0.63 |
+| Texas | 29.1 | 12 | 6 | 6 | 2 | 33 | 618.75 | 1 | 15,549 | 51 | 0.72 |
+| Mississippi | 3 | 8 | 7 | 6 | 2 | 33 | 300.75 | 1 | 20,591 | 58 | 0.74 |
+| Louisiana | 4.7 | 12 | 10 | 10 | 3 | 30 | 823 | 2 | 4,206 | 40 | 0.64 |
+| Ohio | 11.8 | 17 | 11 | 10 | 3 | 30 | 586.25 | 2 | 12,720 | 57 | 0.75 |
+| Pennsylvania | 13 | 15 | 10 | 10 | 3 | 30 | 488.75 | 1 | 3,439 | 40 | 0.57 |
+| North Carolina | 10.4 | 9 | 7 | 7 | 2 | 29 | 556 | 2 | 9,887 | 49 | 0.67 |
+| New Jersey | 9.3 | 5 | 4 | 4 | 1 | 25 | 465 | 1 | 1,798.5 | 40 | 0.47 |
+| Michigan | 10.1 | 18 | 13 | 12 | 3 | 25 | 336 | 5 | 2,883 | 32 | 0.54 |
+| Virginia | 8.6 | 5 | 4 | 4 | 1 | 25 | 209 | 2 | 11,465 | 52 | 0.75 |
+| Tennessee | 6.9 | 10 | 9 | 9 | 2 | 22 | 181 | 1 | 1,328 | 23 | 0.29 |
+| Georgia | 10.7 | 10 | 9 | 9 | 2 | 22 | 180 | 3 | 1,871 | 24 | 0.38 |
+| Florida | 21.5 | 10 | 5 | 5 | 1 | 20 | 480.5 | 0 | 8,756 | 49 | 0.7 |
+| Arizona | 7.2 | 8 | 5 | 5 | 1 | 20 | 173 | 2 | 4,578 | 40 | 0.59 |
+| Missouri | 6.2 | 8 | 5 | 5 | 1 | 20 | 125 | 0 | 1,533 | 34 | 0.39 |
+| Idaho | 1.8 | 7 | 6 | 6 | 1 | 17 | 673.5 | 1 | 487 | 9 | 0.19 |
+| Massachusetts | 7 | 9 | 7 | 6 | 1 | 17 | 607 | 1 | 648 | 26 | 0.21 |
+| New York | 20.2 | 9 | 7 | 7 | 1 | 14 | 305 | 1 | 21,604 | 57 | 0.69 |
+| California | 39.5 | 11 | 8 | 8 | 1 | 12 | 198.75 | 3 | 7,454.5 | 48 | 0.66 |
+| West Virginia | 1.8 | 8 | 7 | 7 | 0 | 0 | 720.5 | 0 | 4,346 | 38 | 0.65 |
+| Montana | 1.1 | 5 | 4 | 4 | 0 | 0 | 119.75 | 0 | 646 | 18 | 0.16 |
+
+States with at least four recently started channels that have five or more long videos. Population is the 2020 census figure from memory, rounded. The score is the state's average rank (0 to 1) on four medians: videos of its new channels, all search-page videos naming it, its two "towns" pages, and its "why" page. "Started recently" means joined in the last 92 days, or an older account whose whole video list is under about three months old. Across all states, 89 of 267 such channels (33%) have a typical video above 2,000 views.
+
+- **Oregon and Washington are the only states near the top on both this table and the search pages.** Together, 9 of their 13 recent entrants have a typical video above 2,000 views (69%, range 42 to 87%), against 80 of 254 everywhere else (31%, range 26 to 37%).
+- **Oregon has the best numbers of any state:** 4 of 5 recent channels above 2,000 views per typical video, a median typical video of 14,000 views, and all four of its channels under three months old are past both thresholds. The most recent of them (29 days old, the fourth to arrive) is also the largest, so the state was not full a month ago.
+- Colorado scores as well on this table but poorly on the search pages (median 1,735), so I trust it less. Maryland, Kansas, Alabama and Iowa look good on three to five channels each.
+- This is still thin: five channels in Oregon and eight in Washington. It is better evidence than the single page behind Michigan, and it is not proof.
+
+The recent channels in the two states and in Michigan:
+
+| State | Channel | Days since joined | Videos | Subscribers | Total views | Typical video (views) | Best video (views) | Numbered lists, % of titles |
+|---|---|---|---|---|---|---|---|---|
+| Michigan | [Vanished Michigan](https://www.youtube.com/channel/UC7gRbGex9l48YIQXw5_fU7g) | 6 | 3 | 1 | 235 | 56 | 809 | 100 |
+| Michigan | [Michigan Off The Map](https://www.youtube.com/channel/UCUiK5jKmI4L0RDl4pTA_GGw) | 32 | 9 | 193 | 37,132 | 424 | 19,000 | 22 |
+| Michigan | [Michigan Offmap](https://www.youtube.com/channel/UCzn9OdseP1fqHE90dA4AAEA) | 38 | 9 | 12 | 2,201 | 112 | 692 | 56 |
+| Michigan | [Michigan Look Again](https://www.youtube.com/channel/UCa9saVA-QAj1Bb9xxYUWuDQ) | 43 | 34 | 1,590 | 267,697 | 1,700 | 7,300 | 97 |
+| Michigan | [Hello Michigan](https://www.youtube.com/channel/UCM-Au9Nwmg7Hf8I9NlksHyA) | 51 | 15 | 1 | 142 | 6 | 35 | 60 |
+| Michigan | [Michigan Revealed](https://www.youtube.com/channel/UCmHxELJJXpzG24eetLp8X1Q) | 55 | 26 | 1,180 | 155,175 | 1,300 | 52,000 | 35 |
+| Michigan | [Michigan Uncovered](https://www.youtube.com/channel/UCEKELdiICI7ffzDgUo4zV3w) | 57 | 23 | 2,670 | 644,003 | 5,700 | 337,000 | 61 |
+| Michigan | [Hello Michigan](https://www.youtube.com/channel/UCnLNEWW7zb55-w4oHGpjI9Q) | 81 | 24 | 2,220 | 534,491 | 11,500 | 112,000 | 78 |
+| Michigan | [Hello Michigan](https://www.youtube.com/channel/UCeyAjmRtcWMU8JowHhgFxSA) | 1,458 | 10 | 5 | 1,470 | 72 | 597 | 100 |
+| Michigan | [Lost In The Mitten](https://www.youtube.com/channel/UCqIvO2pR1dCwLW6lbCIRaBQ) | 1,687 | 27 | 240 | 22,148 | 248 | 7,200 | 85 |
+| Michigan | [Michigan Beyond](https://www.youtube.com/channel/UCqECQSxocgkVaJhf9WKuubw) | 2,456 | 9 | 4 | 113 | 10 | 32 | 33 |
+| Michigan | [STATE ECHOES](https://www.youtube.com/channel/UCJ7CNNnV2C8NLE0EgEKFLCw) | 2,516 | 10 | 2 | 939 | 86 | 222 | 100 |
+| Michigan | [Postcard America](https://www.youtube.com/channel/UCFaI7LLY1Tlal-UHye3D5-w) | 7,172 | 15 | 3,050 | 425,522 | 17,000 | 80,000 | 0 |
+| Oregon | [Oregon Back Roads](https://www.youtube.com/channel/UC6Hag2pnT62QZnHmNTw_r1g) | 29 | 26 | 4,390 | 607,980 | 14,500 | 110,000 | 92 |
+| Oregon | [Oregon Reality](https://www.youtube.com/channel/UCtnqLi8X1_Mu-B984AnwzFg) | 51 | 15 | 2,950 | 406,013 | 14,000 | 121,000 | 93 |
+| Oregon | [Oregon Locals](https://www.youtube.com/channel/UC8JcGg4rLP-5mssZ2vrFQqA) | 68 | 15 | 2,610 | 408,860 | 13,000 | 148,000 | 67 |
+| Oregon | [Robert Hicks](https://www.youtube.com/channel/UCJSYnjC3JwFfo1EmKsFecTg) | 86 | 12 | 1,590 | 417,650 | 24,500 | 124,000 | 91 |
+| Oregon | [Hello Oregon](https://www.youtube.com/channel/UCTwA1rEqLcH4CBgGMW6HEyQ) | 260 | 16 | 492 | 66,334 | 1,149 | 22,000 | 62 |
+| Washington | [Untold Washington](https://www.youtube.com/channel/UCOgyCEZuRZqi2BvhnqxXI-g) | 24 | 21 | 483 | 285,317 | 6,900 | 52,000 | 86 |
+| Washington | [Washington Files](https://www.youtube.com/channel/UCBk51O81PwD3VQ1pEnoRvaA) | 59 | 16 | 629 | 141,191 | 4,750 | 58,000 | 88 |
+| Washington | [Unseen Washington](https://www.youtube.com/channel/UC0OtVCbtvRfBb5pPXZKid8Q) | 66 | 30 | 3,220 | 1,213,312 | 19,000 | 271,000 | 69 |
+| Washington | [Washington Postcards](https://www.youtube.com/channel/UC7z_OjUDcIkKZF01HTySo3g) | 82 | 13 | 1,520 | 293,573 | 7,000 | 112,000 | 50 |
+| Washington | [Evergreen Table](https://www.youtube.com/channel/UCMHrjnTNdKGR-JWYRW86-ZA) | 100 | 13 | 2,370 | 39,023 | 1,200 | 17,000 | 100 |
+| Washington | [Unfiltered Washington](https://www.youtube.com/channel/UCTMorHYS7eNL0tNHdSdkxXQ) | 185 | 4 |  | 282 | 89.5 | 137 | 75 |
+| Washington | [Hello Washington](https://www.youtube.com/channel/UClCBLpO2d3d3Fgh-HC4a1Uw) | 2,289 | 17 | 69 | 23,069 | 240 | 14,000 | 62 |
+| Washington | [Eden Washington](https://www.youtube.com/channel/UCJFlOO8Pk99cspnz4aGiCkQ) | 3,260 | 16 | 1,150 | 177,429 | 5,250 | 34,000 | 62 |
+| Washington | [Washington Living](https://www.youtube.com/channel/UCxe1QjJknal6G04pWSvnjVQ) | 3,550 | 17 | 1,310 | 108,144 | 1,400 | 34,000 | 100 |
+
+### 6. The risk that grew: this is a copied format
+
+- **211 of the 369 one-state channels share the rest of their name with a channel in another state**, and 110 of the 181 new ones do:
+
+| Rest of the name once the state is removed | Channels | States | …new | …at both thresholds | Countries shown |
+|---|---|---|---|---|---|
+| hello | 48 | 42 states | 15 | 6 | India, United States |
+| uncovered | 25 | 21 states | 14 | 13 | Georgia, Spain, United States |
+| revealed | 13 | 13 states | 12 | 8 | Brazil, Georgia, Netherlands, United States |
+| secrets | 11 | 11 states | 3 | 3 | Pakistan, United States |
+| untold | 10 | 10 states | 8 | 1 | Brazil, Ukraine, United States, Vietnam |
+| hidden | 10 | 10 states | 5 | 2 | Spain, United States |
+| living | 9 | 9 states | 4 | 6 | Canada, United Kingdom, United States |
+| look again | 7 | 6 states | 6 | 2 | United States |
+| off the map | 5 | 5 states | 3 | 1 | United States |
+| unfiltered | 5 | 5 states | 0 | 1 | United States |
+| unseen | 4 | 4 states | 3 | 1 | United States |
+| raw | 4 | 4 states | 0 | 0 |  |
+
+- The titles repeat too, often word for word: "… Places in [State] the Mob Used to Control" appears on 107 videos from 101 channels in 48 states; "… Locals Drive [3] Hours For" on 160 videos in all 50 states; "FORBIDDEN Places in [State] You're Not Allowed To Visit" on 35 videos in 24 states.
+- Country shown on the 181 new channels: United States 84, not shown 73, Pakistan 7, Brazil 5, and eight other countries with one or two each. This is what the owner declares.
+- **This is the pattern YouTube's July 2026 wording describes** ("mimics existing formats or stories to a degree that the videos feel interchangeable", "giving the impression of mass production"; see Step 8). I cannot see from outside whether any of these channels has been accepted for monetization, refused, or will be removed. The 62-to-92-day group being at 78% says they survive at least three months.
+- **Crowding is rising but has not yet clearly cut results.** 146 of the 369 channels were created in the last 61 days. Among channels 31 to 61 days old, 12 of 41 that entered a state with one or two earlier recent channels are past both thresholds (29%), against 10 of 41 that entered a state with three or more (24%): a small difference on small numbers.
+
+### What round two changed
+
+| Part of the recommendation | Round one | Round two | How sure now |
+|---|---|---|---|
+| Format: a channel about one US state | 32 of 73 small channels broke out | 123 of 354; new channels 2.5 times as likely to reach both thresholds as others | **Firm** |
+| Reaching both thresholds in 14 days | Rare (3 examples) | Rare: 3 of 36 had the subscribers, 1 had both | **Firm that it is rare** |
+| Reaching them in about three months | 8 of 29 | 54 of 181 (18% to 30% depending on how found) | Fairly firm |
+| Kind of video | "Why" documentaries on land and water; limit lists | A mix; food, forbidden places, local habits, "why"; land and history do poorly | Fairly firm; my earlier advice is withdrawn |
+| State | Michigan (one search page) | Oregon, with Washington as the alternative (all 50 states compared) | Moderate: small numbers per state, and the state matters less than the channel |
+| Monetization approval for this format | My reading of the rules | Unchanged, and the copying is more visible than I first reported | **Unknown: the main risk** |
+
+### The recommendation (revised after round two)
+
+**Start one channel about one US state. The state is Oregon; Washington is the alternative. Publish every two days, about half to two thirds list videos and the rest single-subject explainers, built on the idea families that work across states, with your own research and wording rather than the copied titles.**
+
+**Why this format.** It is now the best-supported finding in the report. On 369 channels in 50 states, a new one-state channel was about two and a half times as likely to be past 1,000 subscribers and an estimated 4,000 watch hours as a new channel on another subject (54 of 181 against 30 of 251), the result repeated in a sample that did not overlap the first, and it has the best subscriber conversion measured (0.49 to 0.50 per 100 views). It fits your production choice: these channels are AI or stock voice over photographs, maps and stock footage, 24 minutes long.
+
+**Why Oregon.** See "Round two", part 5. In short: it is where recent entrants most consistently get views (4 of 5, against 33% across all states), it has the highest typical views of any state measured (new channels' videos: median 16,500, 69% past 10,000), and it is near the top on the separate search-page measure. Washington is close behind on both and has almost twice the population. I would not start in both: every channel past the thresholds is a one-state channel.
+
+**What kind of video.** Not the land-and-water "why" documentaries I first proposed; those measure near the bottom. The table in "Round two", part 4, is the menu. The ten ideas below take the families with the highest rates and, where possible, the ones Oregon channels have used least:
+
+| Video idea (title family) | Videos, all states | Median views, all states | % with 10,000+, all states | Oregon: videos so far | Oregon: best so far (views) | Washington: videos so far | Washington: best so far (views) |
+|---|---|---|---|---|---|---|---|
+| Forbidden places / not allowed to visit | 48 | 13,500 | 54.2 | 2 | 94,000 | 2 | 102,000 |
+| Winter / weather outlook | 56 | 10,500 | 51.8 | 0 | 0 | 0 | 0 |
+| Foods only this state eats | 85 | 7,800 | 44.7 | 2 | 110,000 | 4 | 31,000 |
+| Restaurants, diners, burger / pizza / BBQ joints (other) | 541 | 5,600 | 39 | 21 | 148,000 | 23 | 182,000 |
+| Why ... (explainer question) | 167 | 3,800 | 36.5 | 0 | 0 | 3 | 29,000 |
+| Stores, malls and chains that closed or vanished | 109 | 5,000 | 35.8 | 3 | 26,000 | 4 | 65,000 |
+| Most hated towns | 141 | 4,400 | 35.5 | 3 | 124,000 | 6 | 35,000 |
+| Rich towns / old money / mansions | 160 | 3,200 | 35 | 0 | 0 | 4 | 6,500 |
+| Food places locals drive hours for | 289 | 4,500 | 34.9 | 10 | 148,000 | 10 | 182,000 |
+| Best / most beautiful / charming small towns | 348 | 4,850 | 34.2 | 7 | 38,000 | 14 | 36,000 |
+| Weird / strange / bizarre things | 112 | 2,750 | 32.1 | 0 | 0 | 2 | 31,000 |
+| Places the mob controlled / mafia | 222 | 2,250 | 30.6 | 3 | 32,000 | 6 | 112,000 |
+| How people here talk / things only they say or do | 49 | 3,400 | 30.6 | 2 | 110,000 | 0 | 0 |
+| Only locals know / tourists never see | 494 | 3,050 | 29.4 | 12 | 54,000 | 15 | 271,000 |
+| Megaprojects / construction that will change the state | 118 | 764.5 | 26.3 | 2 | 60,000 | 4 | 25,000 |
+| History of a place / rise and fall / what happened to | 277 | 1,000 | 26 | 0 | 0 | 2 | 31,000 |
+| Things that are gone / remember when | 367 | 1,800 | 25.6 | 2 | 32,000 | 8 | 112,000 |
+| Abandoned places | 60 | 853 | 25 | 0 | 0 | 0 | 0 |
+| Nobody wants to live here / empty towns / cheap homes | 300 | 1,400 | 24.3 | 3 | 64,000 | 2 | 737 |
+| State is hiding something / nobody notices | 25 | 3,200 | 24 | 0 | 0 | 0 | 0 |
+| Roads and highways | 52 | 974 | 23.1 | 0 | 0 | 0 | 0 |
+| People are leaving / exodus | 89 | 996 | 20.2 | 1 | 121,000 | 1 | 17,000 |
+| Dangerous / safest places | 113 | 1,200 | 19.5 | 1 | 54,000 | 3 | 58,000 |
+| Dying / disappearing / ghost towns | 264 | 1,000 | 18.2 | 4 | 39,000 | 4 | 34,000 |
+| Lakes, rivers, parks, land | 315 | 958 | 18.1 | 1 | 426 | 6 | 84,000 |
+| Retire here / cheap living / off grid | 441 | 1,200 | 14.5 | 5 | 64,000 | 11 | 18,000 |
+| New laws / things now illegal | 97 | 199 | 14.4 | 2 | 15,000 | 1 | 28 |
+| Poorest / struggling towns | 20 | 1,200 | 5 | 0 | 0 | 1 | 3,700 |
 
 **What you give up by choosing this.**
-- **Science explainers' better subscriber conversion** (0.57 to 0.88 per 100 views for new channels against 0.42), which is the scarce resource for your target.
-- **Option B's higher floor** (typical small-channel video 869 views against 544) and its more durable, less copied subject matter.
-- **The titles with the highest measured lift** ("Geologists just found…", "most hated towns"), because they are misleading or unfair. Expect somewhat lower reach than the channels that use them.
-- **A national audience.** One region caps the ceiling; if the channel works you can widen from Michigan to the Great Lakes states later, as Real New England does with six states.
-- **Certainty about the state.** If the first six to eight videos get no traction, the format evidence still stands; change the state or the angle before abandoning the lane.
+- **Certainty of approval.** The views and subscribers are measured. Whether YouTube accepts a channel in a format this widely copied is not, and that risk is higher than I reported in round one.
+- **The titles that measure best but are unfair or excluded:** "most hated towns" (43% beat their own channel) and mob stories (true crime, which you ruled out).
+- **The largest idea family, at least at first.** Restaurant lists are 541 of the 5,310 videos and do well, but they show real businesses, and AI or stock pictures of a real restaurant would be misleading. Add them only when you have photographs you are allowed to use.
+- **A national audience and a higher pay rate.** One state caps the ceiling, and list videos about towns may be classed with entertainment and earn less than documentary subjects.
+- **Options B and C from round one** (industry and machines; everyday life in past decades), which are less copied and probably longer-lived, but whose new channels reach the thresholds less often.
+- **Certainty about the state.** If eight to ten videos get no traction, the format evidence still stands; change the ideas first, then the state.
 
 ### What 14 days requires, in numbers
 
 | Requirement | Number | Basis |
 |---|---|---|
-| Views for 1,000 subscribers | about 240,000 (170,000 to 330,000) | 0.42 subscribers per 100 views, middle half 0.30 to 0.59 (measured, 66 channels) |
+| Views for 1,000 subscribers | about 200,000 (156,000 to 270,000) | 0.49 subscribers per 100 views, middle half 0.37 to 0.64 (87 new one-state channels) |
 | Views for 4,000 watch hours | about 50,000 | 24-minute videos, viewers watching 20% (assumed) |
-| Videos you would publish in 14 days | 5 to 7 | your plan of one every 2 to 3 days |
-| So each video must average | about 35,000 to 50,000 views, or one video must pass about 150,000 | arithmetic |
-| How often a new channel's typical video does that | Rarely: the median video of a new channel has 57 views; 17% of new channels have any video over 30,000 | Step 6 |
-| Channels that did it inside about 15 days of their first upload | 3 found (American Archive, AWM Cold War, Iowa Views) among 117 measured channels aged 30 days or less | Step 6 |
+| Videos you would publish in 14 days | 7 | one every two days |
+| So each video must average | about 30,000 views, or one must pass about 150,000 | arithmetic |
+| How often a new one-state channel has a video past 30,000 | 60 of 160 (38%) | Round two, part 1 |
+| Channels with 1,000 subscribers inside two weeks of their first upload | 3 of 36 (8%) | Round two, part 2 |
+| Channels with both thresholds at two to three months old | 28 of 36 (78%, flattering) down to about 18% on the least tilted sample | Round two, parts 1 and 2 |
 
-If the reported rise to 8,000 hours on 1 February 2027 is real, it changes little here: 8,000 hours is about 100,000 views on the same assumption, still well below what 1,000 subscribers needs. Check the date yourself and, if it is real, aim to apply before it.
+If the reported rise to 8,000 hours on 1 February 2027 is real, it changes little: 8,000 hours is about 100,000 views on the same assumption, still below what 1,000 subscribers needs. Check the date yourself and, if it is real, aim to apply before it.
 
 Money: views collected before the channel is accepted earn nothing. After acceptance, the one real data set on new small channels shows median monthly earnings peaking at $88 in the second month.
+
+**When to judge it** (my reading of the numbers, not a measured rule). New channels past the thresholds have 23 videos out; those not there have 13. By about your tenth video a working channel in this format normally has at least one video past 30,000 views. If twelve videos have gone out and none has passed 5,000, change the ideas before changing anything else.
 
 ### Channel names
 
@@ -831,51 +1143,54 @@ None of these handles had a channel on 3 December 2026 (`data/handle_check.csv`)
 
 | Name | Handle checked | Note |
 |---|---|---|
-| **Michigan Explained** | @MichiganExplained | My first choice: says the state (one-state channels did best) and says "explained", not "lists" |
-| Great Lakes Explained | @GreatLakesExplained | Wider from day one; use it if you want room for Ohio, Wisconsin and Minnesota |
-| Two Peninsulas | @TwoPeninsulas | Distinctive, but does not contain a word people search for |
-| Third Coast Files | @ThirdCoastFiles | "Third Coast" is a nickname for the Great Lakes shore |
-| Up North Explained | @UpNorthExplained | Northern Michigan and the Upper Peninsula only |
-| The Michigan Ledger | @TheMichiganLedger | Suits number-based videos |
-| Freshwater Country | @FreshwaterCountry | Regional, no state name |
-| Why Michigan | @WhyMichigan | Matches the "Why…" title rule |
+| **Oregon Explained** | @OregonExplained | My first choice: names the state, and "explained" is not one of the copied patterns |
+| Oregon By The Numbers | @OregonByTheNumbers | Suits lists built on census and state data |
+| Oregon Answers | @OregonAnswers | Suits "why" videos |
+| Oregon County by County | @OregonCountyByCounty | Suits "every county" videos |
+| Plain Oregon | @PlainOregon | Short |
+| Oregon In Detail | @OregonInDetail | |
+| Ask Oregon | @AskOregon | |
+| Washington State Explained | @WashingtonStateExplained | If you choose Washington; "State" avoids confusion with Washington, D.C. |
+| Evergreen State Explained | @EvergreenStateExplained | Washington, without the state's name |
 
-Avoid the patterns the copy channels use: "Hello [State]", "[State] Uncovered / Revealed / Untold / Secrets / Pulse / Look Again". A reviewer and a viewer will both file you with them.
+@WhyOregon is taken. **Avoid the copied patterns:** "Hello [State]" (48 channels), "[State] Uncovered" (25), "Revealed" (13), "Secrets" (11), "Untold", "Hidden", "Living", "Look Again", "Off the Map", "Unfiltered", "Unseen", "Raw", "Files", "Pulse", "Finding", "Field Notes". A reviewer and a viewer will both file you with them.
 
 ### Title rules
 
-From Step 7, top-lane sample (1,291 titles, 62 small channels, baseline breakout rate 20.3%).
+From round two unless marked (5,310 long videos from 352 small one-state channels; 25% of all of them pass 10,000 views and 21% beat their own channel's median threefold).
 
-1. **Name the place in the title, every time.** All 40 of the biggest breakouts do.
-2. **State one tension about the place in plain words.** People leaving it, something under it, something you cannot do there. Leaving / dying / worst titles: 25% (31 of 126).
-3. **Open with "Why" when the video answers a question:** 28% (32 of 115). Do not open with "What": 2 breakouts in 23 titles.
-4. **Use "hidden", "hiding" or "under" only when the video shows a specific thing:** 28% (31 of 111).
-5. **Prefer land and water subjects to town rankings:** rivers, lakes and what lies beneath 24% (36 of 148) against 21% for towns and cities.
-6. **Drop the worn-out words.** "Abandoned / forgotten / lost / vanished" 12% (14 of 120); "really / actually / truth" 13% (9 of 67); "still" 13% (4 of 30, small sample).
-7. **Do not put the year or the cost in the title:** year 16% (20 of 125), cheap / cost / retire 15% (11 of 72).
-8. **Length is free:** 50 to 90 characters is where 82% of titles sit and it neither helps nor hurts. Do not pad.
-9. **Lists are allowed, not required.** Numbered lists are a third of breakouts and 18% break out against 21% for the rest. Alternate: about two single-subject "why" videos for each list, and build every list on a published number.
-10. **Never announce a discovery that did not happen, and never rank real towns as "hated" or "dangerous" without a named source.** Those titles measure well and are the ones most likely to cost you monetization (Step 8).
-11. **Make the video 20 to 30 minutes.** The median breakout video in this lane is 26 minutes.
+1. **Name the state, or a town in it, in every title.** That is the format.
+2. **Mix lists and single-subject videos, roughly half and half up to two thirds lists.** Mixed channels: 41% broke out and 39% of new ones are past both thresholds; all-list channels: 32% and 26%. Inside a channel the two kinds of video do equally well.
+3. **Choose the idea before the words.** Families with more than a third of videos past 10,000 views: forbidden places (54%), winter and weather outlook (52%), foods only this state eats (45%), restaurants (39%), "Why…" (36.5%), shops and chains that vanished (36%), rich towns (35%), best small towns (34%).
+4. **Skip the ideas that do not pay for the effort:** retiring cheaply (14.5%), new laws (14%), dying and ghost towns (18%), lakes, rivers and land (18%), dangerous places (19.5%), abandoned places (6% beat their own channel).
+5. **Open with "Why" when the video answers a question:** 34% of such titles pass 10,000 views and 23.5% beat their own channel (188 titles), a little above average. This is the one round-one rule that held.
+6. **Do not rely on "hidden" or "secret".** Round one put these at 28%; on 223 titles they now beat their own channel 13% of the time, below the 20% average.
+7. **Do not copy a title word for word.** The same sentence already exists in dozens of states; take the idea, change the angle, and build every list on a source you can name on screen (census, state agency, the business's own history).
+8. **Do not rank real towns as "hated", "worst" or "dangerous".** "Most hated" measures well and "dangerous" does not; both label real places on no evidence, and the mob titles are true crime, which you excluded.
+9. **Weather and law videos only from a published source** (the official seasonal outlook, the text of the statute). A title must not promise what the video cannot show.
+10. **Make the video 22 to 29 minutes.** That is the middle half for new channels past the thresholds (median 24), and for the others too, so length will not rescue a weak idea.
+11. **Publish every two days.** New channels past the thresholds: 3.5 a week (middle half 2.5 to 5.4); same-age channels not there: 2.6.
 
 ### Ten first video ideas
 
-These are working titles that follow the rules above. The facts behind them are from general knowledge, not from this data set, so **verify every one against a primary source before scripting**; change the title if the fact does not hold exactly.
+Working titles in my own wording, each from a family in the table above. The facts are from general knowledge, not from this data set, so **verify every one against a primary source before scripting** and change the title if the fact does not hold exactly.
 
-| # | Working title | Type | Why it is on the list |
-|---|---|---|---|
-| 1 | Why Almost Nobody Lives in Michigan's Upper Peninsula | Why, land | Same question as "Why So Few People Live In Northern Michigan" (104,000 views in two weeks). Not guaranteed: two "how people live in the Upper Peninsula" videos in the sample have 62,000 and 1,500 |
-| 2 | The 1,000-Foot Ships That Can Never Leave the Great Lakes | Water, machines | Ships and lakes; the freighter and car-ferry videos in the sample reached 138,000 and 226,000 |
-| 3 | Why Michigan Got the Upper Peninsula Instead of Toledo | Why, history | A border story with a clear tension; no video on it appears anywhere in the sample |
-| 4 | What Is Hidden 1,200 Feet Under Detroit | Hidden, under | A real place (the salt mine) behind a "hidden / under" title, so the title is honest. The only video in the sample that mentions it, with a news-style title, has 1,200 views |
-| 5 | Lake Superior Sits in a Crack That Almost Split North America | Land and water | Geology of a named lake without a fake discovery claim |
-| 6 | Why One Lock in Michigan Carries Almost All of America's Iron Ore | Why, industry | Infrastructure with stakes; links to the industry format (Option B) |
-| 7 | Why Michigan's Great Pine Forest Was Gone in 50 Years | Why, industry past | Lumber-era history; archive photographs are plentiful and public domain |
-| 8 | The Michigan Town Buried Under a Sand Dune | Under, place | A single-place story; avoids the worn-out "ghost town / abandoned" wording |
-| 9 | What a Ford Worker's $5 Day Bought in Detroit | Everyday past life | Bridges to Option C; prices can be sourced from Bureau of Labor Statistics records |
-| 10 | 10 Michigan Towns That Lost the Most People, Ranked by Census Data | List on a published number | The one list in the first ten, built so that no town is labelled on opinion |
+| # | Working title | Family (share past 10,000 views, all states) | Oregon videos so far in that family | What to check first |
+|---|---|---|---|---|
+| 1 | 12 Foods Oregon Invented or Made Famous (Tater Tots Are One) | Foods only this state eats (45%) | 2, best 110,000 | Origin of each food: tater tots, marionberries, hazelnut share of the US crop |
+| 2 | Why Oregon Banned Pumping Your Own Gas for 72 Years | "Why…" (36.5%) | 0 | Dates of the ban and of its repeal; what the law says now |
+| 3 | 11 Places in Oregon the Public Is Not Allowed to Enter, and Who Decided | Forbidden places (54%) | 2, best 94,000 | Current access rules for each place, from the managing agency |
+| 4 | 15 Oregon Place Names Visitors Always Say Wrong | How people here talk (31%) | 2 | Pronunciations from a state or local source |
+| 5 | Why Nobody Can Own a Beach in Oregon | "Why…" (36.5%) | 0 | The 1967 beach law and what came before it |
+| 6 | 10 Stores Every Oregonian Shopped At That No Longer Exist | Shops and chains that vanished (36%) | 3, best 26,000 | Founding and closing dates; rights to old photographs |
+| 7 | 9 Strange Things in Oregon That Are Completely Real | Weird and strange things (32%) | 0 | Each claim (smallest park, largest living organism, the lake that drains) |
+| 8 | Why Most Oregonians Live in One Valley | "Why…" (36.5%) | 0 | The share of the population in the Willamette Valley, from census data |
+| 9 | What the Official Winter Outlook Says for Each Part of Oregon | Winter and weather outlook (52%) | 0 | The current published outlook; say plainly that it is a forecast |
+| 10 | 12 Things Oregonians Do That Confuse Everyone Else | Only locals know (29%) | 12, best 54,000 | Each habit against a law or a survey, not a stereotype |
 
-Publish in roughly this order, one every two to three days, and judge the lane after eight to ten videos, not after two: the 40 new channels with a hit and a complete video list had a median of 2 videos over 30,000 views out of 15 uploaded (middle half: 1 to 4).
+Six lists and four single-subject videos. Publish in roughly this order, one every two days. Add restaurant and food-place lists (the largest family, 39%) once you have photographs you are allowed to use.
+
+**How to keep it on the right side of the rules** (Step 8): write each script from sources you name on screen, use real photographs and maps of the real places with their credits, tick the AI disclosure box for any realistic AI picture of a real place, vary the structure from video to video, and run one channel, not a set of state copies.
 
 ## What this research cannot tell you
 
@@ -897,6 +1212,8 @@ Publish in roughly this order, one every two to three days, and judge the lane a
 
 **Sources I could not open.** The earnings studies and YouTube's policy pages were blocked from this environment, so Steps 1 and 8 rely on search-engine extracts of those pages. Two items need your own check before you rely on them: the reported rise to 8,000 watch hours for new applicants on 1 February 2027, and my reading that a stock AI voice needs no disclosure.
 
+**Round two has its own limits.** The second sample was built to find one-state channels, so it says nothing new about the other formats. It was found through search pages for videos uploaded in the last month, which favours channels that are active and doing well right now; channels that stopped uploading are missing, which is why the 78% figure for two-to-three-month-old channels is too high. State-level figures rest on 2 to 13 recent channels per state. The idea families are my own word rules: a video can sit in several, 31% sit in none, and a family's rate reflects the channels that make it as well as the idea. Whether a channel is "faceless" was not checked video by video. Monetization status is invisible from outside, so "past both thresholds" means the public numbers are there, not that YouTube accepted the channel. Populations and the facts behind the ten video ideas are from general knowledge and need checking.
+
 **What nobody can measure from outside.** Whether your scripts and thumbnails will be as good as the channels that broke out, and how YouTube's reviewers will judge an AI-voiced channel in early 2027.
 
 ## Where the raw data is
@@ -911,6 +1228,11 @@ Everything is in the `research/` folder of the repository.
 | `data/channel_videos.csv` | Their latest long videos (up to 30 each): title, views, upload age, length |
 | `data/young_channel_rss.csv` | Exact upload dates and views for the latest 15 uploads of new and restarted channels |
 | `data/state_check_results.csv` | The 18 extra search pages used to compare states |
+| `data/deep_search_pages.csv`, `data/deep_search_results.csv` | Round two: the 207 extra search pages (all 50 states, Michigan and Great Lakes topics) and every video on them |
+| `data/deep_channels.csv`, `data/deep_channel_videos.csv` | Round two: the 642 extra channels and their 13,309 listed videos |
+| `data/deep_young_channel_rss.csv` | Round two: exact upload dates and views for 356 of those channels |
+| `data/tables/deep*.csv` | Round two tables: the 369 one-state channels, state scores, idea families, every tagged video, look-alike names |
+| `data/handle_check.csv` | The channel handles checked and what each returned |
 | `data/tables/` | Every table in this report as a CSV, plus longer versions (all new channels, all breakout titles, the full proof lists) |
 | `data/notes/` | Full notes for Step 1 (earnings) and Step 8 (policy), including rejected sources |
 | `scripts/` | The code that collected and analysed the data, numbered in the order it was run |

@@ -1,7 +1,7 @@
 name_rest,channels,states,new,at_both,countries
-hello,47,"Alabama, Arizona, Arkansas, California, Connecticut, Delaware, Georgia, Hawaii, Idaho, Indiana, Iowa, Kansas, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Michigan, Minnesota, Mississippi, Montana, Nebraska, Nevada, New Hampshire, New Jersey, New Mexico, New York, North Dakota, Ohio, Oklahoma, Oregon, Pennsylvania, Rhode Island, Tennessee, Texas, Utah, Vermont, Virginia, Washington, Wisconsin, Wyoming",14,6,"India, United States"
+hello,48,"Alabama, Alaska, Arizona, Arkansas, California, Connecticut, Delaware, Georgia, Hawaii, Idaho, Indiana, Iowa, Kansas, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Michigan, Minnesota, Mississippi, Montana, Nebraska, Nevada, New Hampshire, New Jersey, New Mexico, New York, North Dakota, Ohio, Oklahoma, Oregon, Pennsylvania, Rhode Island, Tennessee, Texas, Utah, Vermont, Virginia, Washington, Wisconsin, Wyoming",15,6,"India, United States"
 uncovered,25,"Arizona, California, Connecticut, Georgia, Idaho, Illinois, Indiana, Kansas, Louisiana, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Nevada, New Jersey, North Dakota, Ohio, Pennsylvania, South Carolina, Vermont",14,13,"Georgia, Spain, United States"
-revealed,12,"Alabama, Arizona, California, Colorado, Illinois, Indiana, Kentucky, Massachusetts, Michigan, Mississippi, Rhode Island, Wisconsin",12,8,"Brazil, Georgia, Netherlands, United States"
+revealed,13,"Alabama, Arizona, California, Colorado, Illinois, Indiana, Kentucky, Massachusetts, Michigan, Mississippi, Nevada, Rhode Island, Wisconsin",12,8,"Brazil, Georgia, Netherlands, United States"
 secrets,11,"Georgia, Idaho, Indiana, Kentucky, Louisiana, Minnesota, New York, Ohio, South Carolina, Tennessee, West Virginia",3,3,"Pakistan, United States"
 untold,10,"Colorado, Illinois, Indiana, Louisiana, Massachusetts, Minnesota, Pennsylvania, Tennessee, Washington, West Virginia",8,1,"Brazil, Ukraine, United States, Vietnam"
 hidden,10,"Indiana, Kansas, Kentucky, Massachusetts, Missouri, New Mexico, Oklahoma, Utah, West Virginia, Wisconsin",5,2,"Spain, United States"
@@ -9,22 +9,23 @@ living,9,"Georgia, Maryland, North Carolina, Ohio, Pennsylvania, Tennessee, Texa
 look again,7,"Florida, Georgia, Illinois, Michigan, New York, Texas",6,2,United States
 off the map,5,"California, Massachusetts, Michigan, Ohio, Pennsylvania",3,1,United States
 unfiltered,5,"Illinois, Ohio, South Carolina, Washington, West Virginia",0,1,United States
+unseen,4,"Alaska, Kentucky, Texas, Washington",3,1,United States
 raw,4,"Massachusetts, Michigan, South Carolina, Texas",0,0,
 faded,4,"Missouri, Texas, West Virginia, Wisconsin",1,0,"Nigeria, United States"
-unseen,4,"Alaska, Kentucky, Texas, Washington",3,1,United States
-pulse,4,"Colorado, Florida, Texas, Virginia",1,4,"Pakistan, United States"
 files,4,"California, Colorado, New Mexico, Washington",3,1,United States
+pulse,4,"Colorado, Florida, Texas, Virginia",1,4,"Pakistan, United States"
 finding,4,"Louisiana, Mississippi, Ohio, South Carolina",2,3,United States
 views,3,"Iowa, Maryland, Utah",3,2,Pakistan
+discovering,3,"Louisiana, Tennessee, Wisconsin",3,1,United States
 reality,3,"Oregon, Texas, Wisconsin",2,2,Pakistan
 eden,3,"Massachusetts, Oklahoma, Washington",2,2,United States
 hometowns,3,"California, Michigan, Minnesota",1,3,United States
-discovering,3,"Louisiana, Tennessee, Wisconsin",3,1,United States
+inside,3,"California, Florida, Mississippi",1,1,United States
 back roads,2,"Colorado, Oregon",1,2,"Brazil, United States"
 backstory,2,"Iowa, Oklahoma",2,2,United States
 exposed,2,"Florida, Illinois",2,0,
-inside,2,"California, Florida",0,1,United States
 fading,2,"Kentucky, South Dakota",2,0,United States
+fieldnotes,2,"Nebraska, New Mexico",1,0,India
 off the record,2,"Michigan, Ohio",0,0,
 left behind,2,"Iowa, Montana",2,0,United States
 postcards,2,"Virginia, Washington",1,2,"Italy, United Kingdom"

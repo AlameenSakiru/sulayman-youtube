@@ -1,5 +1,7 @@
 ## Step 9. The top three options, and the pick
 
+*This is the first-round comparison of the three formats. Option A was re-measured on a much larger sample afterwards; see "Round two" below, which replaces its state and video-type advice.*
+
 The three options are formats, not keyword lanes, because Step 3 showed the format cut separates channels far better. All numbers come from the finalist table in Step 6.
 
 ### Option A. One US state or region: its towns, land, water and local history

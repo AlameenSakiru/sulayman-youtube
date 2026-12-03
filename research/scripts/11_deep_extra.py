@@ -66,6 +66,26 @@ def main():
     ta.to_csv(os.path.join(OUT, "deep2_a_replication_clean.csv"), index=False)
     print("\nA/B\n", ta.T.to_string())
 
+    # lists against other videos, on the cleaned group
+    ts = pd.DataFrame([D.summary(g, str(k)) for k, g in ex.groupby("style", observed=True)])
+    ts.to_csv(os.path.join(OUT, "deep2_b_list_vs_not_clean.csv"), index=False)
+    print("\nLIST STYLE (cleaned group)\n", ts.T.to_string())
+
+    # crowding: same age (31-61 days), by how many recently started channels were already in the state
+    recent = ex[ex.new.astype(bool) | ex.restarted.astype(bool)]
+    a = ex[(ex.days_since_joined >= 31) & (ex.days_since_joined <= 61)].copy()
+    a["earlier"] = [int(((ex.state == r.state) & (ex.days_since_joined > r.days_since_joined) & (ex.days_since_joined <= 183)).sum()) for r in a.itertuples()]
+    rows = []
+    for lab, g in [("none", a[a.earlier == 0]), ("one or two", a[(a.earlier >= 1) & (a.earlier <= 2)]), ("three or more", a[a.earlier >= 3])]:
+        rows.append({"earlier_channels_in_state_joined_within_183_days": lab, "channels_aged_31_to_61_days": len(g), "at_both": int(g.both.sum()),
+                     "pct": round(100 * g.both.mean(), 0) if len(g) else np.nan, "ci95": A.ci(int(g.both.sum()), len(g)),
+                     "median_typical_video": g.median_views_listed.median()})
+    tcw = pd.DataFrame(rows)
+    tcw.to_csv(os.path.join(OUT, "deep2_j_crowding_same_age.csv"), index=False)
+    print("\nCROWDING, same age\n", tcw.to_string(index=False))
+    print("   one-state channels joined in the last 61 days:", int((ex.days_since_joined <= 61).sum()), "of", len(ex),
+          "| started recently (new or restarted):", len(recent))
+
     # c. how found
     s = pd.read_csv(os.path.join(DATA, "deep_search_results.csv"))
     var = s.groupby("channel_id")["variant"].agg(set)
