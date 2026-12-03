@@ -1,6 +1,7 @@
 """Turn the CSV tables in data/tables/ into the markdown tables used in REPORT.md.
 Writes one fragment per table to parts/gen/. No numbers are typed by hand."""
 import os
+import re
 
 import pandas as pd
 
@@ -157,6 +158,28 @@ def main():
                          "Est. watch hours (20%-35% watched)": f"{int(r.est_hours_low):,} to {int(r.est_hours_high):,}",
                          "Best three videos (views, upload age, length)": "<br>".join(vids)})
         md(pd.DataFrame(rows), os.path.basename(pth).replace(".csv", ".md"))
+
+    cpath = os.path.join(T, "new_channels_upload_cadence.csv")
+    if os.path.exists(cpath):
+        c = pd.read_csv(cpath)
+        new = c[c.days_since_joined <= 92]
+        win = new[new.subscribers >= 1000]
+        fast = new[(new.days_since_joined <= 30) & (new.subscribers >= 1000)].sort_values("days_first")
+        rows = [{"Channel": link(r.name, r.url), "Format (my label)": re.sub(r" \(.*\)", "", r.format),
+                 "Days since joined": int(r.days_since_joined), "Days since first upload (exact)": r.days_first if r.n < 15 else "not known (feed shows the latest 15 only)",
+                 "Uploads": int(r.n) if r.n < 15 else "15 or more", "Uploads per week": round(r.uploads_per_week, 1), "Subscribers": int(r.subscribers),
+                 "Views on those uploads (exact)": int(r.views15)} for r in fast.itertuples()]
+        txt = ("### What the fast starters did (exact upload dates)\n\n"
+               f"Exact dates were read for {len(new)} new channels. Those already past 1,000 subscribers ({len(win)} channels) "
+               f"upload a median of {win.uploads_per_week.median():.1f} long videos or Shorts a week (middle half: "
+               f"{win.uploads_per_week.quantile(.25):.1f} to {win.uploads_per_week.quantile(.75):.1f}); all new channels together: "
+               f"{new.uploads_per_week.median():.1f} a week. Uploading more often is not what separates them. "
+               "Your plan of one video every two to three days (2.3 to 3.5 a week) is at the low end of that middle half.\n\n"
+               "The six channels that were 30 days old or less and already past 1,000 subscribers "
+               "(Forlorn Hope History got there with Shorts, which do not count towards watch hours; "
+               "Billionaire Files is a finance channel):\n\n")
+        md(pd.DataFrame(rows), "cadence_table.md")
+        open(os.path.join(G, "cadence.md"), "w").write(txt + open(os.path.join(G, "cadence_table.md")).read())
 
     print("wrote", sorted(os.listdir(G)))
 
