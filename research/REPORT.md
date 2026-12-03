@@ -6,41 +6,39 @@ Measured on 3 December 2026 from YouTube's public pages. Every number below is f
 
 **Your Step 0 answers:** audience US, Canada, UK and Australia; AI voice with AI or stock visuals; one video every two to three days; target 1,000 subscribers and 4,000 watch hours. You ticked "no restrictions" together with three subjects to avoid, so I avoided true crime, finance and AI tools, and disasters and tragedy, and measured them only for comparison.
 
-**This report was revised after a second, deeper round of measurement** (you asked for it because the first recommendation did not sound confident). The second round added 207 search pages and 642 channels, all aimed at the recommended format. It confirmed the format, and it overturned two things I had recommended: the state (Michigan) and the kind of video ("why" documentaries about land and water). The first-round steps are kept below as they were; "Round two" and the recommendation after it are new.
+**This report went through three rounds.** Round one compared 31 subject lanes. Round two tested the leading format (channels about one US state) on a much larger sample and confirmed its numbers. You then said you cannot take the risk that YouTube refuses the channel for monetization, so round three looked for the strongest format without that problem. **The final pick is from round three.** The earlier rounds are kept below as they were written.
 
-**The pick: a channel about one US state, and the state is Oregon** (Washington is the alternative). Roughly half to two thirds list videos and the rest single-subject explainers, on the ideas that measurably work in state after state: local food, places you cannot go, local habits and names, shops that vanished, and "why" questions.
+**The pick: a channel about how America worked and built.** Old industry, machines, trades and working life, told from archive photographs and film, one researched story per video. Working name: "How America Worked".
 
-**The numbers that decide it** (new means the channel was created in the last 92 days; "both thresholds" means 1,000 subscribers and an estimated 4,000 watch hours):
+**Why this one.**
 
-| | Channels about one US state | Channels on other subjects, found the same way |
+| | How America worked and built (the wider "machines and how things are built" format) | Channels about one US state |
 |---|---|---|
-| Channels measured | 369, in all 50 states | 744 |
-| Small channels with a 50,000-view video in six months | 123 of 354 (35%, range 30 to 40%) | 113 of 473 (24%, range 20 to 28%) |
-| New channels with a 30,000-view video | 60 of 160 (38%) | 32 of 198 (16%) |
-| New channels already past both thresholds | **54 of 181 (30%, range 24 to 37%)** | 30 of 251 (12%, range 9 to 17%) |
-| Subscribers per 100 views | 0.50 | 0.38 |
+| Titles that exist word for word on another channel | **0.2%** of 2,199 | **45.7%** of 6,329 |
+| Channels created in the last 92 days | 21% | 49% |
+| Small channels with a 50,000-view video in six months | 22 of 64 (34%, range 24 to 47%) | 123 of 354 (35%) |
+| New channels past 1,000 subscribers and an estimated 4,000 hours | 5 of 20 (25%, range 11 to 47%) | 54 of 181 (30%) |
+| Subscribers per 100 views | about 0.31 | 0.49 |
+| Reached the subscriber target inside two weeks | none seen | 3 of 36 |
 
-**The honest answer on 14 days.** It has been done, and it is rare.
-- Of 36 one-state channels within two weeks of their first upload, **3 had 1,000 subscribers and 1 also had the estimated watch hours.** Within 30 days: 8 of 86 had the subscribers.
-- Of 36 that are two to three months old, **28 have both (78%).** That share is flattering, because channels that gave up stop appearing in search.
-- Counting only channels found on newest-uploads pages, which are less tilted towards winners, 7 of 40 new ones (18%) have both.
-- So: if the channel works, expect the numbers in **six to ten weeks**. Treat two weeks as the best case, about one chance in ten for the subscribers.
-- 1,000 subscribers takes about 200,000 views in this format (0.49 subscribers per 100 views, 87 channels). 4,000 watch hours takes about 50,000 views of a 24-minute video if viewers watch a fifth of it (that fifth is my assumption). Subscribers are the hard half.
+- **The one-state format gets views faster, and nearly half of its titles are copies of another channel's.** That is the pattern YouTube's July 2026 rules name as a reason to refuse monetization.
+- **The industry format performs about as well on breakouts and has almost no copying.** Inside it, the archive-history kind (the part that suits an AI voice and archive pictures) had 9 of 22 small channels break out and 3 of 11 new channels past both thresholds.
 
-**Why Oregon.** It is the state where recent entrants most consistently get views: 4 of 5 recently started Oregon channels have a typical video above 2,000 views (33% across all states), their median typical video is 14,000 views, and all four channels under three months old are past both thresholds. Oregon and Washington are the only states near the top on both this measure and the search pages. The evidence is five channels, so it is moderate, and the state matters less than the channel: about 72% of the spread in views is between channels and at most 23% between states.
+**What you give up: speed.** Fourteen days was your goal, and this pick does not deliver it.
+- No channel of this kind was past the thresholds inside 30 days (0 of 3). Of 8 that are one to three months old, 3 are.
+- 1,000 subscribers takes about 320,000 views here, against about 200,000 for one-state channels.
+- **Plan on two to three months.** If two weeks matters more than approval, the one-state format is the faster one, with the risk described in round two.
 
-**Why not Michigan any more.** It has the most one-state channels of any state (18), its new channels' videos have a median of 1,700 views against 16,500 in Oregon, and it ranks about 26th of 50 on the combined state measures.
-
-**The main risk, stated plainly.** This is a copied format. 211 of the 369 channels share a name pattern with a channel in another state ("Hello [State]", "[State] Uncovered"), and the same titles appear word for word in dozens of states. That is what YouTube's July 2026 "inauthentic content" wording describes, and I cannot see whether these channels get approved for monetization. The views and subscribers are measured; approval is not. The recommendation below keeps the ideas that work and drops the copying.
+**What stays unknown.**
+- **Approval itself.** I tried to read it from YouTube's public pages; video pages showed YouTube's bot check, so I stopped reading YouTube, as your rule requires. Copying is the stand-in I could measure. No AI-voiced format is guaranteed approval; here the remaining risks (re-using other people's footage, realistic AI pictures shown as photographs) are in your control.
+- **The sample is small.** The final pick rests on 95 channels, 32 of the archive-history kind. With a YouTube Data API key I can test it on several hundred, as I did for the one-state format.
 
 **Other findings.**
-- **Pay:** the $10.22 figure is the median for the broad Education & Science category in one 300-channel study, not for this format. New small channels in their first six months had a median RPM of $0.88 to $1.40, or about $3.46 with mostly US viewers. List videos about towns and restaurants may be classed with entertainment and pay less; nobody publishes that number.
-- **Policy:** invented-story channels and "scientists just found" titles are among the fastest growers in the first-round sample and are what the July 2026 rules target. I dropped them.
-- **Pace:** new channels past both thresholds publish 3.5 videos a week (same-age channels that are not there: 2.6). Video length is 24 minutes in both groups.
+- **Pay:** the $10.22 figure is the median for the broad Education & Science category in one 300-channel study. History of industry sits more comfortably in that category than town lists do, but no published figure exists for it. New small channels in their first six months had a median RPM of $0.88 to $1.40, or about $3.46 with mostly US viewers.
+- **Titles in this format:** working-life titles ("25 truths about working in…") pass 10,000 views 41% of the time against 21% for all; a year in the title (5%) and "How did…" openers (9%) do worst.
+- **Two things to check yourself** because I could not open the source pages: the reported rise in the watch-hour threshold to 8,000 for new applicants on 1 February 2027, and whether a stock AI voice needs the AI disclosure box (my reading is that it does not).
 
-**Two things to check yourself** because I could not open the source pages from here: the reported rise in the watch-hour threshold to 8,000 for new applicants on 1 February 2027, and whether a stock AI voice needs the AI disclosure box (my reading is that it does not).
-
-The sections below follow your nine steps in order as first measured, then "Round two", the revised recommendation, and "What this research cannot tell you".
+The sections below follow your nine steps as first measured, then "Round two" (the one-state format, with its recommendation set aside), then "Round three" (the final recommendation, names, title rules and ten video ideas), and "What this research cannot tell you".
 
 ## Step 1. What pays (real earnings, not advertiser bids)
 
@@ -1070,7 +1068,7 @@ The recent channels in the two states and in Michigan:
 | State | Michigan (one search page) | Oregon, with Washington as the alternative (all 50 states compared) | Moderate: small numbers per state, and the state matters less than the channel |
 | Monetization approval for this format | My reading of the rules | Unchanged, and the copying is more visible than I first reported | **Unknown: the main risk** |
 
-### The recommendation (revised after round two)
+### The round-two recommendation (set aside in round three because of the approval risk; kept for the record)
 
 **Start one channel about one US state. The state is Oregon; Washington is the alternative. Publish every two days, about half to two thirds list videos and the rest single-subject explainers, built on the idea families that work across states, with your own research and wording rather than the copied titles.**
 
@@ -1192,6 +1190,223 @@ Six lists and four single-subject videos. Publish in roughly this order, one eve
 
 **How to keep it on the right side of the rules** (Step 8): write each script from sources you name on screen, use real photographs and maps of the real places with their credits, tick the AI disclosure box for any realistic AI picture of a real place, vary the structure from video to video, and run one channel, not a set of state copies.
 
+## Round three. A pick you can take without the approval risk
+
+You said you cannot take the risk that YouTube refuses the channel for monetization, so the one-state recommendation above is set aside. This section replaces it.
+
+### What I tried first, and why collection stopped
+
+- **I tried to measure approval directly.** A channel can only show a "Join" or "Thanks" button after YouTube has accepted it, so I tested whether the public pages reveal that. Channel pages carry no such signal (four channels checked, from 11 to 1.5 million subscribers).
+- **Video pages answered with YouTube's bot check** ("Sign in to confirm you're not a bot") on the first two I read, and the third request was redirected away. Your rule is to stop when that happens and not work around it, so **I stopped reading YouTube altogether.** Nothing in this section uses new pages; it re-analyses the 1,974 channels and about 43,000 video titles already collected.
+- **Approval status therefore stays unmeasured, for every format.** What I can measure is the thing the rules name as the reason for refusal: how much a format is copied.
+
+### 1. How copied each format is
+
+For every long-video title I removed state names and numbers and checked whether the same title exists on a different channel, word for word; and, more loosely, whether it shares six words in a row with a title on another channel.
+
+| Format | Channels | Long-video titles | Titles found word for word on another channel, % | Titles sharing 6 words in a row with another channel, % | Channels with 3+ copied titles, % | Channels created in the last 92 days, % | Small channels that broke out, % | 95% range % | New channels | …at both thresholds | …% | 95% range %  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| one US state (round two) | 369 | 6,329 | 45.7 | 65.6 | 62 | 49 | 35 | 30-40 | 181 | 54 | 30 | 24-37 |
+| sleep history | 70 | 1,451 | 0.8 | 16.3 | 3 | 36 | 13 | 6-24 | 25 | 3 | 12 | 4-30 |
+| mixed / other | 700 | 15,105 | 0.7 | 6.8 | 2 | 20 | 20 | 17-25 | 140 | 11 | 8 | 4-14 |
+| everyday life in past decades | 58 | 1,196 | 0.4 | 13.5 | 0 | 38 | 29 | 17-44 | 22 | 3 | 14 | 5-33 |
+| countries, economies and maps | 25 | 414 | 0.2 | 9.2 | 0 | 48 | 12 | 3-36 | 12 | 2 | 17 | 5-45 |
+| megaprojects, machines and how things are built | 95 | 2,199 | 0.2 | 5.6 | 0 | 21 | 34 | 24-47 | 20 | 5 | 25 | 11-47 |
+| science and space explainers | 27 | 610 | 0.2 | 6.6 | 0 | 22 | 38 | 18-64 | 6 | 2 | 33 | 10-70 |
+| wildlife and nature films | 43 | 969 | 0.1 | 21.4 | 0 | 23 | 36 | 20-55 | 10 | 1 | 10 | 2-40 |
+| war and military history | 50 | 1,046 | 0 | 4.6 | 0 | 30 | 18 | 8-36 | 15 | 2 | 13 | 4-38 |
+
+- **The one-state format is in a class of its own: 45.7% of its titles exist word for word on another channel**, and 62% of its channels carry three or more such titles. Every other format is under 1%.
+- **"Megaprojects, machines and how things are built" is the least copied format that also performs:** 0.2% of titles copied, 5.6% sharing six words, and only 21% of its channels are new (against 49% for one-state channels), so it is not being flooded.
+- Its results are the best of the low-copy formats with a usable sample: 22 of 64 small channels broke out (34%, range 24 to 47%) and 5 of 20 new channels are past both thresholds (25%, range 11 to 47%). The mixed remainder: 20% and 8%.
+- Science and space explainers look similar (0.2% copied; 5 of 13 broke out) but on 13 small channels and 6 new ones, and the lane includes sleep videos and fake-sighting channels. Too thin to pick.
+- Everyday life in past decades is also barely copied word for word (0.4%), but it shares more phrasing (13.5%), is filling faster (38% new) and does less well (29%; 3 of 22 new channels past both).
+
+### 2. Inside that format: which part suits you
+
+The format holds several different kinds of channel. I split its 95 channels by the words in their titles:
+
+| Sub-type (my label, from title words) | Channels | Small active | …with a 50,000+ video | Share % | 95% range % | Typical video of a small channel | New channels | …with a 30,000+ video | …at both thresholds | Subscribers per 100 views | Videos of small channels past 10,000 views, % | Median length (min) |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| old industry, machines and working life (archive history) | 32 | 22 | 9 | 41 | 23-61 | 1,475 | 11 | 4 | 3 | 0.31 | 24 | 24 |
+| factory tours (how a product is made today) | 25 | 14 | 3 | 21 | 8-48 | 616.75 | 3 | 0 | 0 | 0.17 | 13 | 15 |
+| other | 15 | 10 | 2 | 20 | 6-51 | 896 | 2 | 2 | 1 | 0.42 | 7 | 22 |
+| railways and locomotives | 8 | 8 | 3 | 38 | 14-69 | 1,022.25 | 2 | 0 | 0 | 0.56 | 14 | 18 |
+| megaprojects and construction today | 8 | 4 | 4 | 100 | 51-100 | 4,350 | 1 | 1 | 1 | 0.63 | 30 | 34 |
+| filmed on site (mine and ruin exploring, cab rides) | 4 | 4 | 1 | 25 | 5-70 | 1,287.5 | 1 | 0 | 0 | 0.8 | 3 | 43 |
+| mixed | 3 | 2 | 0 | 0 | 0-66 | 10,060.5 | 0 | 0 | 0 | 0.28 | 39 | 31 |
+
+- **Old industry, machines and working life, told from archive material, is the largest part and the one that fits an AI voice with archive and stock pictures.** 9 of its 22 small channels broke out (41%, range 23 to 61%), 3 of its 11 new channels are past both thresholds, and none of its titles is copied.
+- **Factory tours need filmed footage** from inside real plants and do worse (3 of 14; no new channel past the thresholds).
+- **Megaprojects today** looks strongest (4 of 4) on a sample too small to use, and its pictures are mostly other people's footage or renderings, which is where the reused-content rule bites.
+- The labels are rough: the archive-history group also caught a few car-factory and machinery-compilation channels.
+
+**Channels of the archive-history kind created in the last year** (the proof, and the failures):
+
+| Channel | Days since joined | Videos | Subscribers | Total views | Typical video (views) | Best video (views) | Est. watch hours (20% watched) | Past both thresholds |
+|---|---|---|---|---|---|---|---|---|
+| [Rusted Legacy](https://www.youtube.com/channel/UCunHT1EKSc0noJs5luBAN9w) | 20 | 42 | 28 | 10,712 | 182.5 | 806 | 1,284 | no |
+| [Farm Machine Legends](https://www.youtube.com/channel/UCl3smgZ2V21TozTM12EV2Eg) | 22 | 5 |  | 11 | 2 | 3 | 1 | no |
+| [Remastered Era](https://www.youtube.com/channel/UCvZy9H1yZnQDDII7-cUFWZQ) | 25 | 11 | 53 | 1,471 | 65 | 608 | 136 | no |
+| [Roy Harwick](https://www.youtube.com/channel/UCcTZLZWoVtqKZHmmCB6I1xg) | 46 | 40 | 1,070 | 344,983 | 3,250 | 166,000 | 26,896 | yes |
+| [Empire of Machines](https://www.youtube.com/channel/UC3KY3fDxCDCa62fAym22g5A) | 57 | 16 | 4 | 691 | 18 | 369 | 47 | no |
+| [The Machine Yard](https://www.youtube.com/channel/UCnAkh6dnRSDCFwRkqJYrLaw) | 61 | 33 | 162 | 175,942 | 1,200 | 44,000 | 13,566 | no |
+| [Before the Rust](https://www.youtube.com/channel/UCd7JeT5tUJqGeESCgyXeBIw) | 63 | 34 | 3,050 | 1,078,737 | 3,400 | 116,000 | 60,252 | yes |
+| [Eurocode Structural Engineering](https://www.youtube.com/channel/UCWiy5gO6QBpL1X21cp9Oy5A) | 66 | 4 | 9 | 126 | 23.5 | 71 | 8 | no |
+| [Car Brand Secrets](https://www.youtube.com/channel/UC7hXpSjpBYwMNvywFc_kVcQ) | 67 | 16 |  | 110 | 5 | 19 | 7 | no |
+| [BUILT AGAINST THE IMPOSSIBLE](https://www.youtube.com/channel/UCX8gALTXjvr82zttKzD-vnA) | 90 | 109 | 168 | 48,881 | 182.5 | 2,500 | 773 | no |
+| [When America Made Everything](https://www.youtube.com/channel/UCgYTGQaaVl--ma4BOX41-MA) | 92 | 41 | 9,480 | 1,828,899 | 5,650 | 149,000 | 134,419 | yes |
+| [Machine Rewind](https://www.youtube.com/channel/UCyrXeCepY8z4P6qDk4bXGnQ) | 142 | 17 | 99 | 24,246 | 681 | 10,000 | 1,604 | no |
+| [Northern Timberline Canada](https://www.youtube.com/channel/UCet1kIigN68iJh_lKiTOr9g) | 144 | 48 | 1,780 | 162,850 | 2,050 | 41,000 | 12,386 | yes |
+| [Dustrialize](https://www.youtube.com/channel/UCiuCta-gEY_JVS6Z0d7qj_A) | 159 | 48 | 7,770 | 2,043,455 | 15,000 | 258,000 | 92,558 | yes |
+| [The Lost Record](https://www.youtube.com/channel/UCcuBN8UjFtr2K_g_ANnWXfA) | 189 | 15 | 60 | 9,243 | 162 | 4,100 | 657 | no |
+| [Old Glory Iron](https://www.youtube.com/channel/UCIG0iylwBroJOiY2uwA3pmQ) | 210 | 99 | 2,770 | 1,930,057 | 12,000 | 489,000 | 81,207 | yes |
+| [Kronoset](https://www.youtube.com/channel/UCFtmEceTl8O9QbxXz1e22Zg) | 220 | 42 | 10,500 | 2,270,678 | 6,650 | 335,000 | 95,140 | yes |
+| [Thomas Relives History](https://www.youtube.com/channel/UCeaJ37P2B1QUGgsI0RyFugw) | 314 | 130 | 36,300 | 8,348,029 | 5,100 | 540,000 | 63,639 | yes |
+
+**The most-viewed videos of small channels in this part of the format, word for word:**
+
+| Title (word for word) | Views | Uploaded | Length | Channel (subs) |
+|---|---|---|---|---|
+| [The Rise and Fall of Harvestore: The Blue Silo Every Farmer Wanted](https://www.youtube.com/watch?v=PZ-DYHQMYsY) | 489,000 | 1mo ago | 25:17 | Old Glory Iron (2,770) |
+| [The History of Stump Pullers — Why America Built Giant Machines to Rip 30-Ton Trees From The Ground](https://www.youtube.com/watch?v=KUSOT3FW0TA) | 335,000 | 6mo ago | 28:33 | Kronoset (10,500) |
+| [Why America Made Bullets by Dropping Molten Lead 200 Feet Down a Tower — Shot Towers](https://www.youtube.com/watch?v=DCYj33y1xkY) | 258,000 | 2mo ago | 24:46 | Dustrialize (7,770) |
+| [The History of Fieldstone Walls — Why New England Farmers Built America’s Largest Handmade Rock B...](https://www.youtube.com/watch?v=UBLzu5a6X0Y) | 215,000 | 6mo ago | 24:22 | Kronoset (10,500) |
+| [We Dug Open an Abandoned Mine… What We Found Was Incredible](https://www.youtube.com/watch?v=FvwwsPa0x0Q) | 167,000 | 1mo ago | 39:16 | UnderMine Explorations (4,780) |
+| [CANADA JUST DROPPED A BOMBSHELL: A TRACTOR WITH NO COMPUTER WILL SHAKE THE ENTIRE FARM INDUSTRY!](https://www.youtube.com/watch?v=Ym2eba3XD9Y) | 166,000 | 3w ago | 24:46 | Roy Harwick (1,070) |
+| [From Spikes to Spring Clips: Why Railway Fastenings Evolved](https://www.youtube.com/watch?v=xTfOBRtuAno) | 151,000 | 2mo ago | 16:20 | The PWay Engineer (13,400) |
+| [30 American Tool Companies Whose Tools Outlived Their Factories](https://www.youtube.com/watch?v=WGOwTXsWYIc) | 149,000 | 2mo ago | 1:15:14 | When America Made Everything (9,480) |
+| [The Floating Machines That Ate Entire Valleys — Gold Dredges](https://www.youtube.com/watch?v=l0s0Boh_RMQ) | 145,000 | 3mo ago | 25:22 | Dustrialize (7,770) |
+| [The History of Farm Windmills — Why America Built 6 Million of Them to Settle the Plains](https://www.youtube.com/watch?v=T6KHmTLtxkw) | 130,000 | 1mo ago | 25:26 | Kronoset (10,500) |
+| [10 Giant Locomotives Built To Haul Impossible Trains](https://www.youtube.com/watch?v=yKmXXeEOaJg) | 122,000 | 1mo ago | 21:11 | Railway Giants (4,860) |
+| [25 Disgusting Truths About Working the Kill Floor in Chicago's Meatpacking Plants](https://www.youtube.com/watch?v=YErwuxnIAgM) | 116,000 | 1mo ago | 33:21 | Before the Rust (3,050) |
+| [The Forgotten Locomotive More Powerful Than the Big Boy! / Why the Big Boy Stole the Spotlight?](https://www.youtube.com/watch?v=m2_5GK4F5t0) | 113,000 | 2mo ago | 23:25 | Wander Rails (3,580) |
+| [The TINY Area Where Train Wheel Meets the Railway Track / The Wheel Rail Interface Explained](https://www.youtube.com/watch?v=_E4POBHGeDM) | 103,000 | 1y ago | 14:44 | The PWay Engineer (13,400) |
+| [The History of Coke Ovens — The Beehive Furnaces That Turned Entire Towns Into Smoke](https://www.youtube.com/watch?v=Nf-LTSXcR9Y) | 96,000 | 2mo ago | 25:39 | Dustrialize (7,770) |
+| [What's at the Bottom of This 1000' Abandoned Mine Shaft?](https://www.youtube.com/watch?v=oHpl-2aY4pw) | 95,000 | 3mo ago | 1:05:46 | UnderMine Explorations (4,780) |
+| [The History of Ice Harvesting — Why America Cut 25 Million Tons of Ice From Its Own Lakes](https://www.youtube.com/watch?v=UTDDQnzkH5M) | 94,000 | 3mo ago | 26:21 | Dustrialize (7,770) |
+| [The BSA Factory: How Britain’s Biggest Motorcycle Empire Collapsed ?](https://www.youtube.com/watch?v=JtAN2i5AiPs) | 88,000 | 7mo ago | 1:14:02 | Lost British Factories (2,070) |
+| [25 American Workshop Machines That Outlived the Companies That Built Them](https://www.youtube.com/watch?v=viyJHIBQBbs) | 88,000 | 3w ago | 1:08:56 | When America Made Everything (9,480) |
+| [The History of Log Flumes — Why America Built 50-Mile Wooden Water Slides](https://www.youtube.com/watch?v=e_XMX2qohz0) | 84,000 | 6mo ago | 22:15 | Kronoset (10,500) |
+| [Why UP Stored 65 Brand New $4M Locomotives & Never Ran Them? / The $260M Mistake!](https://www.youtube.com/watch?v=tz30wf2nU_E) | 77,000 | 2mo ago | 20:41 | Wander Rails (3,580) |
+| [20 American Companies Still Making Things in America After 100 Years](https://www.youtube.com/watch?v=9304b8HijLY) | 77,000 | 11d ago | 1:06:20 | When America Made Everything (9,480) |
+| [25 Brutal Truths About Working in an Akron Tire Factory During the Rubber Boom](https://www.youtube.com/watch?v=0ZH8WZQCwDc) | 75,000 | 1mo ago | 34:22 | Before the Rust (3,050) |
+| [Inside Billion £ British Factory Producing Luxury BENTLEY – Building SuperCars (Assembly line)](https://www.youtube.com/watch?v=-9Bno_85OXM) | 73,000 | 1y ago | 47:48 | Automa (3,610) |
+| [Why the Man Who Invented the Car Engine Lost It in Court — The Four-Stroke Engine](https://www.youtube.com/watch?v=s-IcXeAdkl0) | 72,000 | 2mo ago | 26:21 | Dustrialize (7,770) |
+
+### 3. What the titles of this format show
+
+Long videos at least seven days old from 36 small channels (archive history, railways and mixed):
+
+| Title pattern | Videos | Channels | Median views | % with 10,000+ | 95% range % | % with 50,000+ | Beat own channel 3x, % | 95% range %  |
+|---|---|---|---|---|---|---|---|---|
+| ALL VIDEOS | 751 | 36 | 1,900 | 21.4 |  | 5.9 | 20.7 |  |
+| Working life (truths about working in / a day in / life of) | 27 | 12 | 4,700 | 40.7 | 25-59 | 14.8 | 37 | 22-56 |
+| The history of X / the story of X | 54 | 4 | 3,200 | 31.5 | 21-45 | 14.8 | 24.1 | 15-37 |
+| Names a company or brand | 75 | 18 | 3,500 | 26.7 | 18-38 | 8 | 26.7 | 18-38 |
+| Names America / American | 144 | 23 | 2,500 | 25 | 19-33 | 9 | 23.6 | 17-31 |
+| Why America / why they built or did X | 62 | 16 | 3,300 | 24.2 | 15-36 | 6.5 | 26.2 | 17-38 |
+| Numbered list (25 truths, 30 companies, 10 machines) | 150 | 21 | 2,650 | 22.7 | 17-30 | 6 | 24.5 | 18-32 |
+| Rise and fall / vanished / killed / gone | 55 | 19 | 1,600 | 20 | 12-32 | 3.6 | 22.2 | 13-35 |
+| Names a machine (tractor, locomotive, crane, dredge, engine) | 211 | 28 | 1,900 | 19.4 | 15-25 | 4.3 | 24.2 | 19-30 |
+| Superlative (biggest, largest, most powerful, toughest) | 86 | 27 | 1,750 | 16.3 | 10-25 | 5.8 | 17.4 | 11-27 |
+| What happened to X | 20 | 3 | 1,650 | 10 | 3-30 | 0 | 25 | 11-47 |
+| How did / how they did X (before modern machines) | 56 | 16 | 576 | 8.9 | 4-19 | 1.8 | 14.3 | 7-26 |
+| Names a year or era | 40 | 14 | 408.5 | 5 | 1-17 | 5 | 26.3 | 15-42 |
+
+- **Working-life titles lead:** "25 Brutal Truths About Working in an Akron Tire Factory" and its kind pass 10,000 views 41% of the time (range 25 to 59%, 27 videos from 12 channels) and beat their own channel 37% of the time.
+- **"The History of X" does well (31.5%) but on only four channels**, so it may be those channels rather than the wording.
+- **Naming a company or brand helps a little** (26.7%); "Why…" openers are about average on views and slightly above on beating the channel.
+- **"How did…" openers and a year in the title do clearly worse** (8.9% and 5%). The year result matches round one.
+- Superlatives ("biggest", "most powerful") are below average (16%).
+
+### 4. The recommendation
+
+**Make a channel about how America worked and built: old industry, machines, trades and working life, told from archive photographs and film.** Each video is one researched story with a narrative of its own, which is what YouTube's rules name as allowed ("a unique, well-researched, or creative narrative").
+
+**What you gain.**
+- **The copying risk is close to zero by measurement** (0% of titles copied in this part of the format, against 46% for one-state channels).
+- **It is not crowded:** 21% of the format's channels are new, against 49%.
+- **The source material is free and real:** Library of Congress and National Archives photographs and films, the Historic American Engineering Record, the Prelinger collection. Real archive pictures need no AI disclosure and are not "misleading imagery".
+- **The subject does not expire.** A video about a 1910 factory is as true next year.
+
+**What you give up. This is the trade, and it is real.**
+- **Speed.** No channel of this kind was past the thresholds inside 30 days (0 of 3). Of 8 that are one to three months old, 3 are. Expect **two to three months**, not two weeks. The one-state format had 3 of 36 with the subscribers inside two weeks; this has none.
+- **Subscriber conversion.** 0.31 subscribers per 100 views here against 0.49, so 1,000 subscribers takes about **320,000 views** instead of 200,000. The proof channels range from 0.14 to 0.52.
+- **Sample size.** This rests on 32 channels and 11 new ones. The format evidence for one-state channels rested on 369. I could not enlarge it because collection had to stop.
+- **Not zero risk.** No format with an AI voice is guaranteed approval. The remaining risks here are the reused-content rule (narrating someone else's article or re-cutting someone else's documentary fails) and realistic AI pictures of the past shown as photographs. Both are in your control. Two of the fast-growing channels in this group use invented stories or fake "bombshell" news; do not follow them.
+
+**What 1,000 subscribers and 4,000 hours take here.**
+
+| Requirement | Number | Basis |
+|---|---|---|
+| Views for 1,000 subscribers | about 320,000 (190,000 to 700,000 across the five main proof channels) | 0.31 subscribers per 100 views; the five main proof channels run from 0.14 to 0.52 |
+| Views for 4,000 watch hours | about 50,000 | 24-minute videos, viewers watching 20% (assumed) |
+| New channels of this kind past both thresholds | 3 of 11 (27%, range 10 to 57%) | this section |
+| Earliest seen | 46 days for a channel that uses fake-news titles; 63 days for a real one ([Before the Rust](https://www.youtube.com/channel/UCd7JeT5tUJqGeESCgyXeBIw), 3,050 subscribers, 1.08 million views) | proof table above |
+| Typical video of a small channel | 1,475 views | sub-type table |
+
+### Channel names
+
+**I could not check whether these handles are free**, because checking means reading YouTube and I had stopped. Type `youtube.com/@` followed by the name to see; an error page means it is free. None of them matches a channel name in my sample.
+
+| Name | Note |
+|---|---|
+| **How America Worked** | My first choice: says the subject in three words. (A small channel called "How America Builds" exists; this is different enough, but check.) |
+| The Working Century | Wider; allows British and Canadian subjects later |
+| Shift Whistle | Short and distinctive; does not contain a searched word |
+| The Old Works | "Works" in the sense of ironworks and gasworks |
+| Line Shaft | For a machine-shop audience |
+| Hands and Steam | |
+
+### Title rules for this format
+
+From part 3 (751 videos, 36 small channels; 21% pass 10,000 views, 21% beat their own channel threefold).
+
+1. **Put the work in the title:** who did it, where, and what it was like. Working-life titles: 41% past 10,000 views.
+2. **Name the thing exactly:** the machine, the trade, the company. Company and brand names: 27%.
+3. **"The History of X — why America built it" is the proven shape**, with the limit that only four channels use it.
+4. **Use "Why" for a real question; avoid opening with "How did".** 24% against 9%.
+5. **Leave the year out of the title** (5% past 10,000 views). Put it in the video.
+6. **Go easy on "biggest", "largest", "most powerful"** (16%).
+7. **Lists are fine, in moderation:** numbered lists are about average here (23%). One list in three or four videos.
+8. **Do not invent.** No made-up people, no "bombshell" news, no discovery that did not happen.
+9. **Make the video 24 to 35 minutes.** Four of the five main proof channels sit between 22 and 35.
+10. **Publish every two to three days** if you can keep the research real; nothing in this sample says faster is better for this format, and thin research is the one thing that would bring the approval risk back.
+
+### Ten first video ideas
+
+Working titles in my own wording. The facts are from general knowledge, so **verify each against a primary source before scripting**, and change the title if the fact does not hold. The last column is how many videos on the subject exist anywhere in my 43,000 titles.
+
+| # | Working title | Pattern | Already in the sample | Check first |
+|---|---|---|---|---|
+| 1 | 25 Truths About Working on Ford's First Moving Assembly Line | Working life, brand | "assembly line": 11 videos, median 30,000 views | Wages, hours and staff turnover at Highland Park, from Ford's own records or a standard history |
+| 2 | The History of the Company Store — Why Miners Were Paid in Money Only One Shop Accepted | History of X | "company town": 8 videos, best 1.4 million, median 509 | How scrip worked and when it was outlawed |
+| 3 | Why Every American Factory Once Had a Sawtooth Roof | Why | none | The daylight explanation, from an architecture or engineering source |
+| 4 | The Rise and Fall of the Sears Mail-Order House | Brand | none on kit houses | Number of houses sold and the years, from Sears' archive |
+| 5 | 20 Jobs That Kept an American Railroad Town Running and No Longer Exist | List, working life | none in this form | Each job, from railroad employee records or union histories |
+| 6 | The History of the Line Shaft — Why One Engine Once Ran a Whole Factory | History of X | 1 video, 4,000 views | Dates of the switch to electric motors |
+| 7 | Why America Built Thousands of Round Barns and Then Stopped | Why | 1 video, 20,000 views | Who promoted them and why they fell out of use |
+| 8 | 25 Truths About Working in a New England Textile Mill | Working life | 2 videos on mills, both tiny channels | Hours, pay and conditions from mill records; the Lewis Hine photographs are public domain |
+| 9 | The History of the Interurban — Why America Built Electric Railways Between Its Towns and Tore Them Up | History of X | none | Peak mileage and the years of decline |
+| 10 | What a Telephone Operator's Shift Was Really Like at a City Switchboard | Working life | 1 video, tiny channel | Bell System training manuals and employee accounts |
+
+Three lists and seven single stories. I left out mine and factory disasters because you excluded tragedy.
+
+**When to judge it** (my reading, not a measured rule). The channels of this kind that worked had 34 or more videos out by the time I measured them (most between 34 and 48), and the ones past the thresholds were at least two months old. Give it 15 videos. If none has passed 10,000 views by then, change the subjects before anything else.
+
+### How sure this is
+
+| Part | How sure |
+|---|---|
+| This format is far less copied than the one-state format | **Firm** (measured on 2,199 and 6,329 titles) |
+| It performs above the average format | Fairly firm for the format (64 small channels); thin for the archive-history part (22) |
+| A new channel reaches both thresholds within three months | Thin: 3 of 11 |
+| It gets there in 14 days | **Not seen.** Do not plan on it |
+| YouTube approves it | Unmeasured, as for every format. Lower risk on the rule that names copying; your own research and real pictures decide the rest |
+
+**If you want this tested as hard as the one-state format was,** the way to do it without the bot-check problem is a YouTube Data API key (free from Google), which your original brief named as the preferred route. With one I can measure several hundred channels of this kind.
+
 ## What this research cannot tell you
 
 **Sampling bias.** Every channel here was found through YouTube search results for keywords I chose, in relevance order, with US settings, on one day. Channels that search does not surface are missing, and most YouTube views come from the home page and suggested videos, not search. Channels that failed and were deleted are invisible, so hit shares are probably too high rather than too low. Different keywords would have found different channels. The format labels are my own word-pattern rules and misfile some channels; more than half of all channels stayed "mixed / other".
@@ -1214,6 +1429,8 @@ Six lists and four single-subject videos. Publish in roughly this order, one eve
 
 **Round two has its own limits.** The second sample was built to find one-state channels, so it says nothing new about the other formats. It was found through search pages for videos uploaded in the last month, which favours channels that are active and doing well right now; channels that stopped uploading are missing, which is why the 78% figure for two-to-three-month-old channels is too high. State-level figures rest on 2 to 13 recent channels per state. The idea families are my own word rules: a video can sit in several, 31% sit in none, and a family's rate reflects the channels that make it as well as the idea. Whether a channel is "faceless" was not checked video by video. Monetization status is invisible from outside, so "past both thresholds" means the public numbers are there, not that YouTube accepted the channel. Populations and the facts behind the ten video ideas are from general knowledge and need checking.
 
+**Round three used no new data.** When I tried to read video pages to look for signs of monetization, YouTube showed its bot check, and I stopped all reading as your rule requires. The round-three pick therefore rests on the first-round sample for that format (95 channels, 32 of the archive-history kind, 11 of them new), which is far smaller than the 369 behind the one-state format. The copying measure is a stand-in for approval risk, not a measurement of approval: a format can be original and still be refused for other reasons (reused footage, thin narration). The suggested channel names were not checked for availability.
+
 **What nobody can measure from outside.** Whether your scripts and thumbnails will be as good as the channels that broke out, and how YouTube's reviewers will judge an AI-voiced channel in early 2027.
 
 ## Where the raw data is
@@ -1232,6 +1449,7 @@ Everything is in the `research/` folder of the repository.
 | `data/deep_channels.csv`, `data/deep_channel_videos.csv` | Round two: the 642 extra channels and their 13,309 listed videos |
 | `data/deep_young_channel_rss.csv` | Round two: exact upload dates and views for 356 of those channels |
 | `data/tables/deep*.csv` | Round two tables: the 369 one-state channels, state scores, idea families, every tagged video, look-alike names |
+| `data/tables/r3_*.csv` | Round three tables: how copied each format is, the most-copied titles, the industry format split into sub-types, its channels, title patterns and top videos |
 | `data/handle_check.csv` | The channel handles checked and what each returned |
 | `data/tables/` | Every table in this report as a CSV, plus longer versions (all new channels, all breakout titles, the full proof lists) |
 | `data/notes/` | Full notes for Step 1 (earnings) and Step 8 (policy), including rejected sources |

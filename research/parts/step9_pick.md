@@ -1,4 +1,4 @@
-### The recommendation (revised after round two)
+### The round-two recommendation (set aside in round three because of the approval risk; kept for the record)
 
 **Start one channel about one US state. The state is Oregon; Washington is the alternative. Publish every two days, about half to two thirds list videos and the rest single-subject explainers, built on the idea families that work across states, with your own research and wording rather than the copied titles.**
 
