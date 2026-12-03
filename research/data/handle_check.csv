@@ -26,3 +26,11 @@ handle,status,checked_at
 @WashingtonStateExplained,no channel page at this handle (HTTP 404),2026-12-03T13:31:24+00:00
 @EvergreenStateExplained,no channel page at this handle (HTTP 404),2026-12-03T13:31:27+00:00
 @PlainWashington,no channel page at this handle (HTTP 404),2026-12-03T13:31:30+00:00
+@MapRoomHistory,a channel exists at this handle (HTTP 200),2026-12-03T16:26:10+00:00
+@StartToFinishHistory,a channel exists at this handle (HTTP 200),2026-12-03T16:26:12+00:00
+@TheWholeCampaign,no channel page at this handle (HTTP 404),2026-12-03T16:26:15+00:00
+@SteelAndStrategy,no channel page at this handle (HTTP 404),2026-12-03T16:26:18+00:00
+@FlightDeckHistory,no channel page at this handle (HTTP 404),2026-12-03T16:26:20+00:00
+@ColdFrontHistory,a channel exists at this handle (HTTP 200),2026-12-03T16:26:23+00:00
+@TheLongWatchHistory,a channel exists at this handle (HTTP 200),2026-12-03T16:26:26+00:00
+@OpsRoomHistory,no channel page at this handle (HTTP 404),2026-12-03T16:26:29+00:00

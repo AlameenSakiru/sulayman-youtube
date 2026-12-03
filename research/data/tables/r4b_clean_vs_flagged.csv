@@ -1,0 +1,7 @@
+kind,group,channels,small_active,with_50k_video,breakout_pct,breakout_ci95,new,new_le30,new_hit_30k,hit_pct,struggling_pct,new_at_both,new_at_both_pct,new_at_both_ci95,subs_per_100_views
+clean,physics and space explainers,69,44,9,20.0,11-35,25,20,4,20.0,80.0,3,12.0,4-30,0.46
+flagged,physics and space explainers,63,55,5,9.0,4-20,39,19,3,16.0,84.0,2,5.0,1-17,0.55
+clean,everyday life in the past,118,94,21,22.0,15-32,46,43,6,14.0,86.0,4,9.0,3-20,0.45
+flagged,everyday life in the past,20,17,3,18.0,6-41,11,8,1,12.0,88.0,1,9.0,2-38,0.52
+clean,Cold War and military machines,131,109,20,18.0,12-27,67,60,14,23.0,73.0,9,13.0,7-24,0.41
+flagged,Cold War and military machines,26,22,4,18.0,7-39,21,10,1,10.0,90.0,5,24.0,11-45,0.49

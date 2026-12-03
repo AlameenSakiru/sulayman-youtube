@@ -1,0 +1,18 @@
+family,videos,channels,past_10k,past_10k_pct,ci95,median_views,videos_on_8plus_channels,x3_own_typical_pct,channels_with_a_10k_video
+ALL videos in the direction,2018,130,185,9.2,8-11,143.5,1863,10.5,35
+"whole story in N minutes ('entire history', 'explained in N minutes', 'full story')",104,36,25,24.0,17-33,176.0,87,16.1,4
+explained (any),57,16,13,22.8,14-35,386.0,46,8.7,3
+"ranked or top-N ('ranked', 'worst to best', 'top 10')",41,13,2,4.9,1-16,53.0,29,3.4,1
+'every ...' roundups,88,36,3,3.4,1-10,115.0,75,9.3,3
+"the other side's view ('what Soviets really thought', 'when did X realize')",89,37,16,18.0,11-27,126.0,86,20.9,6
+'inside the ...' machine tours,90,30,17,18.9,12-28,530.0,83,22.9,3
+how it was built / how it worked,34,10,5,14.7,6-30,145.0,33,18.2,2
+'why ...' questions,224,66,13,5.8,3-10,120.0,215,13.0,9
+"numbered lists ('25 times', '10 things')",24,13,5,20.8,9-40,353.0,21,14.3,2
+"names a machine by its designation (F-14, T-34, B-52)",184,50,17,9.2,6-14,197.0,171,11.7,4
+ships and submarines,357,86,29,8.1,6-11,189.0,332,8.7,10
+aircraft,271,80,29,10.7,8-15,173.0,241,11.2,13
+tanks and guns,243,69,21,8.6,6-13,283.0,225,12.0,9
+"'you' point of view ('POV', 'your life as')",34,2,4,11.8,5-27,870.5,34,17.6,2
+"one soldier or one moment ('the man who', 'then he', 'one sniper')",48,25,4,8.3,3-20,100.0,47,10.6,2
+names Hitler,79,29,10,12.7,7-22,197.0,70,14.3,4

@@ -1,0 +1,26 @@
+direction,age_days,channels,with_1000_subs,with_both,pct_both,ci95,median_subs,median_total_views
+physics and space explainers,0-14,2,0,0,0.0,0-66,7.0,896.5
+physics and space explainers,15-30,22,0,0,0.0,0-15,7.0,2496.5
+physics and space explainers,31-61,28,6,4,14.0,6-31,63.5,12029.5
+physics and space explainers,62-92,12,2,1,8.0,1-35,41.0,7898.5
+physics and space explainers,93-183,14,5,3,21.0,8-48,267.0,39499.5
+everyday life in the past,0-14,6,1,1,17.0,3-56,12.0,329.0
+everyday life in the past,15-30,12,0,0,0.0,0-24,3.5,925.0
+everyday life in the past,31-61,28,1,1,4.0,1-18,12.0,1765.5
+everyday life in the past,62-92,11,3,3,27.0,10-57,117.0,8945.0
+everyday life in the past,93-183,11,5,5,45.0,21-72,1407.0,80135.0
+Cold War and military machines,0-14,7,0,0,0.0,0-35,7.5,386.0
+Cold War and military machines,15-30,18,2,2,11.0,3-33,7.5,1078.5
+Cold War and military machines,31-61,49,9,9,18.0,10-31,31.5,6328.0
+Cold War and military machines,62-92,14,3,3,21.0,8-48,152.0,34837.0
+Cold War and military machines,93-183,7,2,1,14.0,3-51,34.0,13290.0
+machines and industry (for comparison),0-14,0,0,0,,,,
+machines and industry (for comparison),15-30,4,1,1,25.0,5-70,28.0,8224.0
+machines and industry (for comparison),31-61,6,1,1,17.0,3-56,107.5,33082.0
+machines and industry (for comparison),62-92,8,3,3,38.0,14-69,231.0,60986.0
+machines and industry (for comparison),93-183,9,5,4,44.0,19-73,1780.0,162850.0
+one US state (for comparison),0-14,14,0,0,0.0,0-22,22.5,641.0
+one US state (for comparison),15-30,39,3,3,8.0,3-20,37.0,4583.0
+one US state (for comparison),31-61,93,25,24,26.0,18-36,250.0,42586.0
+one US state (for comparison),62-92,35,27,27,77.0,61-88,2220.0,400148.0
+one US state (for comparison),93-183,30,23,21,70.0,52-83,3170.0,550141.0

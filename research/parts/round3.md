@@ -1,4 +1,4 @@
-## Round three. A pick you can take without the approval risk
+## Round three. A pick you can take without the approval risk (set aside in round four: you found it too slow)
 
 You said you cannot take the risk that YouTube refuses the channel for monetization, so the one-state recommendation above is set aside. This section replaces it.
 

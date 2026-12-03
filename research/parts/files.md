@@ -15,6 +15,10 @@ Everything is in the `research/` folder of the repository.
 | `data/deep_young_channel_rss.csv` | Round two: exact upload dates and views for 356 of those channels |
 | `data/tables/deep*.csv` | Round two tables: the 369 one-state channels, state scores, idea families, every tagged video, look-alike names |
 | `data/tables/r3_*.csv` | Round three tables: how copied each format is, the most-copied titles, the industry format split into sub-types, its channels, title patterns and top videos |
+| `data/r4_search_pages.csv`, `data/r4_search_results.csv` | Round four: the 150 search pages for the three directions and the 2,960 results on them |
+| `data/r4_channels.csv`, `data/r4_channel_videos.csv` | Round four: the 653 extra channels and their 12,776 listed videos |
+| `data/r4_young_channel_rss.csv` | Round four: exact upload dates and views for 418 of those channels |
+| `data/tables/r4_*.csv`, `r4b_*.csv`, `r4c_*.csv` | Round four tables: the three directions compared, every channel with its direction, sub-format and risk flags, speed by channel age, new channels past both thresholds, and the title families, eras, lengths and top videos inside the war and military direction |
 | `data/handle_check.csv` | The channel handles checked and what each returned |
 | `data/tables/` | Every table in this report as a CSV, plus longer versions (all new channels, all breakout titles, the full proof lists) |
 | `data/notes/` | Full notes for Step 1 (earnings) and Step 8 (policy), including rejected sources |

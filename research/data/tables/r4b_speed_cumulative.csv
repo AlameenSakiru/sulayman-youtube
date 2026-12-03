@@ -1,0 +1,10 @@
+direction,channel_age,channels,with_1000_subs,with_both,pct_both,ci95
+physics and space explainers,21 days or less,10,0,0,0,0-28
+physics and space explainers,30 days or less,24,0,0,0,0-14
+physics and space explainers,45 days or less,42,4,4,10,4-22
+everyday life in the past,21 days or less,9,1,1,11,2-44
+everyday life in the past,30 days or less,18,1,1,6,1-26
+everyday life in the past,45 days or less,37,1,1,3,0-14
+Cold War and military machines,21 days or less,19,2,2,11,3-31
+Cold War and military machines,30 days or less,25,2,2,8,2-25
+Cold War and military machines,45 days or less,56,8,8,14,7-26
