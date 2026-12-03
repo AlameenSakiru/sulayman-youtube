@@ -1,6 +1,6 @@
 ## Step 2. The sample
 
-**How it was collected.** No YouTube Data API key was available, so I read YouTube's public pages the way your brief allows: one request at a time, a pause of 2 to 3.5 seconds between requests, about 3,700 page reads spread over roughly four and a half hours. No bot check appeared at any point. About one page in seven came back empty on the first try; each was read once more after a 30 to 45 second wait, and the collector was set to stop if that failed twice in a row (it never did).
+**How it was collected.** No YouTube Data API key was available, so I read YouTube's public pages the way your brief allows: one request at a time, a pause of 2 to 3.5 seconds between requests, about 3,800 page reads spread over roughly five hours. No bot check appeared at any point. About one page in seven came back empty on the first try; each was read once more after a 30 to 45 second wait, and the collector was set to stop if that failed twice in a row (it never did).
 
 | What | Count |
 |---|---|
@@ -12,6 +12,7 @@
 | Videos listed for those channels (latest long videos, up to 30 each) | 30,319 (`data/channel_videos.csv`) |
 | Channels created in the last 92 days | 339 |
 | New and restarted channels read a second time for exact upload dates | 517 (`data/young_channel_rss.csv`) |
+| Extra search pages to compare states, after the format was chosen | 18 (`data/state_check_results.csv`) |
 
 **The two search pages per keyword.** (1) videos longer than 20 minutes uploaded this month, and (2) videos of any length uploaded this year, both in YouTube's default relevance order with US settings. I could not sort by view count without an API key, so the sample is not "the most viewed"; it is what YouTube shows a US viewer who types the keyword. That is useful here, because it includes the many videos that got almost no views.
 

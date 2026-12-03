@@ -1,0 +1,916 @@
+# Faceless YouTube niche research
+
+Measured on 3 December 2026 from YouTube's public pages. Every number below is from the data in `research/data/` unless it is marked as an estimate or an assumption.
+
+## The answer in one page
+
+**Your Step 0 answers:** audience US, Canada, UK and Australia; AI voice with AI or stock visuals; one video every two to three days; target 1,000 subscribers and 4,000 watch hours. You ticked "no restrictions" together with three subjects to avoid, so I avoided true crime, finance and AI tools, and disasters and tragedy, and measured them only for comparison.
+
+**The pick: a documentary channel about one US region. My suggestion is Michigan and the Great Lakes** (working name "Michigan Explained"), made of "why" videos about its land, water, industry and past, not another "10 towns" list channel.
+
+**The three options, with the numbers that decided it** (small channels are under 20,000 subscribers; a breakout is a 50,000-view video in the last six months; new means joined in the last 92 days):
+
+| | A. One US state or region | B. Industry, machines and megaprojects | C. Everyday life in past decades | Every other measured channel |
+|---|---|---|---|---|
+| Small channels that broke out | **32 of 73 (44%)** | 22 of 64 (34%) | 12 of 42 (29%) | 112 of 524 (21%) |
+| 95% range | 33 to 55% | 24 to 47% | 17 to 44% | 18 to 25% |
+| New channels (30 videos or fewer) with a 30,000-view video | 7 of 22 (32%) | 3 of 14 (21%) | 5 of 19 (26%) | 26 of 201 (13%) |
+| New channels already at 1,000 subscribers and an estimated 4,000 hours | 8 of 29 (28%) | 5 of 20 (25%) | 3 of 22 (14%) | 26 of 257 (10%) |
+| Subscribers per 100 views (median) | 0.42 | 0.30 | 0.32 | 0.43 |
+| Views needed for 1,000 subscribers | about 240,000 | about 330,000 | about 310,000 | |
+
+**The honest answer on 14 days.** It has been done, and it is rare.
+- Of 33 measured channels aged 14 days or less, **1** had 1,000 subscribers and an estimated 4,000 watch hours. Of 84 aged 15 to 30 days, **4** had. Of 68 aged two to three months, 18 had (26%).
+- Three channels in the sample reached the numbers within about 15 days of their first upload: [American Archive](https://www.youtube.com/channel/UCdDi0cLCIPWP-gXjBfFqsoA) (everyday life in 1926), [AWM Cold War](https://www.youtube.com/channel/UCSXgV7_wwR2KcQoMAoopcrg) and [Iowa Views](https://www.youtube.com/channel/UCrft5lwwlZwOXvXllwNzyiA) (Iowa towns, 5 videos).
+- **Subscribers are the hard half.** 1,000 subscribers needs roughly 170,000 to 330,000 views. 4,000 watch hours needs only about 50,000 views of a 24-minute video if viewers watch a fifth of it (that fifth is my assumption).
+- **Four new channels in five get almost nothing:** of 259 new channels with 30 or fewer videos, 207 have no hit and a typical video under 1,000 views.
+- So plan for the numbers to arrive between week 2 and week 8 if the channel works, and treat 14 days as the good case.
+
+**Other findings you should know before starting.**
+- **Your earlier 39 to 55% for Great Lakes and places still shows up, but as a format, not a keyword.** The "Great Lakes" and "places" keyword lanes now score 23% and 16%; channels dedicated to a US state or region score 44%.
+- **The towns-list slot is being copied state by state.** One search page per state showed 5 to 12 dedicated channels in every one of 17 states, often with identical titles. That is why I recommend the same format with a different kind of video.
+- **Title words matter less than expected.** Across 6,011 titles from 291 small channels, almost every feature sits within 3 points of the 19% baseline. "Why…" openers and "hidden" help a little in place videos; "abandoned / forgotten / lost" and "still" now do worse than average.
+- **Pay:** the $10.22 figure is the median for the broad Education & Science category in one 300-channel study, not for US documentaries specifically. New small channels in their first six months had a median RPM of $0.88 to $1.40, or about $3.46 with mostly US viewers. I estimate $3 to $10 per 1,000 views once established.
+- **Policy:** invented-story channels and "scientists just found" titles are among the fastest growers in the sample and are the ones YouTube's July 2026 rules target. I dropped them.
+
+**Two things to check yourself** because I could not open the source pages from here: the reported rise in the watch-hour threshold to 8,000 for new applicants on 1 February 2027, and whether a stock AI voice needs the AI disclosure box (my reading is that it does not).
+
+The sections below follow your nine steps in order and end with "What this research cannot tell you".
+
+## Step 1. What pays (real earnings, not advertiser bids)
+
+**How this was gathered, and its limit.** The source pages (air.io, dynamoi.com, markstudios.com, digiday.com, businessinsider.com) are blocked by this session's network policy, so every figure below was read from web-search extracts of those pages and cross-checked across several extracts. None was checked against the live page. The full notes, including every rejected source, are in `data/notes/step1_rpm_research_raw.md`.
+
+**Where your $10.22 comes from.** It is the median RPM of the broad **"Education & Science"** bucket in AIR Media-Tech's 300-channel study (May 2025 to May 2026). It is *not* specific to long documentaries and *not* a US-audience figure; no extract carries either qualifier. It is still the newest figure available.
+
+### Median long-form RPM by category (AIR Media-Tech, 300 channels, 3,595 monetized channel-months, real YouTube Analytics data)
+
+| Category | Median RPM (USD) | Middle 50% of channels | Channels in sample |
+|---|---|---|---|
+| **Education & Science** | **$10.22** | $2.31 to $19.50 | not stated (not flagged as under 10) |
+| Transport | $5.69 | $3.17 to $9.81 | **under 10: tiny sample** |
+| Lifestyle | $2.98 | $1.77 to $5.24 | not stated |
+| News & Politics | $2.60 | $1.79 to $3.62 | **under 10: tiny sample** |
+| Entertainment | $2.43 | $0.88 to $5.02 | 40 |
+| Crafting & Handmade | $2.39 | $1.00 to $3.90 | not stated |
+| Gadgets & Tech | $2.33 | $0.70 to $3.71 | not stated |
+| Music | $2.28 | $1.35 to $4.16 | 45 |
+| Food & Cooking | $2.25 | $1.50 to $3.11 | **under 10: tiny sample** |
+| Gaming | $2.05 | $0.70 to $3.62 | not stated |
+| Business & Finance | $2.01 | $0.73 to $5.17 | **under 10: tiny sample** (one extract says 3) |
+| Health & Sport | $1.23 | $0.72 to $1.53 | not stated |
+| Kids & Teens | $0.33 | $0.16 to $0.88 | not stated |
+| *All niches* | *about $2.30* | | *300* |
+
+Sources: [AIR niche ranking](https://air.io/en/air-data-findings/which-youtube-niche-makes-the-most-money-in-2026-ranked-by-real-rpm-and-cpm), [AIR 300-channel RPM study](https://air.io/en/air-data-findings/how-much-does-youtube-really-pay-in-2026-real-rpm-data-from-300-channels). Audience country is not stated for any row. The channels are AIR's own clients, not a random sample. A second AIR page gives Education long-form RPM as $18.23 (small channels) and $14.97 (medium), which conflicts with this table; I could not resolve it.
+
+### What a *new, small* channel actually earned
+
+| Data set | RPM (USD) | Sample |
+|---|---|---|
+| New small channels (under 10K subs), first 6 months after monetization, all audiences | $0.88 (month 1, partial) rising to $1.40 (month 6), median | 297 channels ([AIR](https://air.io/en/monetization/how-much-does-youtube-pay-after-monetization)) |
+| Same cohort, mostly US viewers | $3.46 (mean or median not stated; "nearly three times" the rest) | subset size not stated |
+| Same cohort, money | median monthly earnings peak at $88 in month 2 and fall to $32 by month 6; 24% earned under $100 in total after six months | 297 channels |
+
+### RPM by viewer country (Dynamoi, averages not medians, sample size not stated, likely music-heavy)
+
+Australia $6.07, Canada $4.47, United States $4.45, New Zealand $4.12, United Kingdom $2.87; all 83 markets $1.03 view-weighted. Other snapshots of the same page show different values (US $5.12 or $5.78; UK $4.52 or $5.97), so treat only the ordering as directional. Source: [Dynamoi](https://dynamoi.com/data/youtube-adsense-rpm).
+
+### Other real data points
+
+- **Shorts vs long videos:** Shorts earn 3 to 14% of long-form RPM in most niches (AIR, 274 channels); under $0.20 vs $3 to $6 long-form (Digiday interviews, n=6). Shorts are not a comparable earner and do not count toward watch hours.
+- **Season:** all-niche median RPM runs from $1.56 in January to $2.35 in November (AIR, one 12-month window); January is about 34% below November. Education moves "only a few percent" across the year.
+- **Ad load:** Education & Science has the highest share of views carrying an ad (77%) and 1.84 ads per monetized view (AIR).
+- **Finance:** creator disclosures show $10.96 to $29.30 (3 to 8 creators, mostly 2020 to 2022, self-selected high earners), while AIR's managed sample shows $2.01 (under 10 channels). Both samples are tiny, so finance RPM is unresolved. You excluded finance anyway.
+
+### Sub-niche data does not exist
+
+I found **no real, verifiable RPM figure** for history documentaries, geography, maritime, railroads, infrastructure, old machines, mining, nostalgia, space or true crime specifically, and no data by video-length band. Every published number at that level (TubeLab, vidIQ, OutlierKit, 1of10, and the many "best niche" lists) is a model or an unsourced range; they are listed with reasons in the notes file and not used here.
+
+### Conclusion for Step 1
+
+On real earnings data, the only category that clearly pays more per 1,000 long-form views is the broad **Education & Science** bucket: about 4 times the all-niche median, with the highest ad coverage and the smallest seasonal swing. Every lane measured in Steps 2 to 7 (history, places, ships, rail, infrastructure, machines, industry, nostalgia, science, space) sits inside that bucket, so Step 1 does not separate them from each other; the choice between them has to be made on the breakout, crowding and subscriber numbers below. Audience country matters at least as much as niche (mostly-US small channels earned about 3 times the rest). Treat $10.22 as an optimistic bucket median with an eightfold middle range, not a forecast: a new US-audience documentary channel should plan on roughly **$3 to $10 per 1,000 views** (my estimate, bracketed by the $3.46 new-channel US figure and the $10.22 bucket median).
+
+## Step 2. The sample
+
+**How it was collected.** No YouTube Data API key was available, so I read YouTube's public pages the way your brief allows: one request at a time, a pause of 2 to 3.5 seconds between requests, about 3,800 page reads spread over roughly five hours. No bot check appeared at any point. About one page in seven came back empty on the first try; each was read once more after a 30 to 45 second wait, and the collector was set to stop if that failed twice in a row (it never did).
+
+| What | Count |
+|---|---|
+| Niche keywords searched | 152, in 31 lanes (`data/keywords.csv`) |
+| Search pages read | 304 (two per keyword); 302 returned videos |
+| Videos seen in search, with exact view counts | 5,176 different videos (`data/search_results.csv`) |
+| Different channels found | 3,301 |
+| Channels measured one by one | **1,348** (1,333 with mostly English titles) |
+| Videos listed for those channels (latest long videos, up to 30 each) | 30,319 (`data/channel_videos.csv`) |
+| Channels created in the last 92 days | 339 |
+| New and restarted channels read a second time for exact upload dates | 517 (`data/young_channel_rss.csv`) |
+| Extra search pages to compare states, after the format was chosen | 18 (`data/state_check_results.csv`) |
+
+**The two search pages per keyword.** (1) videos longer than 20 minutes uploaded this month, and (2) videos of any length uploaded this year, both in YouTube's default relevance order with US settings. I could not sort by view count without an API key, so the sample is not "the most viewed"; it is what YouTube shows a US viewer who types the keyword. That is useful here, because it includes the many videos that got almost no views.
+
+**Which channels were measured.** A random 30 channels from each lane (15 for the four comparison lanes you asked me to avoid: true crime, finance, AI tools and disasters), then a further random 35 in each of the 14 lanes that looked strongest after the first round. A channel belongs to the lane whose keywords found it most often. Lanes marked * are the ones you excluded; they are measured for comparison only.
+
+**What was recorded for each channel.** Name, link, subscribers, number of videos, the date it joined YouTube, total views, country shown, and for its latest long videos (up to 30) the title, views, upload age and length. Channel age comes from the "Joined" date on the channel's About page, which is exact; the age of the oldest listed video is kept as a second estimate (`oldest_listed_age_text`). Shorts are not in the video lists, but they are inside "total views".
+
+**Limits of these numbers.** View counts on channel pages are rounded by YouTube (for example "31K"); search-page counts are exact. Upload ages on channel pages are coarse ("3 weeks ago"). 56 channels hide their subscriber count and are left out of anything that needs it.
+
+### What a search shows right now, lane by lane
+
+Videos longer than 20 minutes uploaded in the last month, one row per lane. "Channels" is how many different channels those videos came from.
+
+| Niche | Videos | Channels | Median views | % with 50,000+ views | % under 1,000 views |
+|---|---|---|---|---|---|
+| ai_tools * | 76 | 55 | 47,430 | 49 | 13 |
+| true_crime * | 77 | 43 | 34,742 | 43 | 4 |
+| history_general | 96 | 70 | 25,012 | 41 | 33 |
+| nature_parks | 63 | 37 | 27,773 | 41 | 13 |
+| architecture_buildings | 60 | 49 | 21,954 | 38 | 37 |
+| science | 116 | 89 | 18,707 | 36 | 27 |
+| finance * | 78 | 63 | 9,747 | 35 | 33 |
+| ancient_archaeology | 67 | 53 | 2,906 | 34 | 46 |
+| space | 72 | 54 | 7,817 | 33 | 43 |
+| how_its_made | 55 | 38 | 6,939 | 31 | 29 |
+| countries_economy | 60 | 52 | 9,521 | 30 | 45 |
+| company_history | 73 | 58 | 4,805 | 30 | 42 |
+| cars_automotive | 68 | 50 | 3,008 | 28 | 47 |
+| maritime_ships | 120 | 103 | 820 | 26 | 51 |
+| old_west_frontier | 77 | 68 | 496 | 25 | 52 |
+| engineering | 82 | 61 | 5,227 | 22 | 28 |
+| military_history | 78 | 69 | 325 | 21 | 59 |
+| great_lakes_regional | 124 | 111 | 608 | 20 | 52 |
+| disasters * | 72 | 62 | 804 | 19 | 51 |
+| nostalgia | 151 | 126 | 870 | 19 | 52 |
+| places_geography | 115 | 95 | 605 | 18 | 54 |
+| aviation | 68 | 52 | 827 | 18 | 51 |
+| ghost_towns_abandoned | 87 | 78 | 491 | 18 | 55 |
+| food_history | 59 | 49 | 253 | 17 | 64 |
+| us_states_relocation | 74 | 57 | 2,576 | 14 | 46 |
+| industry_mining | 127 | 102 | 526 | 12 | 61 |
+| roads_infrastructure | 121 | 107 | 287 | 12 | 64 |
+| sleep_history | 57 | 21 | 16,311 | 11 | 19 |
+| medieval_daily_life | 91 | 75 | 143 | 10 | 75 |
+| old_trades_machines | 120 | 88 | 651 | 8 | 53 |
+| railroads | 109 | 74 | 1,209 | 7 | 46 |
+
+Reading: in many "old things" lanes more than half of this month's long uploads are under 1,000 views (medieval daily life 75%, food history 64%, roads 64%, industry and mining 61%). Those lanes are full of new uploads that nobody is watching. The lanes with a high floor (sleep history, nature, true crime, AI tools) are dominated by established channels.
+
+## Step 3. Where small channels are breaking out
+
+**Definition.** A small active channel has under 20,000 subscribers and at least 3 videos of 8 minutes or more uploaded in the last 6 months. It "broke out" if at least one of those videos has 50,000 or more views. The "95% range" is the Wilson interval: with samples this size the true share could sit anywhere inside it.
+
+### By keyword lane
+
+| Niche | Channels measured | Small active channels | …with a 50,000+ video | Share % | 95% range % | Typical video of a small channel (median of medians) | Median subscribers, all measured | % of measured channels over 100K subs |
+|---|---|---|---|---|---|---|---|---|
+| true_crime * | 15 | 3 | 2 | 66.7 | 21-94 | 8,400 | 243,000 | 73 |
+| science | 65 | 37 | 15 | 40.5 | 26-57 | 451 | 7,080 | 22 |
+| disasters * | 14 | 8 | 3 | 37.5 | 14-69 | 137.5 | 5,190 | 14 |
+| sleep_history | 29 | 16 | 6 | 37.5 | 18-61 | 107.25 | 9,360 | 21 |
+| nature_parks | 54 | 25 | 9 | 36 | 20-55 | 798 | 28,950 | 39 |
+| us_states_relocation | 65 | 42 | 15 | 35.7 | 23-51 | 315.5 | 1,470 | 15 |
+| engineering | 65 | 34 | 12 | 35.3 | 21-52 | 717 | 10,900 | 23 |
+| industry_mining | 65 | 46 | 14 | 30.4 | 19-45 | 346.5 | 576 | 12 |
+| architecture_buildings | 64 | 34 | 10 | 29.4 | 17-46 | 156.25 | 1,570 | 23 |
+| old_trades_machines | 30 | 18 | 5 | 27.8 | 12-51 | 459 | 384.5 | 0 |
+| cars_automotive | 30 | 15 | 4 | 26.7 | 11-52 | 337 | 3,460 | 17 |
+| aviation | 30 | 15 | 4 | 26.7 | 11-52 | 84 | 216 | 20 |
+| ghost_towns_abandoned | 30 | 19 | 5 | 26.3 | 12-49 | 257 | 1,558 | 10 |
+| nostalgia | 65 | 43 | 11 | 25.6 | 15-40 | 210 | 2,290 | 12 |
+| railroads | 29 | 20 | 5 | 25 | 11-47 | 718 | 2,750 | 17 |
+| old_west_frontier | 30 | 21 | 5 | 23.8 | 11-45 | 103 | 1,020 | 10 |
+| maritime_ships | 65 | 42 | 10 | 23.8 | 13-39 | 315 | 946 | 15 |
+| great_lakes_regional | 65 | 39 | 9 | 23.1 | 13-38 | 174 | 1,360 | 15 |
+| how_its_made | 29 | 13 | 3 | 23.1 | 8-50 | 678.5 | 34,500 | 28 |
+| medieval_daily_life | 30 | 22 | 5 | 22.7 | 10-43 | 77 | 376 | 10 |
+| company_history | 29 | 10 | 2 | 20 | 6-51 | 29.25 | 10,705 | 21 |
+| finance * | 15 | 5 | 1 | 20 | 4-62 | 91 | 105,000 | 60 |
+| ancient_archaeology | 30 | 15 | 3 | 20 | 7-45 | 100 | 2,800 | 27 |
+| military_history | 62 | 31 | 5 | 16.1 | 7-33 | 149 | 2,400 | 26 |
+| food_history | 65 | 38 | 6 | 15.8 | 7-30 | 156.5 | 455 | 18 |
+| countries_economy | 62 | 19 | 3 | 15.8 | 6-38 | 109 | 43,000 | 44 |
+| places_geography | 63 | 32 | 5 | 15.6 | 7-32 | 128.5 | 1,310 | 19 |
+| history_general | 64 | 22 | 3 | 13.6 | 5-33 | 86.25 | 4,650 | 31 |
+| space | 30 | 12 | 1 | 8.3 | 1-35 | 140 | 52,300 | 37 |
+| roads_infrastructure | 30 | 21 | 1 | 4.8 | 1-23 | 121 | 168 | 10 |
+| ai_tools * | 14 | 2 | 0 | 0 | 0-66 | 121.75 | 110,500 | 57 |
+
+Across every lane together, 182 of 719 small active channels (25%) had a 50,000-view video.
+
+**How to read it.**
+- Most lanes cannot be told apart. With 15 to 45 small channels per lane the ranges overlap heavily; only the extremes are safe to call. Science (15 of 37), US states and relocation (15 of 42), engineering (12 of 34) and industry and mining (14 of 46) sit above the pooled 25%; roads and infrastructure (1 of 21), space (1 of 12) and general history (3 of 22) sit below it.
+- **Your earlier figure of 39 to 55% for Great Lakes and places does not hold for those keyword lanes today:** Great Lakes and regional is 23% (9 of 39, range 13 to 38%) and places and geography is 16% (5 of 32, range 7 to 32%). The format cut below shows where that strength now sits.
+- The last column is the sobering one: the *typical* video of a small channel gets a few hundred views in almost every lane. A breakout is one video, not a channel's normal result.
+- Sleep history and nature look strong here but are set aside later: sleep history has only 16 small channels in the lane and fails the new-channel test in Step 6, and nature films depend on footage you cannot make with an AI voice and stock pictures.
+
+### By format (the more useful cut)
+
+Keywords are a blunt tool: the "engineering" keyword found an organised-crime channel, and US town channels turned up under six different lanes. So I also labelled every channel by what its titles are actually about, using fixed word patterns (`scripts/04b_formats.py`). A channel gets a format when at least 40% of its listed titles match. This labelling is mine and it is rough; 751 of the 1,333 channels stay "mixed / other".
+
+| Format (my label) | Channels | Small active | …with a 50,000+ video | Share % | 95% range % | New channels with ≤ 30 videos | …with a hit (30,000+) | Hit share % | 95% range %  | Struggling share % | Median video length (min) |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| ancient mysteries (Sumerians, lost civilizations) | 6 | 4 | 3 | 75 | 30-95 | 2 | 2 | 100 | 34-100 | 0 | 49 |
+| invented stories (fiction told as tales) | 9 | 8 | 5 | 62 | 31-86 | 2 | 2 | 100 | 34-100 | 0 | 30 |
+| US states, towns and regions | 96 | 73 | 32 | 44 | 33-55 | 22 | 7 | 32 | 16-53 | 68 | 24 |
+| science and space explainers | 27 | 13 | 5 | 38 | 18-64 | 3 | 2 | 67 | 21-94 | 33 | 26 |
+| wildlife and nature films | 44 | 25 | 9 | 36 | 20-55 | 8 | 3 | 38 | 14-69 | 62 | 55 |
+| megaprojects, machines and how things are built | 95 | 64 | 22 | 34 | 24-47 | 14 | 3 | 21 | 8-48 | 64 | 22 |
+| everyday life in past decades (nostalgia) | 58 | 42 | 12 | 29 | 17-44 | 19 | 5 | 26 | 12-49 | 68 | 26 |
+| mixed / other | 751 | 391 | 80 | 20 | 17-25 | 109 | 15 | 14 | 9-21 | 83 | 24 |
+| war and military history | 50 | 28 | 5 | 18 | 8-36 | 15 | 3 | 20 | 7-45 | 80 | 25 |
+| sleep history (1-3 hour narrations) | 70 | 54 | 7 | 13 | 6-24 | 17 | 0 | 0 | 0-18 | 100 | 120 |
+| countries, economies and maps | 26 | 17 | 2 | 12 | 3-34 | 7 | 1 | 14 | 3-51 | 71 | 13 |
+| too few videos to label | 101 | 0 | 0 |  |  | 41 | 0 | 0 | 0-9 | 98 | 6 |
+
+**What stands out.**
+- **US states, towns and regions: 32 of 73 small active channels broke out (44%, range 33 to 55%)**, against 20% (range 17 to 25%) for the mixed remainder. The two ranges do not overlap, and this is the largest sample of any format. It matches the 39 to 55% you had before; the strength is in the format, not in the "Great Lakes" keyword.
+- Industry, machines and megaprojects (22 of 64, 34%) and everyday life in past decades (12 of 42, 29%) are above the remainder, but their ranges overlap it, so treat them as "probably better", not proven.
+- Science and space explainers score 38%, on only 13 small channels.
+- **Sleep history looks crowded:** 70 channels, 7 of 54 small ones broke out (13%), and none of the 17 new channels with 30 or fewer videos has a hit.
+- Invented stories and ancient-mystery channels have the highest shares on tiny samples (8 and 4 channels). They are dropped in Step 8 for policy reasons.
+
+## Step 4. Brand-new channels already hitting the target
+
+**Definition.** Channels whose YouTube "Joined" date is 92 days or less before the snapshot (3 December 2026), with at least one video at 50,000 views or more. There are **53** in the sample; 40 of them have a video over 100,000 views. "Found under" is the keyword lane, which is often a poor description, so look at the titles. Ages are exact; video ages are YouTube's rounded text.
+
+| Channel | Found under | Format (my label) | Joined | Age (days) | Videos | Subscribers | Total views | Subs per 100 views | Median length (min) | Country shown | Best three videos (views, age, length) |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| [The Backstory](https://www.youtube.com/channel/UCIKlsCSxKHNADQgNEyLY1tQ) | company_history | mixed / other | 2026-10-16 | 48 | 28 | 18,700 | 4,725,476 | 0.4 | 30 | United States | What Really Happened to Every Product Trump Put His Name On [892K, 3w ago, 28:39]<br>What Really Happened to Every Building Trump Put His Name On [862K, 3w ago, 28:56]<br>What Really Happened to Every Plane Trump Bragged About [630K, 3w ago, 28:41] |
+| [Cold Ledger](https://www.youtube.com/channel/UCDHD4HOg-0TTpXaZDn2w5mw) | engineering | mixed / other | 2026-10-19 | 45 | 9 | 3,590 | 2,091,910 | 0.17 | 28 | United States | Inside the $1 Billion Cocaine Bust That Shocked America [903K, 1mo ago, 26:59]<br>How a Mexican Cartel Built a Racehorse Empire [640K, 1mo ago, 23:34]<br>How Los Zetas Built a Criminal Empire [264K, 3w ago, 46:18] |
+| [Falling Mansions](https://www.youtube.com/channel/UCHmq3Aa9squdVsJEgF-ZRdQ) | architecture_buildings | mixed / other | 2026-09-09 | 85 | 59 | 10,000 | 2,082,667 | 0.48 | 23 | United States | Honolulu’s $100M Tower Is Dumping Its Own Pool Down the Building — And Hawaii Won’t Help [633K, 1mo ago, 21:57]<br>Clearwater’s Beach Condo Tower Was Evacuated — A 2-Foot Crack Was Growing in a Garage Column [121K, 2w ago, 25:03]<br>San Francisco’s Luxury Tower Flooded From the 35th Floor Down — Twice — And Sat Empty for 19 Months [116K, 1mo ago, 22:50] |
+| [The Entire War](https://www.youtube.com/channel/UC_gzVSoLuneYS6tg-mLvO4A) | military_history | war and military history | 2026-09-30 | 64 | 23 | 9,540 | 1,941,513 | 0.49 | 17 | United Kingdom | The ENTIRE History of the Vietnam War in 17 Minutes [975K, 3w ago, 17:02]<br>The Korean War Explained in 17 Minutes [291K, 2w ago, 17:10]<br>The War in Afghanistan Explained in 17 Minutes [110K, 2w ago, 17:48] |
+| [SapX](https://www.youtube.com/channel/UCaTGE0ullIaibTe_M_ZFNlA) | countries_economy | too few videos to label | 2026-10-12 | 52 | 52 | 1,440 | 1,837,215 | 0.08 | 3 | United States | Every Country’s Airport Be Like [156K, 3w ago, 2:44]<br>Every Country’s Rent Be Like [141K, 3w ago, 2:57]<br>Every Country’s Dating Be Like [45K, 3w ago, 3:10] |
+| [When America Made Everything](https://www.youtube.com/channel/UCgYTGQaaVl--ma4BOX41-MA) | nostalgia | megaprojects, machines and how things are built | 2026-09-02 | 92 | 41 | 9,480 | 1,828,899 | 0.52 | 72 | United States | 30 American Tool Companies Whose Tools Outlived Their Factories [149K, 2mo ago, 1:15:14]<br>25 American Workshop Machines That Outlived the Companies That Built Them [88K, 3w ago, 1:08:56]<br>20 American Companies Still Making Things in America After 100 Years [77K, 11d ago, 1:06:20] |
+| [The Geological Files](https://www.youtube.com/channel/UCZOH-Enti51XqPnabMF4kJw) | great_lakes_regional | US states, towns and regions | 2026-10-16 | 48 | 34 | 4,890 | 1,699,996 | 0.29 | 20 |  | Geologists Just Found What Western North Carolina Is Hiding [582K, 1mo ago, 19:54]<br>Something About Niagara Falls No Longer Makes Sense [300K, 1mo ago, 17:47]<br>Michigan's Upper Peninsula Is Sitting on Something Worth Trillions [159K, 3w ago, 18:27] |
+| [Voices of Purpose](https://www.youtube.com/channel/UCyr35b6rUeXjuDdMPYecwaw) | nostalgia | mixed / other | 2026-10-23 | 41 | 28 | 8,320 | 1,435,983 | 0.58 | 26 | United States | 5 Painful Things You Must Give Up Now To Vibrate Higher/ DOLOR CANNON [511K, 3w ago, 26:26]<br>If You See This, You PASSED Your Soul’s Most Painful Test / Dolores Cannon [283K, 2w ago, 26:30]<br>Were You Born Between 1945-1965? Dolores Cannon Reveals the 3 Soul Types [132K, 3w ago, 23:10] |
+| [Unseen Washington](https://www.youtube.com/channel/UC0OtVCbtvRfBb5pPXZKid8Q) | us_states_relocation | US states, towns and regions | 2026-09-28 | 66 | 30 | 3,220 | 1,213,312 | 0.27 | 22 | United States | 10 Washington Towns Where Locals Warn You: “Don’t Even stop for Gas" [271K, 1mo ago, 20:47]<br>10 Legendary Small-Town Washington Eateries Worth Driving Hours For [182K, 1mo ago, 20:25]<br>17 FORBIDDEN Places in Washington You're Not Allowed To Visit [102K, 3w ago, 22:28] |
+| [Wisconsin Revealed](https://www.youtube.com/channel/UCO7M4uoa2OWBA0Wqze0p9yw) | places_geography | US states, towns and regions | 2026-09-18 | 76 | 32 | 8,680 | 1,199,280 | 0.72 | 35 | Georgia | 10 Places in Wisconsin The Mob Used to Control [319K, 2mo ago, 26:47]<br>The Mafia's Favorite Milwaukee Restaurants (That Are STILL OPEN Today) [91K, 1mo ago, 25:06]<br>No One Wants to Live in These 12 Wisconsin Towns Anymore [87K, 3w ago, 31:11] |
+| [Real New England](https://www.youtube.com/channel/UCgTR8t_tR48Fj45T--jCdBw) | nostalgia | US states, towns and regions | 2026-09-30 | 64 | 35 | 3,580 | 1,181,767 | 0.3 | 22 | United States | 12 New England Restaurant Chains That Disappeared [168K, 3w ago, 21:56]<br>12 Best Hot Dog Joints in New England (#1 Isn’t Where You’d Expect) [106K, 4w ago, 20:59]<br>16 Old Sayings That Are Normal in New England But Nowhere Else [100K, 4d ago, 22:01] |
+| [Before the Rust](https://www.youtube.com/channel/UCd7JeT5tUJqGeESCgyXeBIw) | industry_mining | megaprojects, machines and how things are built | 2026-10-01 | 63 | 34 | 3,050 | 1,078,737 | 0.28 | 35 | United States | 25 Disgusting Truths About Working the Kill Floor in Chicago's Meatpacking Plants [116K, 1mo ago, 33:21]<br>25 Brutal Truths About Working in an Akron Tire Factory During the Rubber Boom [75K, 1mo ago, 34:22]<br>Inside the Marlboro Factory: How Philip Morris Built an Empire on 146 Billion Cigarettes a Year [70K, 1mo ago, 34:39] |
+| [Sleepy Lost World](https://www.youtube.com/channel/UCUd4r3dx7qISkHklC_oB16w) | sleep_history | sleep history | 2026-09-08 | 86 | 64 | 8,120 | 1,071,869 | 0.76 | 185 | United States | Life Inside a 1750 Colonial Farmhouse During the Hardest Winter / History for Sleep [119K, 1mo ago, 3:11:13]<br>How an Ordinary Family Survived the Great Blizzard of 1888 / History for Sleep [98K, 2w ago, 3:03:28]<br>How a Victorian Mansion Kept WARM in Freezing Winters / History for Sleep [26K, 2w ago, 3:05:22] |
+| [Cowboy Kindness Tales](https://www.youtube.com/channel/UCjmQDpbT-qA5ZwX-w3flbUw) | old_west_frontier | invented stories | 2026-09-30 | 64 | 27 | 4,780 | 1,009,277 | 0.47 | 29 | United States | Nobody Answered the Cowboy’s Marriage Ad for 2 Years — Until One Woman Arrived With Her Cattle [300K, 1mo ago, 30:45]<br>He Expected Her to Throw Him and His Children Out Into the Snow—Instead, She Set Extra Plates at.... [286K, 1mo ago, 33:53]<br>Thrown Out on Christmas Eve, She Took Shelter in a Cowboy’s Empty House—Unaware He Was Coming Home! [113K, 1mo ago, 27:17] |
+| [Lost American Christmas](https://www.youtube.com/channel/UCndeMPkyAR2HU2uYDcWuW9g) | food_history | everyday life in past decades | 2026-10-16 | 48 | 16 | 3,010 | 959,373 | 0.31 | 40 | United States | 25 FORGOTTEN Things Every 1960s American Christmas Had That Have Vanished Forever [317K, 1mo ago, 36:48]<br>20 FORGOTTEN Christmas Party Foods Mom Served in the 1960s [158K, 3w ago, 40:47]<br>25 FORGOTTEN Christmas Desserts Mom Made in the 1950s That We Still Miss [87K, 4w ago, 40:08] |
+| [Ancient Secret LAB](https://www.youtube.com/channel/UC5XAURe_NJkihAkTJdTcbqA) | ancient_archaeology | ancient mysteries | 2026-10-26 | 38 | 29 | 2,800 | 863,188 | 0.32 | 203 | United Kingdom | The Sumerian Tablets Explain the Garden of Eden — It Was Never Meant for Humans [137K, 2w ago, 3:28:34]<br>9 Sumerian Warnings That Point to 2027 — The First One Has Already Begun [117K, 1mo ago, 3:27:22]<br>What The Sumerians Wrote About The First Human Before the Bible Existed [85K, 1mo ago, 3:23:12] |
+| [Shaft Alley](https://www.youtube.com/channel/UC2CF-5q0NxY0bYlT18cyQTw) | great_lakes_regional | mixed / other | 2026-11-02 | 31 | 13 | 2,580 | 825,095 | 0.31 | 33 | Türkiye | Why Is a 1953 Coal-Burning Steamship Still Carrying Cars Across Lake Michigan? [226K, 11d ago, 30:34]<br>A Civil War Ironclad Sat in River Mud for 102 Years — What Was Still Inside? [160K, 7d ago, 31:33]<br>What Happened to SS United States’ Record-Breaking Engines? [150K, 2w ago, 35:44] |
+| [AWM Cold War](https://www.youtube.com/channel/UCSXgV7_wwR2KcQoMAoopcrg) | military_history | war and military history | 2026-11-18 | 15 | 13 | 5,960 | 788,197 | 0.76 | 30 |  | When Did the Soviet Generals Realize They Had Lost the Cold War to America? [252K, 13d ago, 25:04]<br>What Soviet Pilots REALLY Thought of American Jets [191K, 7d ago, 31:51]<br>What Soviet Soldiers REALLY Thought of American Weapons [124K, 5d ago, 31:29] |
+| [Beyond The Graph - Physics](https://www.youtube.com/channel/UCvWWYR296lbMee4HrYvyLkA) | science | science and space explainers | 2026-10-30 | 34 | 15 | 6,700 | 723,040 | 0.93 | 20 | United States | What Happens When Electrons Are Actually Forced Into Protons? [170K, 2w ago, 20:46]<br>What ACTUALLY Happens at the Planck Length (The Real Answer) [161K, 2w ago, 20:41]<br>Why Matter Curves Space-Time (SHOCKING!) [119K, 3w ago, 20:42] |
+| [Cave & Curious](https://www.youtube.com/channel/UCT8R6oljgKZpJVWm6jHTXFg) | architecture_buildings | mixed / other | 2026-10-04 | 60 | 22 | 6,820 | 706,457 | 0.97 | 27 |  | Why Do Humans Have Pubic Hair? [222K, 3w ago, 54:27]<br>What Did Ancient Humans Do For Pleasure? [187K, 4w ago, 41:33]<br>How Did Ancient Humans Get Any Privacy? [114K, 3w ago, 1:31:54] |
+| [Behind the Map](https://www.youtube.com/channel/UCKHNb5Zo1zQXIDCpAmpREsg) | countries_economy | countries, economies and maps | 2026-10-12 | 52 | 32 | 1,830 | 696,826 | 0.26 | 12 | United States | Chile Should Be Poor..  Here’s Why It Isn’t? [174K, 1mo ago, 14:41]<br>Why Is Greece Poor? It Owns the World’s Biggest Fleet [110K, 1mo ago, 13:13]<br>Singapore Was Thrown Out.. Now It’s 7x Richer [25K, 1mo ago, 8:18] |
+| [Sleepy Quiet Historian](https://www.youtube.com/channel/UClNq-P2k7NowmhK5ZOoAK9Q) | sleep_history | sleep history | 2026-09-22 | 72 | 47 | 6,110 | 613,579 | 1 | 186 | United States | How People Slept Inside a Medieval Tower in Winter / History for Sleep [80K, 1mo ago, 2:49:10]<br>What Life Was Like Living ON Medieval London Bridge, 1350 / History for Sleep [37K, 12d ago, 2:50:23]<br>The Strange Way England Got Its First King in the Dark Ages / History for Sleep [21K, 1mo ago, 3:08:39] |
+| [Billionaire Files](https://www.youtube.com/channel/UCZjHpEP6cRzEbg1uSkTkDdA) | countries_economy | mixed / other | 2026-11-13 | 20 | 14 | 2,910 | 602,718 | 0.48 | 19 |  | Who Does America Owe $40 Trillion? (Explained Like You’re 5) [488K, 2w ago, 20:22]<br>How the Economy Actually Works (And Why Nobody Understands It) [44K, 12d ago, 19:14]<br>Once You Understand MONEY, You'll Never Be Poor Again [28K, 11d ago, 17:44] |
+| [COWBOY HEART STORIES](https://www.youtube.com/channel/UC3QYY-AE5jeWSrmHdWr4mLw) | old_west_frontier | invented stories | 2026-09-03 | 91 | 30 | 1,690 | 583,595 | 0.29 | 30 | France | His Mail-Order Bride Was Driving the Stagecoach [160K, 1mo ago, 27:39]<br>Why Was His Mail-Order Bride Standing in an Open Grave? [110K, 1mo ago, 32:03]<br>His Mail-Order Bride and the Brother She Dragged From the Saloon [105K, 1mo ago, 30:39] |
+| [Forgotten Home Design](https://www.youtube.com/channel/UCttEoXLtPRFaDNDRNGvE6uQ) | architecture_buildings | everyday life in past decades | 2026-09-24 | 70 | 16 | 1,370 | 534,894 | 0.26 | 23 |  | 20 Forgotten Rooms That Made Old Houses Better [362K, 1mo ago, 23:12]<br>20 Old-House Features That Are Now Illegal to Build in America [91K, 4w ago, 26:36]<br>20 Reasons Old Houses Were Smaller (And Better) [27K, 3d ago, 25:17] |
+| [The Wealth Engine](https://www.youtube.com/channel/UCfTD1TTaLoeF02x8wWFUcKw) | countries_economy | countries, economies and maps | 2026-10-02 | 62 | 18 | 5,140 | 502,935 | 1.02 | 12 | United States | How Economy Actually  Work? [493K, 1mo ago, 13:48]<br>Renting vs Buying a House: Which Actually Makes You Richer? [1.6K, 1mo ago, 15:51]<br>The Complete Real Estate Business Explained in 20 Minutes [1.2K, 3w ago, 20:38] |
+| [Oregon Reality](https://www.youtube.com/channel/UCtnqLi8X1_Mu-B984AnwzFg) | us_states_relocation | US states, towns and regions | 2026-10-13 | 51 | 15 | 2,950 | 406,013 | 0.73 | 24 | Pakistan | 12 Oregon Towns Everyone is suddenly leaving The Exodus No one saw coming! [121K, 2w ago, 24:43]<br>10 Hidden Oregon Towns You Could Retire In For Under $2,000 A Month [64K, 1mo ago, 23:26]<br>14 Prettiest Towns In Oregon Nobody Has Heard Of [38K, 1mo ago, 24:07] |
+| [The Last Restoration](https://www.youtube.com/channel/UCsFxwG0Q4yeHvhPbwjrZWQA) | railroads | megaprojects, machines and how things are built | 2026-09-25 | 69 | 27 | 1,020 | 386,190 | 0.26 | 21 | Brazil | She Bought a Broken Bulldozer for $500 — Then the County Came Looking for It [180K, 1mo ago, 36:25]<br>She Bought an Abandoned Railroad Yard for $1,000 — Then Found a Locomotive Nobody Remembered [127K, 1mo ago, 21:23]<br>Everyone Called Her 14-Ton Lathe Scrap, Until the U.S. Navy Ordered 11 Shafts for $268,000 [23K, 1mo ago, 46:50] |
+| [Tablet Zero](https://www.youtube.com/channel/UCDe-RC8kqSQzg1LYL_W_hTA) | disasters | ancient mysteries | 2026-10-05 | 59 | 3 | 3,290 | 355,155 | 0.93 | 111 |  | What The Sumerians Wrote 1,000 Years before Noah [346K, 1mo ago, 1:34:41]<br>These Ancient Texts Remember a World Before Us [6.9K, 3d ago, 2:30:35]<br>The Nephilim: The Bible's Hidden Explanation for Göbekli Tepe [4.7K, 5d ago, 1:50:36] |
+| [History Uncovered Docs](https://www.youtube.com/channel/UCRuuekKnvGSpbYWRu6oKpZg) | industry_mining | mixed / other | 2026-10-22 | 42 | 21 | 809 | 347,448 | 0.23 | 49 |  | Opening the Copper Scroll: John Allegro's Forbidden Treasure Hunt [61K, 2w ago, 48:59]<br>Montezuma’s Gold in Kanab: Freddy Crystal’s Cave and the Cursed Lake [60K, 2w ago, 49:03]<br>The Gold Buddha of Baguio: Roger Rojas vs Marcos and Yamashita's Gold [59K, 11d ago, 50:06] |
+| [Roy Harwick](https://www.youtube.com/channel/UCcTZLZWoVtqKZHmmCB6I1xg) | old_trades_machines | megaprojects, machines and how things are built | 2026-10-18 | 46 | 40 | 1,070 | 344,983 | 0.31 | 25 | United States | CANADA JUST DROPPED A BOMBSHELL: A TRACTOR WITH NO COMPUTER WILL SHAKE THE ENTIRE FARM INDUSTRY! [166K, 3w ago, 24:46]<br>IOWA JUST DROPPED A BOMBSHELL: 600 JOHN DEERES WITHOUT THEIR ENGINES WILL SHAKE THE FARM INDUSTRY! [25K, 2w ago, 24:14]<br>Farmers Are Refusing to Give Up Their Old Tractors… And John Deere Is PANICKING [16K, 3w ago, 26:36] |
+| [Wildlife Frontiers](https://www.youtube.com/channel/UCdYnTWFVPNdTwLw1wA0i2tQ) | nature_parks | wildlife and nature films | 2026-11-18 | 15 | 10 | 545 | 325,196 | 0.17 | 33 |  | Cobra vs Zorilla: The Shocking Power of Her Secret Weapon / 4K Wildlife Documentary [211K, 6d ago, 41:27]<br>Zorilla vs Hyena: Strength Meets Chemical Defense / African Wildlife Documentary 4K [85K, 3d ago, 33:47]<br>Giant Python vs Furious Silverback – A Battle for Survival / 4K Wildlife Documentary [19K, 7d ago, 29:56] |
+| [Last Light Westerns](https://www.youtube.com/channel/UChZifdEcQfQWBIK5E8ZltTA) | old_west_frontier | invented stories | 2026-09-27 | 67 | 37 | 1,330 | 322,174 | 0.41 | 41 |  | He Offered to Split Wood for Christmas Supper... The Widow Said, "I Need a Husband." [88K, 2w ago, 40:39]<br>"I Came to Cook Your Thanksgiving Dinner," the Widow Said... "Ma'am, I Need a Wife" [44K, 6d ago, 42:07]<br>The Widowed Rancher Hadn't Heard a Knock in Three Years—Then One Came in the Christmas Eve Blizzard [33K, 12d ago, 42:06] |
+| [Beyond The Earth](https://www.youtube.com/channel/UC0gYXYr1LWaYsgi6QQ9Qb-w) | science | science and space explainers | 2026-10-20 | 44 | 19 | 2,780 | 315,018 | 0.88 | 44 | United States | Why Scientists Are Rethinking the Theory of Everything Right Now [294K, 3w ago, 41:49]<br>Physicists Are Rethinking Space and Time. Don't Miss What They're Finding [14K, 7d ago, 48:19]<br>Einstein's Theory Breaks Down Here — And Scientists Still Can't Fix It [2.2K, 2w ago, 47:00] |
+| [The Forgotten Shift](https://www.youtube.com/channel/UC_DiMYZ1zukhfz16WvfEE_g) | industry_mining | everyday life in past decades | 2026-10-22 | 42 | 12 | 576 | 304,080 | 0.19 | 27 | Bulgaria | Inside a 1960s–70s Great Lakes Freighter: 20 Things Only the Crew Knew [138K, 3w ago, 26:30]<br>20 Things 1970s Auto Workers Knew That Car Buyers Never Saw [54K, 1mo ago, 28:09]<br>20 Things 1970s Truckers Knew That Most Drivers Today Don't [48K, 1mo ago, 27:06] |
+| [Washington Postcards](https://www.youtube.com/channel/UC7z_OjUDcIkKZF01HTySo3g) | us_states_relocation | US states, towns and regions | 2026-09-12 | 82 | 13 | 1,520 | 293,573 | 0.52 | 29 | United Kingdom | 10 Places in Washington the Mob Used to Control [112K, 1mo ago, 30:26]<br>13 Things You Can't Do on Your Own Land in Washington [53K, 9d ago, 28:05]<br>The Mob's Favorite Washington Restaurants (That Are STILL OPEN Today) [39K, 1mo ago, 32:16] |
+| [Iowa Views](https://www.youtube.com/channel/UCrft5lwwlZwOXvXllwNzyiA) | us_states_relocation | US states, towns and regions | 2026-11-15 | 18 | 5 | 1,470 | 281,395 | 0.52 | 24 | Pakistan | 12 Small-Town Iowa Steakhouses Locals Drive 3 Hours For [133K, 12d ago, 22:18]<br>10 Most Hated Iowa Towns — #3 Will Genuinely Shock You [104K, 2w ago, 23:59]<br>12 Hole-in-the-Wall Iowa Burger Joints That Beat Every Chain [36K, 9d ago, 25:24] |
+| [One Winter Inside](https://www.youtube.com/channel/UCPD4946yVK24EySwLrQGwNQ) | medieval_daily_life | mixed / other | 2026-10-19 | 45 | 24 | 359 | 264,926 | 0.14 | 22 |  | How Did Two Men Survive −41°C in a Stone Hut Only 10 Feet Long? [109K, 1mo ago, 20:22]<br>How Did 94 Sailors Survive −55°F Arctic Nights on a Ship Frozen in the Ice? [34K, 1mo ago, 20:40]<br>How Did Antarctic Explorers Survive the Polar Night at −40°C Inside a Wooden Hut? [27K, 1mo ago, 21:17] |
+| [Harold Deep Sea](https://www.youtube.com/channel/UC-c7giWt_HgCT8j-EnLhPog) | science | mixed / other | 2026-09-28 | 66 | 10 | 1,670 | 256,268 | 0.65 | 20 | United States | They Saw a 110-Foot Megalodon Off New Zealand — And Not One Crew Would Go Back Out [74K, 4w ago, 17:29]<br>Drone Pilot Filmed the BIGGEST Megalodon Ever Recorded... It Was Twice the Size of the Others [62K, 3w ago, 17:00]<br>A Great White Off Cape Cod Hid Under a Fishing Boat From the Shadow Beneath It [45K, 3w ago, 17:36] |
+| [Forgotten Appalachia](https://www.youtube.com/channel/UC9A4_z23GONfXeKtijTqxQQ) | great_lakes_regional | US states, towns and regions | 2026-09-15 | 79 | 24 | 758 | 255,112 | 0.3 | 23 |  | Appalachia's MOST WICKED Wife? The FORGOTTEN TRUE Story of Frankie Silver [178K, 1mo ago, 25:10]<br>Appalachia's MOST HATED Grandmother: The FORGOTTEN TRUE Story of Nance Dude [55K, 1mo ago, 20:57]<br>America's FIRST Serial Killers The FORGOTTEN TRUE Story of the Harpe Brothers [2.6K, 2mo ago, 39:24] |
+| [OCEAN NYNX DOCS](https://www.youtube.com/channel/UCNWNxSUDd8jwz3a-fG5cbsA) | science | wildlife and nature films | 2026-09-30 | 64 | 23 | 1,410 | 247,544 | 0.57 | 183 | United States | ATLANTIC OCEAN / Inside the World of the Ocean's Deadliest Predators / Full Documentary [86K, 3w ago, 3:06:16]<br>UNSEEN PACIFIC / The Heartbeat of the World's Largest Ocean / Full Documentary [50K, 2w ago, 3:09:47]<br>UNSEEN PACIFIC / Inside the Hidden World of Ocean Predators / Full Documentary [25K, 3w ago, 3:35:24] |
+| [American Archive](https://www.youtube.com/channel/UCdDi0cLCIPWP-gXjBfFqsoA) | food_history | everyday life in past decades | 2026-11-22 | 11 | 7 | 1,490 | 228,093 | 0.65 | 25 |  | Christmas in 1926 / How Americans Celebrated Christmas 100 Years Ago [150K, 9d ago, 21:17]<br>Winter Life in 1926 / Coal, Frozen Windows and Long Nights 100 Years Ago [48K, 4d ago, 34:12]<br>Shopping for Groceries in 1926 / What Could $5 Buy 100 Years Ago? [13K, 2d ago, 28:05] |
+| [Earth Beyond Limits](https://www.youtube.com/channel/UCRP7HLPBcHvKn3pa8dIn6Fg) | engineering | megaprojects, machines and how things are built | 2026-11-05 | 28 | 8 | 1,220 | 192,273 | 0.63 | 59 | United States | IMPOSSIBLE MEGAPROJECTS: Engineering Beyond Human Control / 4K Documentary [179K, 3w ago, 53:40]<br>IMPOSSIBLE MEGAPROJECTS: The Hidden Side of Modern Engineering / 4K Travel Documentary [10K, 3d ago, 1:12:21]<br>IMPOSSIBLE DESERT MEGAPROJECTS / Engineering Beyond Imagination / 4K Documentary [3K, 1d ago, 59:28] |
+| [Before Easy](https://www.youtube.com/channel/UCVp6d0gLUJ9xawYuTvIs9Hw) | industry_mining | mixed / other | 2026-10-22 | 42 | 16 | 229 | 183,256 | 0.12 | 24 | United States | What Winter Was Actually Like for Poor Families During the Great Depression [126K, 2w ago, 23:56]<br>Before Food Stamps, How Did Families Survive the Great Depression? [26K, 7d ago, 23:43]<br>Before Chainsaws, How Did Lumberjacks Survive the Winter? [21K, 11d ago, 22:59] |
+| [The Food Globe](https://www.youtube.com/channel/UCevRCvPv4MN0T8wO7vJr43Q) | food_history | mixed / other | 2026-10-08 | 56 | 10 | 433 | 180,230 | 0.24 | 21 | United States | Inside Japan’s Incredible Food Culture / Street Food, Traditions & Flavors / 4K [69K, 2w ago, 21:26]<br>Inside Peru’s Incredible Food Culture / Street Food, Traditions & Flavors / 4K [62K, 3w ago, 21:33]<br>How People Really Eat in Sweden / Incredible Food Culture You Never Knew About / 4K [34K, 3d ago, 20:44] |
+| [California Uncovered](https://www.youtube.com/channel/UCgnH-KVThnkKom4rkov1ffw) | us_states_relocation | US states, towns and regions | 2026-10-06 | 58 | 53 | 1,050 | 171,779 | 0.61 | 23 | United States | Ranking The Most Racist Towns in California [122K, 5d ago, 20:09]<br>Ranking the Most Hated Towns in California [4K, 17h ago, 21:10]<br>Ranking The Most Racist Cities in California [3K, 2d ago, 27:48] |
+| [Owen Calder](https://www.youtube.com/channel/UCzpDdx5pbaiQxgq1WoSo1Ug) | science | US states, towns and regions | 2026-11-06 | 27 | 8 | 572 | 131,343 | 0.44 | 23 | Brazil | Geologists Just Found What Missouri’s Ozarks Are Hiding [88K, 2w ago, 24:09]<br>Geologists Just Found What New York's Finger Lakes Are Hiding [41K, 4d ago, 21:51]<br>Geologists Just Found Out What Washington’s Channeled Scablands Actually Are [895, 2w ago, 25:23] |
+| [Back Trail West](https://www.youtube.com/channel/UCWN1EQ-J5L2mOE1r4F0rc0A) | medieval_daily_life | mixed / other | 2026-10-31 | 33 | 32 | 426 | 131,112 | 0.32 | 40 | Brazil | How Custer's Last Stand Really Ended, Told by the Men Who Were There [92K, 2w ago, 36:50]<br>Wild Bill Hickok and 19 Real Gunfights: How Each One Really Ended [10K, 3w ago, 51:47]<br>They Didn't Just Bury Custer: What the Burial Party Wrote on That Hill [5.3K, 6d ago, 38:26] |
+| [Earth Defied](https://www.youtube.com/channel/UCFbC5Jp8864vR4J0xmtlndQ) | engineering | wildlife and nature films | 2026-10-19 | 45 | 10 | 460 | 115,472 | 0.4 | 44 | Brazil | GIANT MACHINES / The Most Insane High-Tech Giants That Actually Exist / 4K Documentary [89K, 1mo ago, 44:09]<br>Homes in China Where Millions Still Live / 4K Documentary [27K, 1mo ago, 43:32]<br>China’s Strangest Sci-Fi Cities That Already Exist [1.6K, 1mo ago, 44:00] |
+| [Odyssey Otto](https://www.youtube.com/channel/UC-D8A5zmAgk81OEilhToV7A) | food_history | mixed / other | 2026-11-02 | 31 | 15 | 1,040 | 88,833 | 1.17 | 52 |  | Prehistory So Strange Experts Refused to Believe It [63K, 3w ago, 52:58]<br>10 Prehistoric Catastrophes That Reset the World [9.5K, 4w ago, 44:26]<br>The Prehistoric Monsters Your Ancestors Had to Survive [3.2K, 2w ago, 50:56] |
+| [Harbor Giants](https://www.youtube.com/channel/UCkY4wHk55tcnapYVvZysfIg) | maritime_ships | megaprojects, machines and how things are built | 2026-09-03 | 91 | 21 | 177 | 73,091 | 0.24 | 22 | United Kingdom | 4 Mega Ports Racing to Bypass the Strait of Malacca [51K, 1mo ago, 25:32]<br>The Biggest Shipping Line Left Singapore. It Still Set a Record [6.6K, 3d ago, 9:19]<br>India Is Building a Mega Port That Could Reshape Global Shipping [3.8K, 10d ago, 22:30] |
+| [Nox Finance](https://www.youtube.com/channel/UCxpsq6N6kmBGo_xKic63RFA) | finance | mixed / other | 2026-10-24 | 40 | 6 | 1,130 | 72,215 | 1.56 | 27 |  | WHY IS THE STOCK MARKET SELLING OFF? Everything Explained Simply [64K, 3w ago, 30:42]<br>HOW TO READ EARNINGS REPORTS (And Understand Your Stocks) [7.2K, 3w ago, 31:59]<br>All 9 Beat Revenue Forecasts. Most of Their Stocks Fell. Why? [242, 10d ago, 31:04] |
+| [The Fifties](https://www.youtube.com/channel/UC25lMQKv6QgrKEAmhMbK0gQ) | nostalgia | everyday life in past decades | 2026-11-08 | 25 | 21 | 239 | 69,239 | 0.35 | 22 | United States | Flying in the 1950s: The Dark Side of the Golden Age [53K, 2w ago, 17:21]<br>Let’s Buy a Brand New Car in 1957  [11K, 6d ago, 40:25]<br>Teenage Life in the 1950s Was Stranger Than You Think [848, 12d ago, 28:04] |
+
+**What these 53 have in common.**
+- **They are about America, and about concrete things.** State and town lists, regional geology, American factories and tools, Christmas in the 1960s, the Cold War from the American side. Very few are about world history in general.
+- **Long videos.** The median video in almost every one of these channels is 20 to 40 minutes.
+- **A repeatable series, not one-off topics.** "10 [State] towns…", "25 forgotten…", "What Soviet … REALLY thought of American …", "Geologists just found what … is hiding". The same frame is reused with a new subject each time.
+- **Several are clearly the same operators.** Oregon Reality and Iowa Views show the same country and near-identical titles; the descriptions of Cold Ledger and Tablet Zero both open with "I'm Chris"; four channels about American subjects show Brazil as their country. You would be competing with people who launch channels in batches.
+- **Not all of them are safe or relevant to you.** Cold Ledger (organised crime), Billionaire Files, The Wealth Engine and Nox Finance (finance) are in subjects you excluded. Cowboy Kindness Tales, COWBOY HEART STORIES, Last Light Westerns and The Last Restoration are invented stories. Ancient Secret LAB and Tablet Zero are Sumerian-mystery channels. Harold Deep Sea's top videos claim megalodon sightings. Step 8 explains why those are dropped.
+
+A further 20 small channels are old accounts whose whole video list is under about three months old (a restart, or a renamed account) and already have a 50,000-view video. They are listed in `data/tables/step4b_old_accounts_restarted_with_50k_video.csv` and not counted as new.
+
+## Step 5. How well views turn into subscribers
+
+**Definition.** Subscribers ÷ total channel views × 100, for channels with more than 10,000 total views. Total views include Shorts, which convert poorly, so channels that use Shorts heavily pull a lane's figure down. Large channels are shown separately because old channels collected subscribers under different conditions.
+
+| Niche | Channels under 100K subs | Median subs per 100 views | 25th pct | 75th pct | New channels (under 3 months) | Median, new channels | All channels | Median, all |
+|---|---|---|---|---|---|---|---|---|
+| ai_tools * | 6 | 1.01 | 0.81 | 1.42 | 0 |  | 14 | 1.23 |
+| sleep_history | 17 | 0.71 | 0.61 | 1 | 2 | 0.88 | 23 | 0.71 |
+| true_crime * | 3 | 0.68 | 0.43 | 0.94 | 0 |  | 14 | 0.4 |
+| ancient_archaeology | 11 | 0.6 | 0.37 | 0.84 | 3 | 0.83 | 19 | 0.6 |
+| railroads | 22 | 0.57 | 0.32 | 0.92 | 6 | 0.37 | 27 | 0.53 |
+| history_general | 19 | 0.54 | 0.36 | 1.2 | 2 | 0.31 | 39 | 0.6 |
+| aviation | 13 | 0.53 | 0.21 | 0.68 | 1 | 2.87 | 19 | 0.52 |
+| finance * | 6 | 0.52 | 0.26 | 1.34 | 3 | 0.35 | 15 | 0.68 |
+| food_history | 32 | 0.52 | 0.3 | 0.97 | 9 | 0.31 | 44 | 0.52 |
+| us_states_relocation | 41 | 0.5 | 0.28 | 0.73 | 6 | 0.52 | 51 | 0.52 |
+| countries_economy | 22 | 0.5 | 0.22 | 1.03 | 6 | 0.37 | 49 | 0.55 |
+| nostalgia | 38 | 0.49 | 0.3 | 0.65 | 9 | 0.52 | 46 | 0.51 |
+| company_history | 13 | 0.46 | 0.32 | 0.74 | 3 | 0.32 | 19 | 0.47 |
+| space | 12 | 0.45 | 0.39 | 0.72 | 1 | 1.17 | 23 | 0.5 |
+| architecture_buildings | 26 | 0.44 | 0.28 | 0.57 | 7 | 0.47 | 41 | 0.45 |
+| science | 37 | 0.44 | 0.34 | 0.61 | 9 | 0.57 | 51 | 0.47 |
+| great_lakes_regional | 36 | 0.43 | 0.28 | 0.63 | 9 | 0.3 | 46 | 0.46 |
+| industry_mining | 40 | 0.42 | 0.27 | 0.62 | 8 | 0.27 | 48 | 0.4 |
+| ALL NICHES | 694 | 0.41 | 0.26 | 0.68 | 133 | 0.35 | 989 | 0.44 |
+| old_west_frontier | 18 | 0.38 | 0.31 | 0.57 | 5 | 0.38 | 21 | 0.38 |
+| ghost_towns_abandoned | 16 | 0.36 | 0.32 | 0.49 | 2 | 0.35 | 19 | 0.39 |
+| military_history | 24 | 0.35 | 0.25 | 0.74 | 4 | 0.62 | 40 | 0.39 |
+| maritime_ships | 38 | 0.34 | 0.23 | 0.63 | 3 | 0.42 | 48 | 0.4 |
+| nature_parks | 24 | 0.34 | 0.21 | 0.44 | 3 | 0.35 | 45 | 0.37 |
+| roads_infrastructure | 15 | 0.34 | 0.22 | 0.59 | 3 | 0.25 | 18 | 0.37 |
+| disasters * | 9 | 0.33 | 0.26 | 0.43 | 2 | 0.59 | 11 | 0.36 |
+| engineering | 43 | 0.32 | 0.19 | 0.64 | 5 | 0.4 | 58 | 0.35 |
+| medieval_daily_life | 15 | 0.32 | 0.12 | 0.82 | 4 | 0.11 | 18 | 0.34 |
+| places_geography | 37 | 0.31 | 0.13 | 0.37 | 11 | 0.13 | 49 | 0.31 |
+| cars_automotive | 19 | 0.31 | 0.24 | 0.54 | 1 | 0.48 | 24 | 0.31 |
+| old_trades_machines | 22 | 0.31 | 0.26 | 0.63 | 4 | 0.3 | 22 | 0.31 |
+| how_its_made | 20 | 0.19 | 0.13 | 0.29 | 2 | 0.34 | 28 | 0.2 |
+
+**Reading.**
+- Across all lanes, a channel under 100,000 subscribers has a median of **0.41 subscribers per 100 views** (middle half of channels: 0.26 to 0.68). New channels are lower: **0.35**.
+- The differences between most lanes are smaller than the spread inside each lane, so this step does not pick a winner. It does rule a few things in and out: sleep history (0.71), AI tools (1.01) and ancient history convert best; how-it's-made factory videos (0.19) and general places and geography (0.31) convert worst.
+- For the three finalist formats in Step 9 the medians are 0.42 (US states and towns), 0.30 (industry and machines) and 0.32 (everyday life in past decades).
+
+**What this means for your target.** At 0.3 to 0.6 subscribers per 100 views, 1,000 subscribers needs roughly **170,000 to 330,000 views** (about 240,000 at 0.42). The watch-hour requirement is far easier: 4,000 hours is 240,000 minutes, which a 24-minute video reaches at about 50,000 views if the average viewer watches a fifth of it (that fifth is my assumption, not a measurement). In the sample, 27 new channels had an estimated 4,000 hours without 1,000 subscribers, and only 6 had the subscribers without the hours. **Subscribers are the hard half of the target, and they would stay the hard half even at 8,000 hours.**
+
+## Step 6. How crowded each lane is with new channels
+
+**Definitions.** New = joined YouTube 92 days or less before the snapshot. For the hit and struggling counts I use new channels with 30 or fewer videos, as you asked. Hit = at least one video over 30,000 views. Struggling = no hit and a median video under 1,000 views.
+
+### By keyword lane
+
+| Niche | Channels measured | New (joined ≤ 92 days) | % of measured that are new | New with ≤ 30 videos | …with a hit (30,000+) | …struggling | …in between | Hit share % | 95% range % | Struggling share % | New channels already at 1,000+ subs | Typical video of a new channel (median of medians) |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| disasters * | 14 | 3 | 21 | 1 | 1 | 0 | 0 | 100 | 21-100 | 0 | 1 | 6,900 |
+| finance * | 15 | 3 | 20 | 1 | 1 | 0 | 0 | 100 | 21-100 | 0 | 1 | 188 |
+| engineering | 65 | 9 | 14 | 8 | 3 | 5 | 0 | 38 | 14-69 | 62 | 3 | 402.25 |
+| science | 65 | 20 | 31 | 14 | 5 | 9 | 0 | 36 | 16-61 | 64 | 5 | 61 |
+| us_states_relocation | 65 | 14 | 22 | 11 | 4 | 7 | 0 | 36 | 15-65 | 64 | 5 | 194 |
+| industry_mining | 65 | 16 | 25 | 13 | 4 | 9 | 0 | 31 | 13-58 | 69 | 1 | 165 |
+| old_west_frontier | 30 | 9 | 30 | 7 | 2 | 5 | 0 | 29 | 8-64 | 71 | 3 | 100 |
+| great_lakes_regional | 65 | 17 | 26 | 11 | 3 | 8 | 0 | 27 | 10-57 | 73 | 3 | 64 |
+| maritime_ships | 65 | 16 | 25 | 13 | 3 | 10 | 0 | 23 | 8-50 | 77 | 2 | 41 |
+| food_history | 65 | 22 | 34 | 19 | 4 | 14 | 1 | 21 | 9-43 | 74 | 4 | 65 |
+| countries_economy | 62 | 13 | 21 | 10 | 2 | 7 | 1 | 20 | 6-51 | 70 | 4 | 94.75 |
+| architecture_buildings | 64 | 15 | 23 | 10 | 2 | 8 | 0 | 20 | 6-51 | 80 | 3 | 131.25 |
+| company_history | 29 | 6 | 21 | 6 | 1 | 5 | 0 | 17 | 3-56 | 83 | 1 | 113 |
+| ALL NICHES | 1,333 | 335 | 25 | 259 | 43 | 207 | 9 | 17 | 13-22 | 80 | 50 | 57 |
+| railroads | 29 | 6 | 21 | 6 | 1 | 3 | 2 | 17 | 3-56 | 50 | 1 | 1,045.75 |
+| nostalgia | 65 | 19 | 29 | 13 | 2 | 10 | 1 | 15 | 4-42 | 77 | 3 | 106 |
+| nature_parks | 54 | 8 | 15 | 7 | 1 | 6 | 0 | 14 | 3-51 | 86 | 1 | 90 |
+| medieval_daily_life | 30 | 12 | 40 | 8 | 1 | 7 | 0 | 12 | 2-47 | 88 | 0 | 52.5 |
+| military_history | 62 | 19 | 31 | 17 | 2 | 15 | 0 | 12 | 3-34 | 88 | 2 | 16 |
+| ancient_archaeology | 30 | 10 | 33 | 9 | 1 | 7 | 1 | 11 | 2-44 | 78 | 1 | 29.5 |
+| aviation | 30 | 8 | 27 | 6 | 0 | 6 | 0 | 0 | 0-39 | 100 | 0 | 83.5 |
+| ghost_towns_abandoned | 30 | 10 | 33 | 9 | 0 | 9 | 0 | 0 | 0-30 | 100 | 0 | 44 |
+| cars_automotive | 30 | 6 | 20 | 6 | 0 | 6 | 0 | 0 | 0-39 | 100 | 0 | 119.75 |
+| how_its_made | 29 | 3 | 10 | 3 | 0 | 3 | 0 | 0 | 0-56 | 100 | 0 | 791.5 |
+| history_general | 64 | 16 | 25 | 16 | 0 | 14 | 2 | 0 | 0-19 | 88 | 0 | 36.25 |
+| places_geography | 63 | 22 | 35 | 13 | 0 | 12 | 1 | 0 | 0-23 | 92 | 3 | 30 |
+| old_trades_machines | 30 | 10 | 33 | 7 | 0 | 7 | 0 | 0 | 0-35 | 100 | 1 | 8 |
+| sleep_history | 29 | 5 | 17 | 3 | 0 | 3 | 0 | 0 | 0-56 | 100 | 2 | 47 |
+| roads_infrastructure | 30 | 10 | 33 | 6 | 0 | 6 | 0 | 0 | 0-39 | 100 | 0 | 45.5 |
+| true_crime * | 15 | 1 | 7 | 1 | 0 | 1 | 0 | 0 | 0-79 | 100 | 0 | 23.5 |
+| space | 30 | 7 | 23 | 5 | 0 | 5 | 0 | 0 | 0-43 | 100 | 0 | 10 |
+
+**Reading.**
+- **One measured channel in four (335 of 1,333) is less than three months old.** Every lane is being entered right now; in medieval daily life, food history and places it is more than one in three.
+- **Of the 259 new channels with 30 or fewer videos, 43 have a hit (17%, range 13 to 22%) and 207 are struggling (80%).** Only 9 sit in between. A new channel either lands a video or gets almost nothing; the typical video of a new channel has 57 views.
+- Per-lane counts are small (6 to 19 new channels each), so the lane-by-lane hit shares are indications only. The lanes with zero hits among 9 or more new channels are the clearest warnings: general history (0 of 16), places and geography keywords (0 of 13), ghost towns (0 of 9).
+
+### The three finalist formats against everything else
+
+| Measure | A. US states, towns and regions | B. Industry, machines and megaprojects | C. Everyday life in past decades | (alt) Science and space explainers | (alt) keyword lane: science | (ref) every other measured channel |
+|---|---|---|---|---|---|---|
+| Channels measured | 96 | 95 | 58 | 27 | 65 | 1,029 |
+| Small active channels (Step 3 definition) | 73 | 64 | 42 | 13 | 37 | 524 |
+| …with a 50,000+ video | 32 | 22 | 12 | 5 | 15 | 112 |
+| Small-channel breakout share % | 44 | 34 | 29 | 38 | 41 | 21 |
+| 95% range % | 33-55 | 24-47 | 17-44 | 18-64 | 26-57 | 18-25 |
+| New channels (joined ≤ 92 days) | 29 | 20 | 22 | 6 | 20 | 257 |
+| New channels with ≤ 30 videos | 22 | 14 | 19 | 3 | 14 | 201 |
+| …with a hit (30,000+ views) | 7 | 3 | 5 | 2 | 5 | 26 |
+| New-channel hit share % | 32 | 21 | 26 | 67 | 36 | 13 |
+| 95% range %  | 16-53 | 8-48 | 12-49 | 21-94 | 16-61 | 9-18 |
+| New-channel struggling share % | 68 | 64 | 68 | 33 | 64 | 84 |
+| New channels already at 1,000 subs and an estimated 4,000 hours | 8 | 5 | 3 | 2 | 5 | 26 |
+| …as % of new channels | 28 | 25 | 14 | 33 | 25 | 10 |
+| Subscribers per 100 views, median (channels under 100K) | 0.42 | 0.3 | 0.32 | 0.44 | 0.44 | 0.43 |
+| …25th percentile | 0.3 | 0.21 | 0.29 | 0.39 | 0.34 | 0.26 |
+| …75th percentile | 0.59 | 0.53 | 0.65 | 0.8 | 0.61 | 0.71 |
+| …median for new channels | 0.42 | 0.31 | 0.31 | 0.88 | 0.57 | 0.35 |
+| Median video length (min) | 24 | 22 | 26 | 26 | 29 | 25 |
+| Typical video of a small channel (median of medians) | 544 | 869 | 296.25 | 626 | 451 | 167 |
+
+"Estimated 4,000 hours" multiplies each listed video's views by its length and assumes the average viewer watches 20% of it. That 20% is an assumption; real retention is only visible to the channel owner.
+
+**Reading.** New channels in the US states and towns format have a hit in 7 of 22 cases (32%) against 13% for the rest, and 8 of the 29 new channels in that format (28%) are already past 1,000 subscribers with an estimated 4,000 hours, against 10% elsewhere. Inside that format, channels dedicated to **one** state or region do better than channels that cover the whole country: 17 of 36 small ones broke out (47%) against 15 of 37 (41%), and 7 of the 15 new one-state channels already have 1,000 subscribers against 1 of 14 new multi-state channels. These are small counts; the direction is consistent, the size is uncertain.
+
+### How fast is fast? The 14-day question, measured
+
+Every measured channel aged 92 days or less, grouped by age:
+
+| Channel age (days since joined) | Channels measured | With 1,000+ subs | % | 95% range % | With an estimated 4,000+ watch hours | With both | % with both | 95% range %  | Median long-video views | Median subscribers |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 0-14 | 33 | 1 | 3 | 1-15 | 1 | 1 | 3 | 1-15 | 81 | 2.5 |
+| 15-30 | 84 | 5 | 6 | 3-13 | 7 | 4 | 5 | 2-12 | 446.5 | 9 |
+| 31-61 | 150 | 24 | 16 | 11-23 | 40 | 21 | 14 | 9-20 | 2,760 | 37 |
+| 62-92 | 68 | 20 | 29 | 20-41 | 23 | 18 | 26 | 17-38 | 8,157.5 | 94 |
+
+**This is the most important table for your goal.** Of 33 channels aged 14 days or less, **one** had passed both thresholds. Of 84 aged 15 to 30 days, 4 had (5%). By two to three months it is about one in four. So the 14-day target has been reached, but by roughly 1 new channel in 20 to 30 in this sample, and the sample is tilted towards channels that YouTube's search already shows. The realistic reading: pick the lane with the best odds, plan to hit the numbers somewhere between week 2 and week 8, and treat 14 days as the good case rather than the plan.
+
+### What the fast starters did (exact upload dates)
+
+Exact dates were read for 335 new channels. Those already past 1,000 subscribers (50 channels) upload a median of 4.1 long videos or Shorts a week (middle half: 3.0 to 6.1); all new channels together: 4.4 a week. Uploading more often is not what separates them. Your plan of one video every two to three days (2.3 to 3.5 a week) is at the low end of that middle half.
+
+The six channels that were 30 days old or less and already past 1,000 subscribers (Forlorn Hope History got there with Shorts, which do not count towards watch hours; Billionaire Files is a finance channel):
+
+| Channel | Format (my label) | Days since joined | Days since first upload (exact) | Uploads | Uploads per week | Subscribers | Views on those uploads (exact) |
+|---|---|---|---|---|---|---|---|
+| [Forlorn Hope History](https://www.youtube.com/channel/UCHvb8Re66OA9Pk5AFHbIfBA) | mixed / other | 21 | not known (feed shows the latest 15 only) | 15 or more | 21.1 | 1,310 | 325,702 |
+| [American Archive](https://www.youtube.com/channel/UCdDi0cLCIPWP-gXjBfFqsoA) | everyday life in past decades | 11 | 9.4 | 7 | 6 | 1,490 | 243,441 |
+| [AWM Cold War](https://www.youtube.com/channel/UCSXgV7_wwR2KcQoMAoopcrg) | war and military history | 15 | 13.8 | 13 | 6.3 | 5,960 | 803,436 |
+| [Iowa Views](https://www.youtube.com/channel/UCrft5lwwlZwOXvXllwNzyiA) | US states, towns and regions | 18 | 14.8 | 5 | 2.3 | 1,470 | 285,875 |
+| [Billionaire Files](https://www.youtube.com/channel/UCZjHpEP6cRzEbg1uSkTkDdA) | mixed / other | 20 | 18.6 | 13 | 4.6 | 2,910 | 607,228 |
+| [Earth Beyond Limits](https://www.youtube.com/channel/UCRP7HLPBcHvKn3pa8dIn6Fg) | megaprojects, machines and how things are built | 28 | 26 | 8 | 2 | 1,220 | 205,418 |
+
+## Step 7. Which title features go with breakouts
+
+**Method.** Titles of long videos (8 minutes or more, at least 7 days old) from channels under 20,000 subscribers that have at least 8 such videos. A title is a breakout when the video has at least 3 times the median views of its own channel. This compares each video with its own channel, so a big channel's normal video does not count and a tiny channel's lucky one does.
+
+Three samples, all larger than the 1,000 titles from 50 channels you asked for:
+
+| Sample | Titles | Channels | Baseline breakout rate |
+|---|---|---|---|
+| The nine most promising keyword lanes (US states, places, Great Lakes, science, engineering, industry, nostalgia, food history, architecture) | 6,011 | 291 | 19.1% |
+| The top format only: US states, towns and regions | 1,291 | 62 | 20.3% |
+| Every lane except the four you excluded | 11,969 | 583 | 18.8% |
+
+### Promising lanes (6,011 titles, baseline 19.1%)
+
+| Title feature | Titles with it | Channels using it | Breakouts | Breakout rate % | 95% range % | Rate without it % | Rate ÷ baseline |
+|---|---|---|---|---|---|---|---|
+| just found / just discovered / scientists | 66 | 20 | 22 | 33.3 | 23-45 | 19 | 1.74 |
+| hype words | 292 | 106 | 74 | 25.3 | 21-31 | 18.8 | 1.32 |
+| starts with How | 288 | 91 | 67 | 23.3 | 19-28 | 18.9 | 1.22 |
+| starts with Why | 337 | 108 | 73 | 21.7 | 18-26 | 19 | 1.13 |
+| never / nobody / no one | 408 | 156 | 87 | 21.3 | 18-26 | 19 | 1.11 |
+| really / actually / truth | 381 | 145 | 80 | 21 | 17-25 | 19 | 1.1 |
+| most/biggest/last/first/only | 690 | 208 | 144 | 20.9 | 18-24 | 18.9 | 1.09 |
+| length over 90 characters | 515 | 122 | 107 | 20.8 | 17-24 | 19 | 1.09 |
+| hiding / hidden / secret / nobody talks about | 338 | 135 | 69 | 20.4 | 16-25 | 19.1 | 1.07 |
+| danger words | 460 | 169 | 94 | 20.4 | 17-24 | 19 | 1.07 |
+| length under 50 characters | 1,015 | 185 | 203 | 20 | 18-23 | 19 | 1.05 |
+| ALL-CAPS word (4+ letters) | 1,073 | 183 | 213 | 19.9 | 18-22 | 19 | 1.04 |
+| two sentences (full stop, ! or ? then a new sentence) | 280 | 106 | 55 | 19.6 | 15-25 | 19.1 | 1.03 |
+| year or decade in title (1500-2029) | 1,013 | 157 | 195 | 19.2 | 17-22 | 19.1 | 1.01 |
+| two parts joined by dash, colon or bar | 2,671 | 254 | 504 | 18.9 | 17-20 | 19.3 | 0.99 |
+| length 50-90 characters | 4,481 | 291 | 840 | 18.7 | 18-20 | 20.3 | 0.98 |
+| America / American / US | 930 | 167 | 175 | 18.8 | 16-21 | 19.2 | 0.98 |
+| number at start (list video) | 1,470 | 167 | 262 | 17.8 | 16-20 | 19.6 | 0.93 |
+| starts with What | 235 | 91 | 42 | 17.9 | 14-23 | 19.2 | 0.93 |
+| everyone / everybody / every | 247 | 106 | 43 | 17.4 | 13-23 | 19.2 | 0.91 |
+| question mark | 544 | 152 | 93 | 17.1 | 14-20 | 19.3 | 0.89 |
+| abandoned / forgotten / lost / vanished | 687 | 177 | 109 | 15.9 | 13-19 | 19.6 | 0.83 |
+| still | 160 | 89 | 25 | 15.6 | 11-22 | 19.2 | 0.82 |
+
+### Top lane only: US states, towns and regions (1,291 titles, baseline 20.3%)
+
+| Title feature | Titles with it | Channels using it | Breakouts | Breakout rate % | 95% range % | Rate without it % | Rate ÷ baseline |
+|---|---|---|---|---|---|---|---|
+| just found / just discovered / scientists | 39 | 7 | 13 | 33.3 | 21-49 | 19.9 | 1.64 |
+| length over 90 characters | 65 | 22 | 19 | 29.2 | 20-41 | 19.8 | 1.44 |
+| hiding / hidden / secret / nobody talks about | 111 | 39 | 31 | 27.9 | 20-37 | 19.6 | 1.38 |
+| starts with Why | 115 | 23 | 32 | 27.8 | 20-37 | 19.6 | 1.37 |
+| starts with How | 27 | 11 | 7 | 25.9 | 13-45 | 20.2 | 1.28 |
+| two sentences (full stop, ! or ? then a new sentence) | 67 | 23 | 16 | 23.9 | 15-35 | 20.1 | 1.18 |
+| question mark | 55 | 18 | 13 | 23.6 | 14-36 | 20.1 | 1.16 |
+| length under 50 characters | 167 | 43 | 38 | 22.8 | 17-30 | 19.9 | 1.12 |
+| America / American / US | 152 | 36 | 33 | 21.7 | 16-29 | 20.1 | 1.07 |
+| never / nobody / no one | 126 | 41 | 27 | 21.4 | 15-29 | 20.2 | 1.06 |
+| most/biggest/last/first/only | 193 | 51 | 41 | 21.2 | 16-28 | 20.1 | 1.05 |
+| two parts joined by dash, colon or bar | 412 | 52 | 86 | 20.9 | 17-25 | 20 | 1.03 |
+| ALL-CAPS word (4+ letters) | 226 | 43 | 46 | 20.4 | 16-26 | 20.3 | 1 |
+| hype words | 67 | 25 | 13 | 19.4 | 12-30 | 20.3 | 0.96 |
+| length 50-90 characters | 1,059 | 62 | 205 | 19.4 | 17-22 | 24.6 | 0.95 |
+| number at start (list video) | 463 | 48 | 85 | 18.4 | 15-22 | 21.4 | 0.9 |
+| everyone / everybody / every | 62 | 25 | 11 | 17.7 | 10-29 | 20.4 | 0.87 |
+| danger words | 155 | 44 | 26 | 16.8 | 12-23 | 20.8 | 0.83 |
+| year or decade in title (1500-2029) | 125 | 32 | 20 | 16 | 11-23 | 20.8 | 0.79 |
+| still | 30 | 21 | 4 | 13.3 | 5-30 | 20.5 | 0.66 |
+| really / actually / truth | 67 | 30 | 9 | 13.4 | 7-24 | 20.7 | 0.66 |
+| abandoned / forgotten / lost / vanished | 120 | 44 | 14 | 11.7 | 7-19 | 21.2 | 0.57 |
+| starts with What | 23 | 11 | 2 | 8.7 | 2-27 | 20.5 | 0.43 |
+
+**What the numbers say.**
+- **Most title features do nothing measurable.** Nearly every row is within 3 points of the baseline, with ranges that include it. Title length does not matter (under 50, 50 to 90 and over 90 characters all sit at 19 to 21% in the large sample). Two-sentence titles, a year in the title, danger words and "most/biggest/last/first/only" are all at baseline.
+- **"Just found / scientists / geologists" is the one strong signal:** 33% in both samples (22 of 66, and 13 of 39). But it comes from only 20 and 7 channels, and the titles usually announce a discovery that did not happen. Step 8 explains why I advise against copying it.
+- **Hype words** (shocking, insane, terrifying, bombshell) help in the wide sample (25%, range 21 to 31%) but not inside US places (19%).
+- **"Why…" openers** are above baseline in all three samples (22 to 28%); in US places "Why" reaches 28% (32 of 115, range 20 to 37%). "How…" is above baseline in two of the three.
+- **"Hiding / hidden / secret"** works in US places (28%, 31 of 111, range 20 to 37%) and in all lanes together (22%), but is at baseline in the nine-lane sample (20%). Call it a modest plus for place videos.
+- **"Still"** is below baseline in every sample (13 to 16%; the US-places figure rests on only 30 titles). It does not help.
+- **"Abandoned / forgotten / lost / vanished" now underperforms:** 16% in the nine lanes (range 13 to 19%) and 12% in US places (14 of 120, range 7 to 19%). These words are in more than a tenth of all titles and have stopped standing out.
+- **List titles that start with a number** are slightly below baseline (18%) but are a third of all breakouts, because a third of all titles are lists. Lists are the standard format, not an advantage.
+
+### The biggest breakouts in the top lane, word for word
+
+262 of the 1,291 US-places titles are breakouts. The 40 with the most views:
+
+| Title (word for word) | Views | x channel median | Uploaded | Length | Channel (subs) |
+|---|---|---|---|---|---|
+| [The Mississippi River Isn't Really a River. It's a Wound.](https://www.youtube.com/watch?v=kj3FsWFTLxM) | 1,100,000 | 1,476 | 2mo ago | 21:44 | MapReels (19,700) |
+| [15 U.S States People Are Leaving Massively](https://www.youtube.com/watch?v=3P0ZxaGqIFo) | 983,000 | 317 | 2mo ago | 31:36 | The State Of America (6,680) |
+| [Exploring Baltimore's Abandoned I-70 Extension](https://www.youtube.com/watch?v=5a2ZHxfszSI) | 823,000 | 32 | 9mo ago | 24:15 | Zack Ventures (14,300) |
+| [UNSEEN BAJA CALIFORNIA - Where Two Worlds Collide / Cinematic Travel Documentary](https://www.youtube.com/watch?v=DvHytcZye04) | 667,000 | 9 | 3mo ago | 1:00:46 | Travique (10,000) |
+| [UNSEEN MONTANA - Places You Won’t Believe Exist / Cinematic Travel Documentary](https://www.youtube.com/watch?v=on_sQp99BMU) | 613,000 | 8 | 4mo ago | 54:28 | Travique (10,000) |
+| [Geologists Just Found What Western North Carolina Is Hiding](https://www.youtube.com/watch?v=NYtAH9VTpMU) | 582,000 | 264 | 1mo ago | 19:54 | The Geological Files (4,890) |
+| [19,000-Year-Old Discovery in Pennsylvania Rewrites American History](https://www.youtube.com/watch?v=mbXcNTdFbNE) | 573,000 | 573 | 10d ago | 37:50 | Archaeological Report (3,650) |
+| [10 Most DANGEROUS Cities in California — Do NOT Pull Over Here](https://www.youtube.com/watch?v=CLmc-0p6vIc) | 372,000 | 671 | 2mo ago | 19:33 | StateGeek (12,600) |
+| [Why Is the Missouri River the Most Terrifying River in America? 11 Mysteries and Discoveries](https://www.youtube.com/watch?v=4yvpq86VXiQ) | 333,000 | 455 | 6mo ago | 31:50 | Earth in Dark (4,130) |
+| [10 Places in Wisconsin The Mob Used to Control](https://www.youtube.com/watch?v=QJhZYnqLp9Q) | 319,000 | 19 | 2mo ago | 26:47 | Wisconsin Revealed (8,680) |
+| [Something About Niagara Falls No Longer Makes Sense](https://www.youtube.com/watch?v=XcYfUVSMjzQ) | 300,000 | 136 | 1mo ago | 17:47 | The Geological Files (4,890) |
+| [10 Washington Towns Where Locals Warn You: “Don’t Even stop for Gas"](https://www.youtube.com/watch?v=yqcgRwWYxZU) | 271,000 | 12 | 1mo ago | 20:47 | Unseen Washington (3,220) |
+| [We Drained The Ohio River. Here’s What Was Hidden At The Bottom](https://www.youtube.com/watch?v=6Et-YxeHaKY) | 249,000 | 25 | 2w ago | 33:36 | Lost With Steve (4,900) |
+| [Why Are the Great Lakes of America the Creepiest Lakes in the World? 10 Disturbing Mysteries.](https://www.youtube.com/watch?v=CfmgJBpDKGY) | 235,000 | 321 | 5mo ago | 43:23 | Earth in Dark (4,130) |
+| [The First Ever Cold Case Solved by a Stranger's Family Tree (Washington 1987)](https://www.youtube.com/watch?v=c-h2TEgfPlM) | 231,000 | 16 | 7mo ago | 32:41 | Cold Case Files (7,450) |
+| [15 U.S States People Are Leaving Massively](https://www.youtube.com/watch?v=iAIvULvqvrM) | 216,000 | 555 | 4mo ago | 30:59 | Inside American States (3,420) |
+| [We Drained the Mississippi River. Here’s What Was Hidden at the Bottom.](https://www.youtube.com/watch?v=hil1ohlY15U) | 210,000 | 12 | 3w ago | 24:08 | Redline Geography (7,200) |
+| [12 U.S. Towns With Third-World Living Conditions — Homes Cost Just $25,000](https://www.youtube.com/watch?v=Tv1eJIL0FRE) | 198,000 | 509 | 5mo ago | 25:36 | Inside American States (3,420) |
+| [10 Texas Towns Where Finished Homes Are Rotting With No Buyers (2026)](https://www.youtube.com/watch?v=zlwA2Ms5cLI) | 195,000 | 225 | 2w ago | 27:12 | TexasPulse (1,320) |
+| [Why Kansas Is Sitting On The Most Valuable Land In Human History](https://www.youtube.com/watch?v=C9ynbZvQVCY) | 182,000 | 18 | 1mo ago | 28:11 | Lost With Steve (4,900) |
+| [10 Legendary Small-Town Washington Eateries Worth Driving Hours For](https://www.youtube.com/watch?v=QT4PeHPmRd0) | 182,000 | 8 | 1mo ago | 20:25 | Unseen Washington (3,220) |
+| [We Drained the Gulf of Mexico. Here’s What Was Hidden at the Bottom.](https://www.youtube.com/watch?v=NApvYhfA9cQ) | 181,000 | 11 | 3w ago | 22:59 | Redline Geography (7,200) |
+| [Appalachia's MOST WICKED Wife? The FORGOTTEN TRUE Story of Frankie Silver](https://www.youtube.com/watch?v=wMUSW9-q948) | 178,000 | 179 | 1mo ago | 25:10 | Forgotten Appalachia (758) |
+| [Why Southern Missouri Is Sitting On The Most Valuable Land In Human History](https://www.youtube.com/watch?v=XTF5Kopxo0k) | 170,000 | 17 | 2mo ago | 21:47 | Lost With Steve (4,900) |
+| [12 New England Restaurant Chains That Disappeared](https://www.youtube.com/watch?v=3m0TxgYmhl8) | 168,000 | 12 | 3w ago | 21:56 | Real New England (3,580) |
+| [Michigan's Upper Peninsula Is Sitting on Something Worth Trillions](https://www.youtube.com/watch?v=efUhaovR1dM) | 159,000 | 72 | 3w ago | 18:27 | The Geological Files (4,890) |
+| [We Drained Lake Cumberland. Here’s What Was Hidden at the Bottom](https://www.youtube.com/watch?v=x5Xb2S9y9jM) | 145,000 | 15 | 2w ago | 33:52 | Lost With Steve (4,900) |
+| [13 Things You Can't Do on Your Own Land in Kentucky](https://www.youtube.com/watch?v=S5HKpnbefBE) | 141,000 | 30 | 2w ago | 21:57 | Kentucky Secrets (2,270) |
+| [RECORD FLOODING DROWNS FLORIDA'S EAST COAST — Evacuations, Rescues & a Possible Tropical Storm Next](https://www.youtube.com/watch?v=dYr6ZmyjIwU) | 135,000 | 19 | 12d ago | 15:26 | Dark Skies Files (2,090) |
+| [11 Old Sayings That Are Normal in Canada But Nowhere Else](https://www.youtube.com/watch?v=-AeL6Nwp7J4) | 133,000 | 3 | 8d ago | 21:38 | Ontario Back Roads (3,220) |
+| [Why Nobody Wants To Visit Laughlin, Nevada Anymore](https://www.youtube.com/watch?v=42EhELaBj1w) | 130,000 | 169 | 1mo ago | 43:58 | MrHousing (8,310) |
+| [The Ohio River Isn't Really a River. It's a Breach.](https://www.youtube.com/watch?v=UUnBdUNO73g) | 130,000 | 174 | 1mo ago | 16:50 | MapReels (19,700) |
+| [Why Is the Mississippi River the Creepiest River in America? 7 Disturbing Mysteries and Discoveries](https://www.youtube.com/watch?v=HV5bRjRy6a0) | 127,000 | 173 | 6mo ago | 30:25 | Earth in Dark (4,130) |
+| [12 Oregon Towns Everyone is suddenly leaving The Exodus No one saw coming!](https://www.youtube.com/watch?v=JR_IwUpMo-8) | 121,000 | 5 | 2w ago | 24:43 | Oregon Reality (2,950) |
+| [Why Big Bear Lake Is More Dangerous Than You Think](https://www.youtube.com/watch?v=Ap0jaV_pkMc) | 118,000 | 13 | 1mo ago | 59:24 | After Hours Archive (6,800) |
+| [Why Everyone Is Quietly Moving to East Texas](https://www.youtube.com/watch?v=NcL9pGZNtkA) | 114,000 | 132 | 2w ago | 16:04 | TexasPulse (1,320) |
+| [Exploring the Hidden History Beneath Maryland’s Patuxent Reservoirs - Rocky Gorge and Triadelphia](https://www.youtube.com/watch?v=b1tHJSyLlBA) | 113,000 | 4 | 6mo ago | 30:09 | Zack Ventures (14,300) |
+| [The Sierra Nevada Isn't a Mountain Range. It's a Trapdoor](https://www.youtube.com/watch?v=LC8wxibz39o) | 113,000 | 152 | 1mo ago | 22:09 | MapReels (19,700) |
+| [Archeologists Found Something in Kansas That Has No Modern Equivalent](https://www.youtube.com/watch?v=wKwRQcvfENY) | 112,000 | 112 | 2w ago | 38:40 | Archaeological Report (3,650) |
+| [10 Places in Washington the Mob Used to Control](https://www.youtube.com/watch?v=pRxdKIOFvcY) | 112,000 | 5 | 1mo ago | 30:26 | Washington Postcards (1,520) |
+
+**What they share** (rates are within the 1,291 US-places titles, baseline 20.3%):
+- **A named place in every single title**: a state, a river, a lake, a city. The viewer's own home is the hook.
+- **A tension about that place**, stated plainly: people are leaving it, locals warn about it, something is hidden under it, you are not allowed in it. Titles about leaving, dying, hated or worst places break out 25% of the time (31 of 126); "forbidden / illegal / can't do" 38% on only 13 titles.
+- **Water and what lies under it** do better than towns: rivers, lakes, "drained", "beneath", geology break out 24% of the time (36 of 148) against 21% for towns and cities lists.
+- **Crime-and-mob angles** work (24%, 14 of 59) but sit next to the true-crime subject you ruled out.
+- **Food, restaurants and cost-of-living titles are below baseline** (16% and 15%), although single videos of that kind reached 133,000 to 182,000 views on brand-new channels.
+- **Length:** breakout titles have a median of 64 characters and the videos a median of 26 minutes, the same as non-breakouts.
+- **Several are the same title on different channels.** "15 U.S States People Are Leaving Massively" appears twice in the top 20 and "10 Places in [State] the Mob Used to Control" twice in the top 40; "10 [State] Towns Where Locals Warn You: Don't Even Stop for Gas" was used for Washington (271,000 views) and again for Oklahoma (109,000). The format is being copied state by state, which is both the opportunity and the policy risk.
+
+## Step 8. Policy and safety check
+
+**How this was gathered, and its limit.** YouTube's help pages (`support.google.com`), its blog and the news sites are blocked by this session's network policy. Everything below comes from web-search extracts of those pages; quoted text is what the search tool returned and is probably verbatim, but I could not check it against the live pages or see their "last updated" dates. Please confirm the two items marked **CHECK** yourself before relying on them. Full notes with every link: `data/notes/step8_policy_research_raw.md`.
+
+### The rules that matter for an AI-voiced documentary channel
+
+**1. Entry thresholds, and a reported change on 1 February 2027 (CHECK).**
+- Today: 1,000 subscribers plus 4,000 qualified public watch hours in 12 months (long videos only; Shorts, unlisted, deleted and ad-campaign views do not count). The lower tier (500 subscribers, 3 uploads in 90 days, 3,000 hours) gives fan funding only, no ad revenue. [YPP overview](https://support.google.com/youtube/answer/72851?hl=en)
+- Reported, announced August 2026: "Starting Feb. 1, 2027, YPP entry thresholds for new creators are changing to 8,000 qualified watch hours in the last 365 days ... in addition to still needing 1k subscribers." [Help page](https://support.google.com/youtube/answer/12843009?hl=en), [Search Engine Journal](https://www.searchenginejournal.com/youtube-updates-partner-program-terms-shorts-payout-rules/585331/). Whether an application submitted before 1 February but reviewed after is judged on 4,000 or 8,000 hours is not confirmed.
+- Review usually takes about a month and looks at the channel as a whole: main theme, most-viewed and newest videos, titles, thumbnails, descriptions and the About section. [Monetization policies](https://support.google.com/youtube/answer/1311392?hl=en)
+
+**2. Inauthentic content (renamed from "repetitious content" in July 2025; split into three named categories in July 2026).**
+- *Generic or repetitive content:* "AI-generated content made with generic or unoriginal templates, giving the impression of mass production, without adding the creator's original, authentic insights or perspective"; also image slideshows or scrolling text with little narrative, and near-identical videos.
+- *Unsatisfying or off-putting content* (**this is a real category since July 2026**): content that "relies heavily on emotionally manipulative formulas, mimics existing formats or stories to a degree that the videos feel interchangeable, or appears designed to shock or surprise viewers for the sole purpose of getting views", plus "deceptive or misleading imagery or narratives".
+- *AI personas on sensitive topics:* an AI "expert" giving health, legal, financial or political advice.
+- Allowed: "a unique, well-researched, or creative narrative"; using AI "to edit your video scripts or generate a unique background visual". YouTube's stated position: "channels that use AI in their content remain eligible for monetization."
+- Enforcement is at channel level, with no published threshold. [Tubefilter, July 2026](https://www.tubefilter.com/2026/07/13/youtube-inauthentic-content-monetization-policy-update/), [TechCrunch](https://techcrunch.com/2026/07/20/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos/)
+
+**3. Reused content.** "Reused content refers to channels that repurpose content that's already on YouTube or another online source without adding significant original commentary, substantive modifications, or educational or entertainment value." It "is separate from YouTube's Copyright enforcement ... it's not based on copyright, permission, or fair use." So public-domain or stock footage does not by itself make a video safe; the script, structure and edit must be your own. Narrating someone else's article over footage fails.
+
+**4. AI disclosure.** You must tick the "AI use" box for content that "Makes a real person appear to say or do something they didn't do. Alters footage of a real event or place. Generates a realistic scene that didn't actually occur." Not required for scripts, outlines, thumbnails or titles made with AI help. The page does not mention a stock text-to-speech narrator; reading the lists together, a generic AI voice reading your own script is not a listed trigger, but **a photorealistic AI picture of a real ship, town, mine or event is** (this reading is my inference, **CHECK**). Since May 2026 YouTube also applies the label automatically when it detects photorealistic AI. A label alone does "not affect how our videos are recommended or whether they can earn money." [Disclosure page](https://support.google.com/youtube/answer/14328491?hl=en)
+
+**5. Enforcement record (why this is not theoretical).**
+- January 2026: 16 to 18 large AI channels terminated or wiped (about 4.7 billion views combined, per Kapwing/Tubefilter). [Tubefilter](https://www.tubefilter.com/2026/01/29/youtube-ai-slop-channel-crackdown-bans/)
+- February 2025: "True Crime Case Files", AI-invented murders presented as real, terminated.
+- June 2026: reports of human-made faceless channels caught as collateral damage. [Hollywood Reporter](https://www.hollywoodreporter.com/business/digital/faceless-creators-youtube-ai-damage-1236617586/)
+- November 2026: creators reported a demonetization wave (creator posts only, no YouTube statement); one creator using an AI voice was demonetized for "unsatisfying or off-putting content" after uploading 13 similar long videos in a week, then reinstated.
+
+**6. Advertiser-friendly rules for historical tragedy.** Educational or historical content with non-graphic treatment of deaths can earn full ads; graphic bodies, visible suffering and graphic thumbnails get limited or no ads. Shipwrecks, mine accidents and old disasters are fine when told non-graphically.
+
+**7. Titles and thumbnails.** A title or thumbnail must not promise something the video does not deliver; AI thumbnails showing things that are not in the video fall under the misleading-metadata policy, which has been used for terminations.
+
+**8. Pictures and footage.** US federal government works (NASA, NOAA, USGS, Library of Congress, National Archives, Navy) are generally public domain only when made by federal employees; contractor and third-party items inside those archives are not, and each archive says the checking is your job. Wikimedia Commons needs author and licence credit (prefer public domain, CC0 or CC BY over BY-SA). Pexels and Pixabay allow commercial use without credit. The Internet Archive "does not make guarantees as to the copyright status of items". False Content ID claims on public-domain footage are a known problem, so keep proof of source.
+
+### Applying the rules to each option
+
+**Dropped for policy reasons, whatever their numbers.**
+
+| Format | What the sample shows | Why it is dropped |
+|---|---|---|
+| Invented stories told as tales (Old West romances, "She bought a broken bulldozer for $500…") | 5 of 8 small channels broke out; several new channels passed 300,000 views | The stories are made up, produced to one emotional formula and near-interchangeable between channels. That is the wording of both "generic or repetitive" and "unsatisfying or off-putting" content, and your brief rules out invented stories. |
+| Ancient mysteries (Sumerian tablets, Anunnaki, Tartaria) | 3 of 4 small channels broke out | Titles and narration present fringe claims as findings ("9 Sumerian Warnings That Point to 2027"). That is "deceptive or misleading narratives", and three-hour AI narrations are the clearest mass-production signal there is. |
+| Sleep history (two to three hour narrations) | 70 channels in the sample, 13% small-channel breakouts, 0 of 17 new channels with a hit | Not banned, but very long machine-read scripts published in volume are what the November 2026 demonetization reports describe, and the lane is crowded. Dropped on both counts. |
+| "Discovery" titles (Geologists Just Found…, megalodon sightings, "AI decoded whale language") | Highest title lift in Step 7 | The title promises an event that did not happen. That is misleading metadata. The honest version of the same video ("What lies under Lake Erie") is safe; the fake-news framing is not. |
+| Wildlife and nature films | 36% breakouts | Needs real footage. The small channels doing well are mostly re-editing broadcast documentaries, which is the reused-content rule. Not possible with an AI voice and stock pictures. |
+| Subjects you excluded (true crime, finance, AI tools, disasters) | Measured as comparison only | Your choice. Note that organised-crime, "mob" and cold-case angles keep appearing inside the places lane; leave them out. |
+
+**How to stay safe in each of the three finalist lanes.**
+
+*A. US states, towns and regions.*
+- The main risk is the **template**. The same handful of list titles is being run state by state by several operators, apparently in batches. Channel-level review looks for exactly that. Use the format but not the wording, and give every video research a copycat would not have: named sources, county-level numbers, dates, a map you drew.
+- **Do not label real towns as hated, dangerous, racist or "third-world"** on thin evidence. Titles like these are in the sample and they work, but they single out real communities with claims the video cannot support. That is an advertiser-suitability problem and a fairness problem. If a video ranks places, rank them on a published number (population change, home prices, crime rate per 100,000 from a named source) and say so on screen.
+- **Pictures must be the real place.** A photorealistic AI image of a real town or landmark needs the "altered or synthetic" disclosure and can read as deceptive. Use real photographs, maps and public-domain archive pictures for anything specific; keep AI pictures for clearly illustrative moments and tick the disclosure box when they look real.
+- Fact-check population, price and "people are leaving" claims against the Census Bureau or state data. Wrong numbers about a viewer's home town get noticed.
+
+*B. Industry, machines and megaprojects.*
+- Mine, factory and construction accidents are fine when told without graphic pictures or graphic thumbnails.
+- Factory "how it's made" footage belongs to whoever filmed it; re-cutting it is reused content. Use public-domain archive film, your own diagrams and licensed stock.
+- Avoid "X just dropped a bombshell" news-style titles (one new channel in the sample uses them); they promise current events the video does not contain.
+
+*C. Everyday life in past decades.*
+- Use real period photographs and film (Library of Congress, National Archives, Prelinger collection), and check each item's rights statement. An AI picture "of a 1955 kitchen" presented as a photograph is a realistic scene that did not occur: disclose it, or better, do not use it.
+- Keep every claim checkable (prices from the Bureau of Labor Statistics, dated adverts, newspapers). "25 forgotten things" lists are easy to mass-produce and easy for a reviewer to recognise as such; fewer, better-sourced items per video is the safer side.
+
+**For any lane, with an AI voice.** Write your own script from your own research, in a consistent point of view; do not narrate someone else's article. Publish every two to three days as you planned, not daily batches; the one documented demonetization for "unsatisfying" content followed 13 similar long videos in a week. Keep a source list for every video and a folder with proof of where each picture came from. Say who makes the channel in the About section.
+
+## Step 9. The top three options, and the pick
+
+The three options are formats, not keyword lanes, because Step 3 showed the format cut separates channels far better. All numbers come from the finalist table in Step 6.
+
+### Option A. One US state or region: its towns, land, water and local history
+
+**Why.**
+- Small-channel breakout share **44%** (32 of 73; range 33 to 55%), the highest of any format with a usable sample and clearly above the 20% of the mixed remainder.
+- New channels with 30 or fewer videos: **7 of 22 have a hit** (32%; range 16 to 53%), against 13% elsewhere.
+- **8 of 29 new channels (28%) are already past 1,000 subscribers and an estimated 4,000 hours**, against 10% elsewhere. For channels dedicated to a single state it is 7 of 15.
+- It is the format behind your earlier 39 to 55% Great Lakes and places figure, and it has held up.
+
+**Proof.** Small channels (under 20,000 subscribers) in this format with a video over 50,000 views; new ones first. The full list of 33 is in `data/tables/proof_a_us_states_towns_and_regions.csv`.
+
+| Channel | Joined | Age (days) | Subscribers | Videos | Total views | Subs per 100 views | Est. watch hours (20%-35% watched) | Best three videos (views, upload age, length) |
+|---|---|---|---|---|---|---|---|---|
+| [The Geological Files](https://www.youtube.com/channel/UCZOH-Enti51XqPnabMF4kJw) | 2026-10-16 | 48 | 4,890 | 34 | 1,699,996 | 0.29 | 84,043 to 147,075 | [Geologists Just Found What Western North Carolina Is Hiding (582K, 1mo ago, 19:54)](https://www.youtube.com/watch?v=NYtAH9VTpMU)<br>[Something About Niagara Falls No Longer Makes Sense (300K, 1mo ago, 17:47)](https://www.youtube.com/watch?v=XcYfUVSMjzQ)<br>[Michigan's Upper Peninsula Is Sitting on Something Worth Trillions (159K, 3w ago, 18:27)](https://www.youtube.com/watch?v=efUhaovR1dM) |
+| [Unseen Washington](https://www.youtube.com/channel/UC0OtVCbtvRfBb5pPXZKid8Q) | 2026-09-28 | 66 | 3,220 | 30 | 1,213,312 | 0.27 | 87,040 to 152,320 | [10 Washington Towns Where Locals Warn You: “Don’t Even stop for Gas" (271K, 1mo ago, 20:47)](https://www.youtube.com/watch?v=yqcgRwWYxZU)<br>[10 Legendary Small-Town Washington Eateries Worth Driving Hours For (182K, 1mo ago, 20:25)](https://www.youtube.com/watch?v=QT4PeHPmRd0)<br>[17 FORBIDDEN Places in Washington You're Not Allowed To Visit (102K, 3w ago, 22:28)](https://www.youtube.com/watch?v=aZNXrDVDzeU) |
+| [Wisconsin Revealed](https://www.youtube.com/channel/UCO7M4uoa2OWBA0Wqze0p9yw) | 2026-09-18 | 76 | 8,680 | 32 | 1,199,280 | 0.72 | 116,133 to 203,232 | [10 Places in Wisconsin The Mob Used to Control (319K, 2mo ago, 26:47)](https://www.youtube.com/watch?v=QJhZYnqLp9Q)<br>[The Mafia's Favorite Milwaukee Restaurants (That Are STILL OPEN Today) (91K, 1mo ago, 25:06)](https://www.youtube.com/watch?v=hvvgXA1FIJ0)<br>[No One Wants to Live in These 12 Wisconsin Towns Anymore (87K, 3w ago, 31:11)](https://www.youtube.com/watch?v=KmIGVst_8l4) |
+| [Real New England](https://www.youtube.com/channel/UCgTR8t_tR48Fj45T--jCdBw) | 2026-09-30 | 64 | 3,580 | 35 | 1,181,767 | 0.3 | 69,804 to 122,157 | [12 New England Restaurant Chains That Disappeared (168K, 3w ago, 21:56)](https://www.youtube.com/watch?v=3m0TxgYmhl8)<br>[12 Best Hot Dog Joints in New England (#1 Isn’t Where You’d Expect) (106K, 4w ago, 20:59)](https://www.youtube.com/watch?v=F0GH407Ecnc)<br>[16 Old Sayings That Are Normal in New England But Nowhere Else (100K, 4d ago, 22:01)](https://www.youtube.com/watch?v=KWvnDXWmF4E) |
+| [Oregon Reality](https://www.youtube.com/channel/UCtnqLi8X1_Mu-B984AnwzFg) | 2026-10-13 | 51 | 2,950 | 15 | 406,013 | 0.73 | 32,562 to 56,983 | [12 Oregon Towns Everyone is suddenly leaving The Exodus No one saw coming! (121K, 2w ago, 24:43)](https://www.youtube.com/watch?v=JR_IwUpMo-8)<br>[10 Hidden Oregon Towns You Could Retire In For Under $2,000 A Month (64K, 1mo ago, 23:26)](https://www.youtube.com/watch?v=14lIWZyYa6E)<br>[14 Prettiest Towns In Oregon Nobody Has Heard Of (38K, 1mo ago, 24:07)](https://www.youtube.com/watch?v=d9C-5C35BEM) |
+| [Washington Postcards](https://www.youtube.com/channel/UC7z_OjUDcIkKZF01HTySo3g) | 2026-09-12 | 82 | 1,520 | 13 | 293,573 | 0.52 | 27,818 to 48,681 | [10 Places in Washington the Mob Used to Control (112K, 1mo ago, 30:26)](https://www.youtube.com/watch?v=pRxdKIOFvcY)<br>[13 Things You Can't Do on Your Own Land in Washington (53K, 9d ago, 28:05)](https://www.youtube.com/watch?v=ZPXXEnDKSqA)<br>[The Mob's Favorite Washington Restaurants (That Are STILL OPEN Today) (39K, 1mo ago, 32:16)](https://www.youtube.com/watch?v=0Kz2n-2Zxkk) |
+| [Iowa Views](https://www.youtube.com/channel/UCrft5lwwlZwOXvXllwNzyiA) | 2026-11-15 | 18 | 1,470 | 5 | 281,395 | 0.52 | 22,102 to 38,679 | [12 Small-Town Iowa Steakhouses Locals Drive 3 Hours For (133K, 12d ago, 22:18)](https://www.youtube.com/watch?v=NU_zz7M8Re4)<br>[10 Most Hated Iowa Towns — #3 Will Genuinely Shock You (104K, 2w ago, 23:59)](https://www.youtube.com/watch?v=WFefaBhSPws)<br>[12 Hole-in-the-Wall Iowa Burger Joints That Beat Every Chain (36K, 9d ago, 25:24)](https://www.youtube.com/watch?v=I4mj2JsgTzs) |
+| [Forgotten Appalachia](https://www.youtube.com/channel/UC9A4_z23GONfXeKtijTqxQQ) | 2026-09-15 | 79 | 758 | 24 | 255,112 | 0.3 | 20,807 to 36,413 | [Appalachia's MOST WICKED Wife? The FORGOTTEN TRUE Story of Frankie Silver (178K, 1mo ago, 25:10)](https://www.youtube.com/watch?v=wMUSW9-q948)<br>[Appalachia's MOST HATED Grandmother: The FORGOTTEN TRUE Story of Nance Dude (55K, 1mo ago, 20:57)](https://www.youtube.com/watch?v=W0wdYxDVEdw)<br>[America's FIRST Serial Killers The FORGOTTEN TRUE Story of the Harpe Brothers (2.6K, 2mo ago, 39:24)](https://www.youtube.com/watch?v=qS2OjMVDx38) |
+| [California Uncovered](https://www.youtube.com/channel/UCgnH-KVThnkKom4rkov1ffw) | 2026-10-06 | 58 | 1,050 | 53 | 171,779 | 0.61 | 9,768 to 17,094 | [Ranking The Most Racist Towns in California (122K, 5d ago, 20:09)](https://www.youtube.com/watch?v=89qcVQNPpSM)<br>[Ranking the Most Hated Towns in California (4K, 17h ago, 21:10)](https://www.youtube.com/watch?v=BxV_nz6ASAw)<br>[Ranking The Most Racist Cities in California (3K, 2d ago, 27:48)](https://www.youtube.com/watch?v=rYmI-hNQCi8) |
+| [Owen Calder](https://www.youtube.com/channel/UCzpDdx5pbaiQxgq1WoSo1Ug) | 2026-11-06 | 27 | 572 | 8 | 131,343 | 0.44 | 10,302 to 18,028 | [Geologists Just Found What Missouri’s Ozarks Are Hiding (88K, 2w ago, 24:09)](https://www.youtube.com/watch?v=EFKIj_U_hWg)<br>[Geologists Just Found What New York's Finger Lakes Are Hiding (41K, 4d ago, 21:51)](https://www.youtube.com/watch?v=cyty8zF6O6E)<br>[Geologists Just Found Out What Washington’s Channeled Scablands Actually Are (895, 2w ago, 25:23)](https://www.youtube.com/watch?v=y0bE0U09q1I) |
+| [MapReels](https://www.youtube.com/channel/UCWuCEz7KHiNy4sVCFeRzVtg) | 2024-06-19 | 897 | 19,700 | 139 | 8,453,137 | 0.23 | 98,133 to 171,734 | [The Mississippi River Isn't Really a River. It's a Wound. (1.1M, 2mo ago, 21:44)](https://www.youtube.com/watch?v=kj3FsWFTLxM)<br>[The Ohio River Isn't Really a River. It's a Breach. (130K, 1mo ago, 16:50)](https://www.youtube.com/watch?v=UUnBdUNO73g)<br>[The Sierra Nevada Isn't a Mountain Range. It's a Trapdoor (113K, 1mo ago, 22:09)](https://www.youtube.com/watch?v=LC8wxibz39o) |
+| [Forgotten Canada](https://www.youtube.com/channel/UCFcKAOWj_gwClqX7SlI1sow) | 2026-02-17 | 289 | 16,900 | 193 | 3,711,487 | 0.46 | 102,933 to 180,132 | [The Most Violent Prison in Canada: Stony Mountain (95K, 3w ago, 49:49)](https://www.youtube.com/watch?v=7FucBYm748w)<br>[The Family That Owns New Brunswick: The Irvings (77K, 2w ago, 53:28)](https://www.youtube.com/watch?v=RserR_y8M3Y)<br>[The Family That Owns Canada's Cheese: The Saputos of Montreal (63K, 8d ago, 51:19)](https://www.youtube.com/watch?v=qzfEeoiFR2M) |
+| [MrHousing](https://www.youtube.com/channel/UCUmXxrD_gKGjLU4Gf5nOJwA) | 2022-01-11 | 1,787 | 8,310 | 79 | 2,728,706 | 0.3 | 30,226 to 52,895 | [Why Nobody Wants To Visit Laughlin, Nevada Anymore (130K, 1mo ago, 43:58)](https://www.youtube.com/watch?v=42EhELaBj1w)<br>[13 Forbidden Places in Wisconsin You're Legally Not Allowed to Enter (49K, 3mo ago, 26:31)](https://www.youtube.com/watch?v=_3M72K4pwBM)<br>[20 Wisconsin Towns With 3rd World Living Conditions - (Homes Sell for $20,000!) (12K, 1mo ago, 25:46)](https://www.youtube.com/watch?v=C4j4iAgY2Nk) |
+| [Archaeological Report](https://www.youtube.com/channel/UCHyDcIBSBv26YB0DXyYB6IA) | 2025-11-26 | 372 | 3,650 | 58 | 2,468,934 | 0.15 | 151,106 to 264,436 | [19,000-Year-Old Discovery in Pennsylvania Rewrites American History (573K, 10d ago, 37:50)](https://www.youtube.com/watch?v=mbXcNTdFbNE)<br>[24,000-Year-Old Discovery in the Yukon Rewrites American History (134K, 3d ago, 38:37)](https://www.youtube.com/watch?v=udbanBKEcY0)<br>[Archeologists Found Something in Kansas That Has No Modern Equivalent (112K, 2w ago, 38:40)](https://www.youtube.com/watch?v=wKwRQcvfENY) |
+| [Dark Skies Files](https://www.youtube.com/channel/UCR6ECDgdNIHrtFJm3e5pkyA) | 2025-12-06 | 362 | 2,090 | 53 | 2,464,568 | 0.08 | 46,824 to 81,943 | [NEW JERSEY STATE OF EMERGENCY — Shore Towns Flooded & 70 MPH Winds on Thanksgiving / Latest Update (487K, 6d ago, 11:42)](https://www.youtube.com/watch?v=JKvcVrc5dt0)<br>[RECORD FLOODING DROWNS FLORIDA'S EAST COAST — Evacuations, Rescues & a Possible Tropical Storm Next (135K, 12d ago, 15:26)](https://www.youtube.com/watch?v=dYr6ZmyjIwU)<br>[BIGGEST WAVES IN A DECADE SLAM THE WEST COAST — Evacuation Warnings in California (104K, 2w ago, 9:37)](https://www.youtube.com/watch?v=_U3jd--G-Xs) |
+| [StateGeek](https://www.youtube.com/channel/UCVCT2swcHAubiXN0mEGzMWg) | 2014-05-07 | 4,593 | 12,600 | 96 | 2,255,204 | 0.56 | 25,305 to 44,284 | [10 Most DANGEROUS Cities in California — Do NOT Pull Over Here (372K, 2mo ago, 19:33)](https://www.youtube.com/watch?v=CLmc-0p6vIc)<br>[10 Most Gangsta Cities In USA For 2027 (Avoid Them) (1.3K, 1mo ago, 20:52)](https://www.youtube.com/watch?v=1DYZQyqESbo)<br>[10 California Towns Full of Brand-New Homes Nobody Will Buy (2026) (1.1K, 1mo ago, 19:55)](https://www.youtube.com/watch?v=3WHiNWdvFek) |
+
+**Likely pay.** No earnings data exists for this format (Step 1). Plan on roughly $3 to $10 per 1,000 views once monetized (my estimate): the audience for a video about a US state is very probably American, which is the favourable case in Step 1, but a new small channel's first six months had a median RPM of only $0.88 to $1.40 across all audiences and about $3.46 with mostly US viewers. January is the weakest month of the year for ad rates.
+
+**Subscriber conversion.** Median 0.42 subscribers per 100 views (middle half 0.30 to 0.59; 66 channels), the same for new channels. That puts 1,000 subscribers at about **240,000 views** (170,000 to 330,000).
+
+**Free picture and footage sources.** US Geological Survey (topographic maps, aerial imagery, photo library), NASA Earth Observatory and Landsat, NOAA, the Census Bureau (maps and every population and housing figure you will quote), Library of Congress (Historic American Buildings Survey, Detroit Publishing Company and Farm Security Administration photographs), the National Archives, state archive and state transport-department photo collections (rights vary, check each), Wikimedia Commons (credit the author and licence), OpenStreetMap for maps you draw yourself (credit required), Pexels and Pixabay for general footage. Satellite-map fly-over tools have their own attribution and permission terms; read them before using that footage.
+
+**Risks.**
+- **Copying.** The same list titles are being reused state by state by several operators. A channel that looks like one more copy is exposed to the "generic or repetitive" rule and will also simply be late.
+- **Most new entrants still fail:** 68% of new channels in this format are struggling. Iowa Views reached 1,470 subscribers in 18 days; Iowa Unmapped, started two weeks earlier on the same state, has 1.
+- **The titles that work best are often unfair to real towns** ("most hated", "third-world conditions"). I advise against them (Step 8), which costs some reach.
+- **One state caps the audience.** Small states still produced 100,000-view videos (Iowa, Oklahoma, Kentucky), but the ceiling is lower than for a national channel.
+- The format may be saturated within months.
+
+### Option B. How America worked and built: old industry, machines, tools and megaprojects
+
+**Why.** Small-channel breakout share 34% (22 of 64; range 24 to 47%). New channels: 3 of 14 with a hit (21%; range 8 to 48%), and 5 of 20 (25%) already past both thresholds. The typical video of a small channel gets 869 views, the highest floor of the three options. The keyword lanes agree: engineering 35% (12 of 34) and industry and mining 30% (14 of 46).
+
+**Proof.**
+
+| Channel | Joined | Age (days) | Subscribers | Videos | Total views | Subs per 100 views | Est. watch hours (20%-35% watched) | Best three videos (views, upload age, length) |
+|---|---|---|---|---|---|---|---|---|
+| [When America Made Everything](https://www.youtube.com/channel/UCgYTGQaaVl--ma4BOX41-MA) | 2026-09-02 | 92 | 9,480 | 41 | 1,828,899 | 0.52 | 134,419 to 235,232 | [30 American Tool Companies Whose Tools Outlived Their Factories (149K, 2mo ago, 1:15:14)](https://www.youtube.com/watch?v=WGOwTXsWYIc)<br>[25 American Workshop Machines That Outlived the Companies That Built Them (88K, 3w ago, 1:08:56)](https://www.youtube.com/watch?v=viyJHIBQBbs)<br>[20 American Companies Still Making Things in America After 100 Years (77K, 11d ago, 1:06:20)](https://www.youtube.com/watch?v=9304b8HijLY) |
+| [Before the Rust](https://www.youtube.com/channel/UCd7JeT5tUJqGeESCgyXeBIw) | 2026-10-01 | 63 | 3,050 | 34 | 1,078,737 | 0.28 | 60,252 to 105,441 | [25 Disgusting Truths About Working the Kill Floor in Chicago's Meatpacking Plants (116K, 1mo ago, 33:21)](https://www.youtube.com/watch?v=YErwuxnIAgM)<br>[25 Brutal Truths About Working in an Akron Tire Factory During the Rubber Boom (75K, 1mo ago, 34:22)](https://www.youtube.com/watch?v=0ZH8WZQCwDc)<br>[Inside the Marlboro Factory: How Philip Morris Built an Empire on 146 Billion Cigarettes a Year (70K, 1mo ago, 34:39)](https://www.youtube.com/watch?v=rIKMRkxfJXw) |
+| [The Last Restoration](https://www.youtube.com/channel/UCsFxwG0Q4yeHvhPbwjrZWQA) | 2026-09-25 | 69 | 1,020 | 27 | 386,190 | 0.26 | 38,489 to 67,355 | [She Bought a Broken Bulldozer for $500 — Then the County Came Looking for It (180K, 1mo ago, 36:25)](https://www.youtube.com/watch?v=gAagzYNH9qM)<br>[She Bought an Abandoned Railroad Yard for $1,000 — Then Found a Locomotive Nobody Remembered (127K, 1mo ago, 21:23)](https://www.youtube.com/watch?v=PGARYPQ2KkA)<br>[Everyone Called Her 14-Ton Lathe Scrap, Until the U.S. Navy Ordered 11 Shafts for $268,000 (23K, 1mo ago, 46:50)](https://www.youtube.com/watch?v=VDbUeuqbMto) |
+| [Roy Harwick](https://www.youtube.com/channel/UCcTZLZWoVtqKZHmmCB6I1xg) | 2026-10-18 | 46 | 1,070 | 40 | 344,983 | 0.31 | 26,896 to 47,068 | [CANADA JUST DROPPED A BOMBSHELL: A TRACTOR WITH NO COMPUTER WILL SHAKE THE ENTIRE FARM INDUSTRY! (166K, 3w ago, 24:46)](https://www.youtube.com/watch?v=Ym2eba3XD9Y)<br>[IOWA JUST DROPPED A BOMBSHELL: 600 JOHN DEERES WITHOUT THEIR ENGINES WILL SHAKE THE FARM INDUSTRY! (25K, 2w ago, 24:14)](https://www.youtube.com/watch?v=g_oAwKTwpS4)<br>[Farmers Are Refusing to Give Up Their Old Tractors… And John Deere Is PANICKING (16K, 3w ago, 26:36)](https://www.youtube.com/watch?v=bPBy_E6OmvM) |
+| [Earth Beyond Limits](https://www.youtube.com/channel/UCRP7HLPBcHvKn3pa8dIn6Fg) | 2026-11-05 | 28 | 1,220 | 8 | 192,273 | 0.63 | 36,877 to 64,536 | [IMPOSSIBLE MEGAPROJECTS: Engineering Beyond Human Control / 4K Documentary (179K, 3w ago, 53:40)](https://www.youtube.com/watch?v=SAc2bqBlkTI)<br>[IMPOSSIBLE MEGAPROJECTS: The Hidden Side of Modern Engineering / 4K Travel Documentary (10K, 3d ago, 1:12:21)](https://www.youtube.com/watch?v=QCGMF0_dY84)<br>[IMPOSSIBLE DESERT MEGAPROJECTS / Engineering Beyond Imagination / 4K Documentary (3K, 1d ago, 59:28)](https://www.youtube.com/watch?v=NAI8_1hJGsg) |
+| [Harbor Giants](https://www.youtube.com/channel/UCkY4wHk55tcnapYVvZysfIg) | 2026-09-03 | 91 | 177 | 21 | 73,091 | 0.24 | 5,622 to 9,839 | [4 Mega Ports Racing to Bypass the Strait of Malacca (51K, 1mo ago, 25:32)](https://www.youtube.com/watch?v=j5Gr0QMlATU)<br>[The Biggest Shipping Line Left Singapore. It Still Set a Record (6.6K, 3d ago, 9:19)](https://www.youtube.com/watch?v=6etXtGoGs2w)<br>[India Is Building a Mega Port That Could Reshape Global Shipping (3.8K, 10d ago, 22:30)](https://www.youtube.com/watch?v=tCHafviRzdc) |
+| [Factory Pulse](https://www.youtube.com/channel/UCPZkcy_PCyzST1CTfztb_yw) | 2014-04-10 | 4,620 | 15,800 | 106 | 25,642,365 | 0.06 | 533,368 to 933,394 | [Inside the Recycled Glass Marble Factory / How Waste Glass Becomes Perfect Marbles (2.2M, 1mo ago, 15:01)](https://www.youtube.com/watch?v=aHVLzljGZEU)<br>[From Peacock Feathers to a Luxury Evening Gown 😱 / Inside a Handmade Couture Atelier (1.7M, 2w ago, 15:40)](https://www.youtube.com/watch?v=rCzYywrZIH4)<br>[How Millions of Centipedes Become Premium Nail Polish / Full Production Process (1.7M, 1mo ago, 15:32)](https://www.youtube.com/watch?v=dbT6KCQKOw0) |
+| [Grit History](https://www.youtube.com/channel/UCWG6mlLpWc6NFMR0cHgcqfg) | 2015-05-25 | 4,210 | 18,300 | 260 | 5,526,022 | 0.33 | 29,293 to 51,263 | [Before Hydraulics: How Did 250 Ton Steam Cranes Lift Whole Locomotives Without Killing The Crew? (67K, 9d ago, 35:56)](https://www.youtube.com/watch?v=OFuBxoKg6Lk)<br>[The Machines That Built Going-to-the-Sun Road Through Glacier (1921-1933) (61K, 1mo ago, 37:08)](https://www.youtube.com/watch?v=QmwzrsdE2zg)<br>[Before Diesel Power: How Did Crews Run Gold Dredges The Size Of Buildings? (25K, 8d ago, 34:05)](https://www.youtube.com/watch?v=oImlKeOHVzQ) |
+| [Production Manufacturing Process](https://www.youtube.com/channel/UCB8hYcQ2L1Ep5g6GqjW3K-w) | 2025-07-12 | 509 | 4,090 | 79 | 2,889,518 | 0.14 | 51,495 to 90,116 | [How Footballs are Made In Pakistan / Complete Factory Process (238K, 6mo ago, 26:12)](https://www.youtube.com/watch?v=WKbL0NaBX6g)<br>[How Premium Nonstick Pots Are Made / Inside a Secret Giant Factory (136K, 4mo ago, 27:34)](https://www.youtube.com/watch?v=n2_fMuIttjs)<br>[15HP Industrial Motor Re-Born in 1300°C LAVA / Factory Recycling and Mass Production (92K, 7mo ago, 29:33)](https://www.youtube.com/watch?v=4mkihp11fx8) |
+| [Kronoset](https://www.youtube.com/channel/UCFtmEceTl8O9QbxXz1e22Zg) | 2026-04-27 | 220 | 10,500 | 42 | 2,270,678 | 0.46 | 95,140 to 166,496 | [The History of Stump Pullers — Why America Built Giant Machines to Rip 30-Ton Trees From The Ground (335K, 6mo ago, 28:33)](https://www.youtube.com/watch?v=KUSOT3FW0TA)<br>[The History of Fieldstone Walls — Why New England Farmers Built America’s Largest Handmade Rock B... (215K, 6mo ago, 24:22)](https://www.youtube.com/watch?v=UBLzu5a6X0Y)<br>[The History of Farm Windmills — Why America Built 6 Million of Them to Settle the Plains (130K, 1mo ago, 25:26)](https://www.youtube.com/watch?v=T6KHmTLtxkw) |
+| [Dustrialize](https://www.youtube.com/channel/UCiuCta-gEY_JVS6Z0d7qj_A) | 2026-06-27 | 159 | 7,770 | 48 | 2,043,455 | 0.38 | 92,558 to 161,976 | [Why America Made Bullets by Dropping Molten Lead 200 Feet Down a Tower — Shot Towers (258K, 2mo ago, 24:46)](https://www.youtube.com/watch?v=DCYj33y1xkY)<br>[The Floating Machines That Ate Entire Valleys — Gold Dredges (145K, 3mo ago, 25:22)](https://www.youtube.com/watch?v=l0s0Boh_RMQ)<br>[The History of Coke Ovens — The Beehive Furnaces That Turned Entire Towns Into Smoke (96K, 2mo ago, 25:39)](https://www.youtube.com/watch?v=Nf-LTSXcR9Y) |
+| [Old Glory Iron](https://www.youtube.com/channel/UCIG0iylwBroJOiY2uwA3pmQ) | 2026-05-07 | 210 | 2,770 | 99 | 1,930,057 | 0.14 | 81,207 to 142,112 | [The Rise and Fall of Harvestore: The Blue Silo Every Farmer Wanted (489K, 1mo ago, 25:17)](https://www.youtube.com/watch?v=PZ-DYHQMYsY)<br>[The IH 2+2: The Backwards Tractor That Shocked American Farming (67K, 1mo ago, 25:15)](https://www.youtube.com/watch?v=zN8oLj1WcUU)<br>[The Fascinating Story of Kinze: The Iowa Welder Who Took On John Deere (56K, 2mo ago, 24:32)](https://www.youtube.com/watch?v=jQkE0YtcCQw) |
+| [Railway Giants](https://www.youtube.com/channel/UCApY49aGFpUawY0bJT6Xrjw) | 2024-10-26 | 768 | 4,860 | 132 | 1,660,333 | 0.29 | 27,177 to 47,560 | [10 Giant Locomotives Built To Haul Impossible Trains (122K, 1mo ago, 21:11)](https://www.youtube.com/watch?v=yKmXXeEOaJg)<br>[10 Ugliest Locomotives That Were Actually Brilliant (47K, 13d ago, 22:33)](https://www.youtube.com/watch?v=MZ_MOG7jNQs)<br>[10 Locomotives That Looked Completely Wrong — But Worked (39K, 1mo ago, 20:18)](https://www.youtube.com/watch?v=HJxURVQcKuk) |
+| [Factory VAC](https://www.youtube.com/channel/UCnY0K-wHMIhub-kJcDOKUww) | 2014-06-14 | 4,555 | 1,330 | 43 | 1,515,763 | 0.09 | 40,183 to 70,320 | [How Millions of Steel Bars Are Made Inside a Modern Factory (660K, 1mo ago, 8:03)](https://www.youtube.com/watch?v=LoI_qaydd98)<br>[How Coconut Husks Are Turned Into Roofing Tiles / Full Manufacturing Process (325K, 1mo ago, 8:02)](https://www.youtube.com/watch?v=INvdLN3VGC8)<br>[What Happens When Millions of Rusty Bicycle Frames Enter a Massive Steel Recycling Factory? (236K, 3w ago, 8:01)](https://www.youtube.com/watch?v=-Lm_wZKM3Ws) |
+| [The PWay Engineer](https://www.youtube.com/channel/UC3MGg3Qoa6pmGixn2LINsGQ) | 2022-06-01 | 1,646 | 13,400 | 310 | 1,404,119 | 0.95 | 20,064 to 35,113 | [From Spikes to Spring Clips: Why Railway Fastenings Evolved (151K, 2mo ago, 16:20)](https://www.youtube.com/watch?v=xTfOBRtuAno)<br>[The TINY Area Where Train Wheel Meets the Railway Track / The Wheel Rail Interface Explained (103K, 1y ago, 14:44)](https://www.youtube.com/watch?v=_E4POBHGeDM)<br>[Built on Tragedy: The Rail Disasters That Led to AWS, TPWS & GSM-R Safety Systems (26K, 1y ago, 8:35)](https://www.youtube.com/watch?v=k7avK4OfPAw) |
+| [Wander Rails](https://www.youtube.com/channel/UCkoz4CK_UPGWFNA3FvZTJ_g) | 2025-11-28 | 370 | 3,580 | 160 | 1,382,227 | 0.26 | 21,837 to 38,215 | [The Forgotten Locomotive More Powerful Than the Big Boy! / Why the Big Boy Stole the Spotlight? (113K, 2mo ago, 23:25)](https://www.youtube.com/watch?v=m2_5GK4F5t0)<br>[Why UP Stored 65 Brand New $4M Locomotives & Never Ran Them? / The $260M Mistake! (77K, 2mo ago, 20:41)](https://www.youtube.com/watch?v=tz30wf2nU_E)<br>[How This Insane Flange Changed Railroad Engineering Forever! / The Dangerous Train Wheels Myth! (32K, 3mo ago, 21:17)](https://www.youtube.com/watch?v=a21RyzfBiOQ) |
+
+(The Last Restoration is in this list because of its subject; its stories are invented and it is not a model to follow. Roy Harwick uses "bombshell" news titles, see Step 8.)
+
+**Likely pay.** Same Step 1 bracket, $3 to $10 per 1,000 views as an estimate. The one relevant real figure is the "Transport" category median of $5.69, from fewer than 10 channels. Megaproject videos about China and Asia draw a more global audience, which pays less than a US one.
+
+**Subscriber conversion.** Median 0.30 per 100 views (middle half 0.21 to 0.53; 71 channels): about **330,000 views** for 1,000 subscribers, the weakest of the three.
+
+**Free picture and footage sources.** Library of Congress Historic American Engineering Record (measured drawings and photographs of mills, mines, bridges and factories), National Archives film, the Prelinger collection of industrial films on the Internet Archive (check each film's rights), US patent drawings, USGS and former Bureau of Mines photographs, Bureau of Reclamation and Army Corps of Engineers project photographs, NASA, Wikimedia Commons.
+
+**Risks.** Lower subscriber conversion means more views are needed. Factory and machine footage found online belongs to its makers. The "history of one machine" angle needs real technical accuracy; this audience corrects mistakes in the comments.
+
+### Option C. Everyday life in past decades
+
+**Why.** Small-channel breakout share 29% (12 of 42; range 17 to 44%). New channels: 5 of 19 with a hit (26%; range 12 to 49%); 3 of 22 (14%) already past both thresholds. It also holds the single fastest start in the whole sample: American Archive, 1,490 subscribers and 243,000 views 9 days after its first upload.
+
+**Proof.**
+
+| Channel | Joined | Age (days) | Subscribers | Videos | Total views | Subs per 100 views | Est. watch hours (20%-35% watched) | Best three videos (views, upload age, length) |
+|---|---|---|---|---|---|---|---|---|
+| [Lost American Christmas](https://www.youtube.com/channel/UCndeMPkyAR2HU2uYDcWuW9g) | 2026-10-16 | 48 | 3,010 | 16 | 959,373 | 0.31 | 123,556 to 216,224 | [25 FORGOTTEN Things Every 1960s American Christmas Had That Have Vanished Forever (317K, 1mo ago, 36:48)](https://www.youtube.com/watch?v=30rGBU7AMlg)<br>[20 FORGOTTEN Christmas Party Foods Mom Served in the 1960s (158K, 3w ago, 40:47)](https://www.youtube.com/watch?v=UlrSgaqbSbg)<br>[25 FORGOTTEN Christmas Desserts Mom Made in the 1950s That We Still Miss (87K, 4w ago, 40:08)](https://www.youtube.com/watch?v=PhUaG729RoY) |
+| [Forgotten Home Design](https://www.youtube.com/channel/UCttEoXLtPRFaDNDRNGvE6uQ) | 2026-09-24 | 70 | 1,370 | 16 | 534,894 | 0.26 | 42,890 to 75,057 | [20 Forgotten Rooms That Made Old Houses Better (362K, 1mo ago, 23:12)](https://www.youtube.com/watch?v=l0Y8Jwb_p_Y)<br>[20 Old-House Features That Are Now Illegal to Build in America (91K, 4w ago, 26:36)](https://www.youtube.com/watch?v=pf9HETI9cAo)<br>[20 Reasons Old Houses Were Smaller (And Better) (27K, 3d ago, 25:17)](https://www.youtube.com/watch?v=0VSNgFc333Y) |
+| [The Forgotten Shift](https://www.youtube.com/channel/UC_DiMYZ1zukhfz16WvfEE_g) | 2026-10-22 | 42 | 576 | 12 | 304,080 | 0.19 | 27,434 to 48,009 | [Inside a 1960s–70s Great Lakes Freighter: 20 Things Only the Crew Knew (138K, 3w ago, 26:30)](https://www.youtube.com/watch?v=7Bo0orrendo)<br>[20 Things 1970s Auto Workers Knew That Car Buyers Never Saw (54K, 1mo ago, 28:09)](https://www.youtube.com/watch?v=hIiGLGsMHZs)<br>[20 Things 1970s Truckers Knew That Most Drivers Today Don't (48K, 1mo ago, 27:06)](https://www.youtube.com/watch?v=xDfO-6-1o1o) |
+| [American Archive](https://www.youtube.com/channel/UCdDi0cLCIPWP-gXjBfFqsoA) | 2026-11-22 | 11 | 1,490 | 7 | 228,093 | 0.65 | 19,397 to 33,944 | [Christmas in 1926 / How Americans Celebrated Christmas 100 Years Ago (150K, 9d ago, 21:17)](https://www.youtube.com/watch?v=BJtAtyB65YI)<br>[Winter Life in 1926 / Coal, Frozen Windows and Long Nights 100 Years Ago (48K, 4d ago, 34:12)](https://www.youtube.com/watch?v=KcnBrL0SU1c)<br>[Shopping for Groceries in 1926 / What Could $5 Buy 100 Years Ago? (13K, 2d ago, 28:05)](https://www.youtube.com/watch?v=2hywneF-R9U) |
+| [The Fifties](https://www.youtube.com/channel/UC25lMQKv6QgrKEAmhMbK0gQ) | 2026-11-08 | 25 | 239 | 21 | 69,239 | 0.35 | 5,081 to 8,892 | [Flying in the 1950s: The Dark Side of the Golden Age (53K, 2w ago, 17:21)](https://www.youtube.com/watch?v=1mOxyzDE--g)<br>[Let’s Buy a Brand New Car in 1957  (11K, 6d ago, 40:25)](https://www.youtube.com/watch?v=tzHXY0dp3GE)<br>[Teenage Life in the 1950s Was Stranger Than You Think (848, 12d ago, 28:04)](https://www.youtube.com/watch?v=jB8W5vrMdsY) |
+| [The Classic Garage](https://www.youtube.com/channel/UC9CvmnDx4N_hvVYSzg8vxzQ) | 2024-10-28 | 766 | 17,900 | 213 | 5,681,369 | 0.32 | 103,787 to 181,627 | [The 10 MOST BEAUTIFUL American Cars of 1949: Pure Elegance & Timeless Design (270K, 2mo ago, 25:16)](https://www.youtube.com/watch?v=KA0ps5y-XpA)<br>[The 10 MOST DANGEROUS Cars of the 1950s (183K, 1mo ago, 25:38)](https://www.youtube.com/watch?v=1m6LUlNKRFs)<br>[The 10 MOST BEAUTIFUL American Cars of 1947: Chrome, Wood & Timeless Elegance (100K, 1mo ago, 25:18)](https://www.youtube.com/watch?v=EiqFniQKgC0) |
+| [Medieval Sisters](https://www.youtube.com/channel/UCFN6r1FAzIoza_XHKmvIz2Q) | 2026-04-29 | 218 | 16,800 | 134 | 4,659,202 | 0.36 | 131,522 to 230,163 | [What Christmas Morning Was REALLY Like for Servants of a Victorian Great House (261K, 13d ago, 24:52)](https://www.youtube.com/watch?v=uS9_Jln5DuE)<br>[How Rich Families Survived Freezing Winters in Victorian Mansions (248K, 2w ago, 25:10)](https://www.youtube.com/watch?v=EIgVRFUUC_A)<br>[How Victorian Servants Survived Freezing Nights in the Attic (217K, 3w ago, 24:45)](https://www.youtube.com/watch?v=sg0N7aGlcu8) |
+| [MM Reload](https://www.youtube.com/channel/UCBhjOm1dwoRpjuj6PgJysog) | 2026-07-27 | 129 | 4,670 | 75 | 2,690,919 | 0.17 | 67,465 to 118,063 | [How Mountain Men Slept Warm in Freezing Rain - No Tent, No Sleeping Bag, No Fire (291K, 1mo ago, 23:47)](https://www.youtube.com/watch?v=fKpgVGMNcOM)<br>[Why 90% of Mountain Men Vanished Without a Trace (111K, 8d ago, 24:04)](https://www.youtube.com/watch?v=XVxDPy4xrC8)<br>[9 Things Mountain Men Did After Dark to Wake Up Alive (81K, 1mo ago, 23:41)](https://www.youtube.com/watch?v=soT3iZOBS4s) |
+| [Back Then Stories](https://www.youtube.com/channel/UCMOHwGqNbN7RI0FLFbzHE8A) | 2025-05-27 | 555 | 2,900 | 38 | 1,093,103 | 0.27 | 47,085 to 82,399 | [Growing Up in 1970s New Zealand: The Things That Quietly Disappeared (121K, 7d ago, 49:53)](https://www.youtube.com/watch?v=Garfw7zC9dI)<br>[What a Week's Pay Bought in 1975 New Zealand (119K, 2w ago, 10:11)](https://www.youtube.com/watch?v=VkCHlraHf-I)<br>[Things Kiwi Families Bought That The Comments Said We Missed (43K, 2w ago, 10:50)](https://www.youtube.com/watch?v=H1N16difb0Q) |
+| [Curious Banana](https://www.youtube.com/channel/UCagy4zyu4tx6y8B36YAJweg) | 2026-03-07 | 271 | 5,630 | 19 | 794,220 | 0.71 | 201,215 to 352,126 | [Inside the American Home: Everyday Life in the 1950s (283K, 6mo ago, 1:38:05)](https://www.youtube.com/watch?v=7x5OVx50vek)<br>[Strange 1980s Trends That Once Seemed Normal (108K, 4mo ago, 35:54)](https://www.youtube.com/watch?v=HUfK0WfK5qs)<br>[Strange Things Americans Actually Believed in the 1950s (80K, 7mo ago, 1:29:44)](https://www.youtube.com/watch?v=4s84BckLi0s) |
+| [Termovietor](https://www.youtube.com/channel/UCUVT5d0L7AjnRHPglLgzvLQ) | 2026-01-26 | 311 | 1,900 | 59 | 635,576 | 0.3 | 50,119 to 87,708 | [This is Why Modern Movies Suck - 10 Masterpieces From the 70s We Still Can't Top (245K, 4mo ago, 27:42)](https://www.youtube.com/watch?v=ZSpTqQ-7unA)<br>[11 Funny Movies From the 70s That Will Always Make You Smile (114K, 3mo ago, 29:44)](https://www.youtube.com/watch?v=972WePIjvvg)<br>[15 Movies from the 1970s, Kids Today Will Never Understand (69K, 4mo ago, 29:14)](https://www.youtube.com/watch?v=Vnl6yE9ZpLc) |
+| [Dozing Through History](https://www.youtube.com/channel/UCWAH1AOKN-dJAqCFRGk5lIA) | 2025-09-18 | 441 | 6,870 | 7 | 302,286 | 2.27 | 142,543 to 249,451 | [What Rich Victorian Women REALLY Did All Day / History for Sleep (247K, 10mo ago, 2:26:07)](https://www.youtube.com/watch?v=H98Usq0-urk)<br>[The BRUTAL Daily Life of Poor Victorian Women (30K, 8mo ago, 2:09:43)](https://www.youtube.com/watch?v=2zZYSMm4tas)<br>[the secrets victorian wives never told their husbands (14K, 8mo ago, 2:07:23)](https://www.youtube.com/watch?v=gJtif-_f55I) |
+| [Fireside History](https://www.youtube.com/channel/UCU7YdFAV2gCiCEp1li3RGqA) | 2007-04-18 | 7,169 | 537 | 5 | 133,150 | 0.4 | 25,948 to 45,409 | [• The Forgotten Christmas of Colonial America (126K, 3w ago, 58:51)](https://www.youtube.com/watch?v=t96OWkXIXBk)<br>[Christmas in New York 150 Years Ago (7.7K, 11d ago, 42:30)](https://www.youtube.com/watch?v=23C1_I5Bp90)<br>[A Wild West Christmas: Cowboys, Gold Miners and Forgotten Traditions (442, 9d ago, 41:21)](https://www.youtube.com/watch?v=zhAGHMTi52Y) |
+
+**Likely pay.** Same bracket and the same caveat. The audience is probably older and American (an inference from the topics, not a measurement).
+
+**Subscriber conversion.** Median 0.32 per 100 views (middle half 0.29 to 0.65; 37 channels): about **310,000 views** for 1,000 subscribers.
+
+**Free picture and footage sources.** Library of Congress Farm Security Administration and Office of War Information photographs (1935 to 1944, public domain), National Archives, the Prelinger collection of home movies, adverts and educational films, pre-1930 magazines and adverts (public domain in the US), Bureau of Labor Statistics price records, Wikimedia Commons. Later adverts, catalogues and television clips are usually still in copyright.
+
+**Risks.** Many of the current hits are Christmas videos caught in a December snapshot. The lane leans on "forgotten / vanished" titles, which Step 7 shows now underperform. Long lists of "25 forgotten things" are easy to mass-produce and look it. 22 of the 58 channels in this format are under three months old.
+
+### Considered and not chosen
+
+| Format | Numbers | Why not |
+|---|---|---|
+| Science and space explainers | Keyword lane 41% (15 of 37); format 38% on 13 small channels; best subscriber conversion for new channels (0.57 to 0.88 per 100 views) | The strongest alternative. The lane is a mix (ocean films, sleep videos, fake megalodon sightings and a handful of real physics explainers), so the true sample of the part you could make is about five channels. It needs custom visuals and real subject knowledge. If you have a physics background, reconsider it. |
+| War and military history | 18% (5 of 28); 80% of new channels struggling | Holds the single biggest fast start (AWM Cold War, 5,960 subscribers in 15 days) but the lane as a whole is below average and very crowded. |
+| Countries, economies and maps | 12% (2 of 17) | Below average, and close to the finance subject you excluded. |
+| Sleep history, invented stories, ancient mysteries, wildlife films | See Step 8 | Dropped for policy or production reasons. |
+
+### The recommendation
+
+**Pick Option A, and do it as a documentary channel about one region rather than as another "10 towns" list channel. My suggested region is Michigan and the Great Lakes.**
+
+**Why Option A.** It is the only format whose small-channel breakout share is clearly above the rest (44% against about 20%, ranges not overlapping), on the largest sample (73 small channels). It has the best new-channel record of the three (28% past both thresholds inside three months) and the best subscriber conversion of the three (0.42 per 100 views). It also fits your production choice: maps, archive photographs and stock footage with an AI voice is how most of the proof channels are made.
+
+**Why not a towns-list channel.** After choosing the format I read one more search page for each of 18 large states ("[State] towns", long videos from the last month). Every state already has 5 to 12 channels dedicated to it on that single page, many with the same titles word for word (Minnesota alone shows "No One Wants to Live in These 12 Minnesota Towns Anymore" from three different channels, with small variations). The copies still get views, so demand is real, but that slot is filling fast and is the part of the lane most exposed to the "generic or repetitive" rule. Inside the format, the less-copied angles also score better in Step 7: "Why…" titles 28% and land-and-water subjects 24%, against 18% for numbered lists.
+
+**Why Michigan and the Great Lakes. This is the weakest-supported part of the recommendation**, because state-level samples are tiny and dominated by single channels.
+
+| State | Population 2020 (millions) | One-state channels on the search page | Median views of this month's long videos on the page | …videos with 10,000+ views | …out of | Main sample: videos by small channels naming the state | …from this many channels | …% with 10,000+ views | …% with 50,000+ views |
+|---|---|---|---|---|---|---|---|---|---|
+| California | 39.5 | 11 | 20,546 | 12 | 20 | 161 | 60 | 14 | 3 |
+| Ohio | 11.8 | 11 | 11,208 | 11 | 20 | 50 | 25 | 8 | 6 |
+| Minnesota | 5.7 | 5 | 10,939.5 | 10 | 20 | 35 | 9 | 0 | 0 |
+| Michigan | 10.1 | 8 | 10,245 | 10 | 19 | 22 | 19 | 27 | 14 |
+| Pennsylvania | 13 | 9 | 5,912 | 9 | 20 | 88 | 30 | 12 | 2 |
+| Texas | 29.1 | 12 | 5,630 | 8 | 20 | 165 | 60 | 14 | 5 |
+| Illinois | 12.8 | 7 | 5,294 | 8 | 19 | under 15 videos | under 15 videos | under 15 videos | under 15 videos |
+| Missouri | 6.2 | 8 | 5,016 | 9 | 19 | 16 | 11 | 38 | 19 |
+| Florida | 21.5 | 6 | 4,569 | 8 | 20 | 74 | 39 | 12 | 5 |
+| Colorado | 5.8 | 7 | 4,180.5 | 5 | 20 | 24 | 19 | 17 | 4 |
+| Indiana | 6.8 | 10 | 3,798.5 | 6 | 20 | 15 | 9 | 20 | 0 |
+| Arizona | 7.2 | 9 | 3,627.5 | 7 | 20 | 45 | 28 | 2 | 0 |
+| Alabama | 5 | 5 | 3,579 | 8 | 20 | under 15 videos | under 15 videos | under 15 videos | under 15 videos |
+| Virginia | 8.6 | 5 | 1,917.5 | 8 | 20 | 31 | 18 | 10 | 3 |
+| North Carolina | 10.4 | 5 | 1,348 | 5 | 19 | 24 | 8 | 50 | 4 |
+| Tennessee | 6.9 | 8 | 515 | 2 | 20 | under 15 videos | under 15 videos | under 15 videos | under 15 videos |
+| New York | 20.2 | 6 | 242 | 2 | 17 | 83 | 44 | 6 | 0 |
+
+Left side: the 18-page check (one page per state, about 20 videos each). Right side: the main sample (long videos, at least 7 days old, from channels under 20,000 subscribers, whose title names the state; the baseline for all such videos is 14% with 10,000+ views and 5% with 50,000+). Populations are 2020 census figures from memory, rounded. Georgia returned no results and is left out.
+
+- Michigan is the only state that is clearly above baseline on **both** measures: on the check page a median of 10,245 views with 10 of 19 videos over 10,000; in the main sample 27% of videos over 10,000 and 14% over 50,000, spread across 19 different channels rather than one.
+- The biggest states (California, Texas, Florida, New York) are the most crowded and sit at or below baseline in the main sample.
+- Minnesota shows how fragile this is: best-in-class on the check page, 0% in the main sample.
+- Michigan and the lakes have material for all three winning formats at once, which lets you avoid the list template: land and water (the lakes, the Upper Peninsula), industry and machines (Detroit, iron and copper mining, lake freighters), and everyday life in the past. Videos of exactly those kinds are already among the hits in the sample: "Why Is a 1953 Coal-Burning Steamship Still Carrying Cars Across Lake Michigan?" (226,000 views in 11 days, on a 31-day-old channel), "Michigan's Upper Peninsula Is Sitting on Something Worth Trillions" (159,000), "Inside a 1960s–70s Great Lakes Freighter: 20 Things Only the Crew Knew" (138,000), and "Why So Few People Live In Northern Michigan" (104,000 in two weeks).
+- Other defensible choices on the same table and the Step 7 list: Missouri, North Carolina, or a Pacific Northwest channel (Washington and Oregon titles are above baseline across 26 and 17 channels, though two new Washington channels are already established).
+
+**What you give up by choosing this.**
+- **Science explainers' better subscriber conversion** (0.57 to 0.88 per 100 views for new channels against 0.42), which is the scarce resource for your target.
+- **Option B's higher floor** (typical small-channel video 869 views against 544) and its more durable, less copied subject matter.
+- **The titles with the highest measured lift** ("Geologists just found…", "most hated towns"), because they are misleading or unfair. Expect somewhat lower reach than the channels that use them.
+- **A national audience.** One region caps the ceiling; if the channel works you can widen from Michigan to the Great Lakes states later, as Real New England does with six states.
+- **Certainty about the state.** If the first six to eight videos get no traction, the format evidence still stands; change the state or the angle before abandoning the lane.
+
+### What 14 days requires, in numbers
+
+| Requirement | Number | Basis |
+|---|---|---|
+| Views for 1,000 subscribers | about 240,000 (170,000 to 330,000) | 0.42 subscribers per 100 views, middle half 0.30 to 0.59 (measured, 66 channels) |
+| Views for 4,000 watch hours | about 50,000 | 24-minute videos, viewers watching 20% (assumed) |
+| Videos you would publish in 14 days | 5 to 7 | your plan of one every 2 to 3 days |
+| So each video must average | about 35,000 to 50,000 views, or one video must pass about 150,000 | arithmetic |
+| How often a new channel's typical video does that | Rarely: the median video of a new channel has 57 views; 17% of new channels have any video over 30,000 | Step 6 |
+| Channels that did it inside about 15 days of their first upload | 3 found (American Archive, AWM Cold War, Iowa Views) among 117 measured channels aged 30 days or less | Step 6 |
+
+If the reported rise to 8,000 hours on 1 February 2027 is real, it changes little here: 8,000 hours is about 100,000 views on the same assumption, still well below what 1,000 subscribers needs. Check the date yourself and, if it is real, aim to apply before it.
+
+Money: views collected before the channel is accepted earn nothing. After acceptance, the one real data set on new small channels shows median monthly earnings peaking at $88 in the second month.
+
+### Channel names
+
+None of these handles had a channel on 3 December 2026 (`data/handle_check.csv`). I did not check trademarks or channels using the same display name under a different handle.
+
+| Name | Handle checked | Note |
+|---|---|---|
+| **Michigan Explained** | @MichiganExplained | My first choice: says the state (one-state channels did best) and says "explained", not "lists" |
+| Great Lakes Explained | @GreatLakesExplained | Wider from day one; use it if you want room for Ohio, Wisconsin and Minnesota |
+| Two Peninsulas | @TwoPeninsulas | Distinctive, but does not contain a word people search for |
+| Third Coast Files | @ThirdCoastFiles | "Third Coast" is a nickname for the Great Lakes shore |
+| Up North Explained | @UpNorthExplained | Northern Michigan and the Upper Peninsula only |
+| The Michigan Ledger | @TheMichiganLedger | Suits number-based videos |
+| Freshwater Country | @FreshwaterCountry | Regional, no state name |
+| Why Michigan | @WhyMichigan | Matches the "Why…" title rule |
+
+Avoid the patterns the copy channels use: "Hello [State]", "[State] Uncovered / Revealed / Untold / Secrets / Pulse / Look Again". A reviewer and a viewer will both file you with them.
+
+### Title rules
+
+From Step 7, top-lane sample (1,291 titles, 62 small channels, baseline breakout rate 20.3%).
+
+1. **Name the place in the title, every time.** All 40 of the biggest breakouts do.
+2. **State one tension about the place in plain words.** People leaving it, something under it, something you cannot do there. Leaving / dying / worst titles: 25% (31 of 126).
+3. **Open with "Why" when the video answers a question:** 28% (32 of 115). Do not open with "What": 2 breakouts in 23 titles.
+4. **Use "hidden", "hiding" or "under" only when the video shows a specific thing:** 28% (31 of 111).
+5. **Prefer land and water subjects to town rankings:** rivers, lakes and what lies beneath 24% (36 of 148) against 21% for towns and cities.
+6. **Drop the worn-out words.** "Abandoned / forgotten / lost / vanished" 12% (14 of 120); "really / actually / truth" 13% (9 of 67); "still" 13% (4 of 30, small sample).
+7. **Do not put the year or the cost in the title:** year 16% (20 of 125), cheap / cost / retire 15% (11 of 72).
+8. **Length is free:** 50 to 90 characters is where 82% of titles sit and it neither helps nor hurts. Do not pad.
+9. **Lists are allowed, not required.** Numbered lists are a third of breakouts and 18% break out against 21% for the rest. Alternate: about two single-subject "why" videos for each list, and build every list on a published number.
+10. **Never announce a discovery that did not happen, and never rank real towns as "hated" or "dangerous" without a named source.** Those titles measure well and are the ones most likely to cost you monetization (Step 8).
+11. **Make the video 20 to 30 minutes.** The median breakout video in this lane is 26 minutes.
+
+### Ten first video ideas
+
+These are working titles that follow the rules above. The facts behind them are from general knowledge, not from this data set, so **verify every one against a primary source before scripting**; change the title if the fact does not hold exactly.
+
+| # | Working title | Type | Why it is on the list |
+|---|---|---|---|
+| 1 | Why Almost Nobody Lives in Michigan's Upper Peninsula | Why, land | Same question as "Why So Few People Live In Northern Michigan" (104,000 views in two weeks). Not guaranteed: two "how people live in the Upper Peninsula" videos in the sample have 62,000 and 1,500 |
+| 2 | The 1,000-Foot Ships That Can Never Leave the Great Lakes | Water, machines | Ships and lakes; the freighter and car-ferry videos in the sample reached 138,000 and 226,000 |
+| 3 | Why Michigan Got the Upper Peninsula Instead of Toledo | Why, history | A border story with a clear tension; no video on it appears anywhere in the sample |
+| 4 | What Is Hidden 1,200 Feet Under Detroit | Hidden, under | A real place (the salt mine) behind a "hidden / under" title, so the title is honest. The only video in the sample that mentions it, with a news-style title, has 1,200 views |
+| 5 | Lake Superior Sits in a Crack That Almost Split North America | Land and water | Geology of a named lake without a fake discovery claim |
+| 6 | Why One Lock in Michigan Carries Almost All of America's Iron Ore | Why, industry | Infrastructure with stakes; links to the industry format (Option B) |
+| 7 | Why Michigan's Great Pine Forest Was Gone in 50 Years | Why, industry past | Lumber-era history; archive photographs are plentiful and public domain |
+| 8 | The Michigan Town Buried Under a Sand Dune | Under, place | A single-place story; avoids the worn-out "ghost town / abandoned" wording |
+| 9 | What a Ford Worker's $5 Day Bought in Detroit | Everyday past life | Bridges to Option C; prices can be sourced from Bureau of Labor Statistics records |
+| 10 | 10 Michigan Towns That Lost the Most People, Ranked by Census Data | List on a published number | The one list in the first ten, built so that no town is labelled on opinion |
+
+Publish in roughly this order, one every two to three days, and judge the lane after eight to ten videos, not after two: the 40 new channels with a hit and a complete video list had a median of 2 videos over 30,000 views out of 15 uploaded (middle half: 1 to 4).
+
+## What this research cannot tell you
+
+**Sampling bias.** Every channel here was found through YouTube search results for keywords I chose, in relevance order, with US settings, on one day. Channels that search does not surface are missing, and most YouTube views come from the home page and suggested videos, not search. Channels that failed and were deleted are invisible, so hit shares are probably too high rather than too low. Different keywords would have found different channels. The format labels are my own word-pattern rules and misfile some channels; more than half of all channels stayed "mixed / other".
+
+**Views are not watch time.** I can see views, not how long people watched. Every watch-hour figure in this report multiplies views by video length and assumes viewers watch 20 to 35% of a long video. That assumption is mine. A channel with 300,000 views and poor retention can still be short of 4,000 hours, although the margins found here are wide. Views also do not show whether they came from the US, Canada, the UK or Australia; the "country" on a channel is where the owner says they are, not where the audience is.
+
+**Views are not money.** No real earnings figure exists for these specific formats. The pay estimates rest on one company's broad "Education & Science" bucket and on a new-channel cohort across all subjects. Whether YouTube classes a "towns people are leaving" video with education or with entertainment, and what advertisers pay beside it, is unknown.
+
+**Ages are partly estimates.** A channel's "Joined" date is exact, but an account can be created long before its first upload, renamed, or wiped and restarted. Upload ages on channel pages are YouTube's rounded text ("3 weeks ago"); exact dates were read only for new and restarted channels, and only for their latest 15 uploads. Videos that a channel deleted cannot be seen.
+
+**One-day snapshot.** Everything was read on 3 December 2026. There is no history: I cannot see when a video collected its views or when a channel passed 1,000 subscribers, only where it stood that day. December also flatters Christmas and winter topics, which are prominent among the new-channel hits. A format that is breaking out this month can be saturated in three; the copy-rate visible in the titles suggests the US-towns format is being filled quickly.
+
+**Small samples.** Most lane-level figures rest on 10 to 45 channels, and new-channel figures on 6 to 30. The ranges printed beside the percentages are wide for that reason, and most lanes cannot be separated from one another. Only the largest contrasts (US states and towns against the remainder; the 80% struggling share among new channels; the rarity of a 14-day success) are firm. Title-feature rates for rare features rest on a few dozen titles from a handful of channels.
+
+**Rounded and missing numbers.** Channel-page view counts are rounded by YouTube (31K, 1.2M). 56 channels hide subscriber counts. Total views include Shorts.
+
+**Cause and effect.** The title table shows which words appear on videos that beat their own channel's median. It does not show that the words caused it; topic, thumbnail and timing are not measured, and thumbnails were not studied at all.
+
+**Sources I could not open.** The earnings studies and YouTube's policy pages were blocked from this environment, so Steps 1 and 8 rely on search-engine extracts of those pages. Two items need your own check before you rely on them: the reported rise to 8,000 watch hours for new applicants on 1 February 2027, and my reading that a stock AI voice needs no disclosure.
+
+**What nobody can measure from outside.** Whether your scripts and thumbnails will be as good as the channels that broke out, and how YouTube's reviewers will judge an AI-voiced channel in early 2027.
+
+## Where the raw data is
+
+Everything is in the `research/` folder of the repository.
+
+| File | What it holds |
+|---|---|
+| `data/keywords.csv` | The 152 keywords and their 31 lanes |
+| `data/search_pages.csv`, `data/search_results.csv` | Every search page read and every video on it (exact views) |
+| `data/channels.csv` | The 1,348 measured channels: name, link, subscribers, videos, joined date, total views, country |
+| `data/channel_videos.csv` | Their latest long videos (up to 30 each): title, views, upload age, length |
+| `data/young_channel_rss.csv` | Exact upload dates and views for the latest 15 uploads of new and restarted channels |
+| `data/state_check_results.csv` | The 18 extra search pages used to compare states |
+| `data/tables/` | Every table in this report as a CSV, plus longer versions (all new channels, all breakout titles, the full proof lists) |
+| `data/notes/` | Full notes for Step 1 (earnings) and Step 8 (policy), including rejected sources |
+| `scripts/` | The code that collected and analysed the data, numbered in the order it was run |

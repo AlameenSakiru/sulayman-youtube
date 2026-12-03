@@ -14,7 +14,7 @@
 **How to stay safe in each of the three finalist lanes.**
 
 *A. US states, towns and regions.*
-- The main risk is the **template**. The same ten list titles are being run state by state by several operators, sometimes from the same account batch. Channel-level review looks for exactly that. Use the format but not the wording, and give every video research a copycat would not have: named sources, county-level numbers, dates, a map you drew.
+- The main risk is the **template**. The same handful of list titles is being run state by state by several operators, apparently in batches. Channel-level review looks for exactly that. Use the format but not the wording, and give every video research a copycat would not have: named sources, county-level numbers, dates, a map you drew.
 - **Do not label real towns as hated, dangerous, racist or "third-world"** on thin evidence. Titles like these are in the sample and they work, but they single out real communities with claims the video cannot support. That is an advertiser-suitability problem and a fairness problem. If a video ranks places, rank them on a published number (population change, home prices, crime rate per 100,000 from a named source) and say so on screen.
 - **Pictures must be the real place.** A photorealistic AI image of a real town or landmark needs the "altered or synthetic" disclosure and can read as deceptive. Use real photographs, maps and public-domain archive pictures for anything specific; keep AI pictures for clearly illustrative moments and tick the disclosure box when they look real.
 - Fact-check population, price and "people are leaving" claims against the Census Bureau or state data. Wrong numbers about a viewer's home town get noticed.
