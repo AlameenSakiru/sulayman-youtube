@@ -1,4 +1,4 @@
-## Round four. A faster pick that is still rarely copied
+## Round four. A faster pick that is still rarely copied (confirmed as the overall pick in round five)
 
 You rejected the round-three pick (old American industry and machines) as too slow and still a worry for approval, and asked me to research three directions and choose by the numbers: physics and space explainers, everyday life in the past, and Cold War and military machines. This section is that research and it replaces the round-three recommendation.
 
@@ -143,7 +143,7 @@ I avoided names that imitate channels in the sample ("The Entire War", "The Oper
 
 **Title rules, from the tables above:**
 
-1. **Promise the whole story and say how long it takes.** "…Explained in 18 Minutes", "…From Start to Finish". 24% past 10,000 views against 9.2%.
+1. **Promise the whole story**, in your own words. Changed in round five: do not use the "The ENTIRE History of X in N Minutes" formula (24% of such war videos passed 10,000 views against 9.2% for all, but from only 4 channels, and the formula is being cloned across subjects; see round five, section 5).
 2. **Use "Inside the…" for machines** (18.9%; beats its own channel three times over 22.9% of the time).
 3. **Use the other side's view only when you have a real source** (18%).
 4. **Do not open with "Why".** 5.8% on 224 videos.
@@ -151,18 +151,18 @@ I avoided names that imitate channels in the sample ("The Entire War", "The Oper
 6. **Make every video 18 to 24 minutes.** Never under 15.
 7. **Write your own titles.** Before publishing, search the title; if the same wording exists, change it.
 
-**Ten first videos.** None of these titles exists in my data in the same wording. The facts in brackets are from general knowledge and must be verified before scripting.
+**Ten first videos** (five titles reworded in round five so that none uses the cloned "…in N minutes" formula). None of these titles exists in my data in the same wording. The facts in brackets are from general knowledge and must be verified before scripting.
 
-1. **The Cold War From Start to Finish: 1945 to 1991 in 22 Minutes** (the channel's anchor video)
-2. **The Berlin Airlift Explained in 18 Minutes** (June 1948 to September 1949)
+1. **The Cold War From Start to Finish: 1945 to 1991** (the channel's anchor video)
+2. **How the Berlin Airlift Fed a City by Air** (June 1948 to September 1949)
 3. **Inside the SR-71 Blackbird: The Jet Built to Outrun Missiles** (first flew 1964; cruised above Mach 3)
 4. **The Cuban Missile Crisis Explained Day by Day** (thirteen days in October 1962; it ended without fighting)
 5. **Inside a Typhoon-Class Submarine: The Largest Submarine Ever Built** (Soviet, 1980s; no title in my data mentions it)
 6. **What America Found Inside the MiG-25 After a Soviet Pilot Defected** (Viktor Belenko landed in Japan in September 1976)
-7. **The Space Race Explained in 20 Minutes** (Sputnik 1957 to Apollo-Soyuz 1975)
+7. **The Space Race, From Sputnik to the Handshake in Orbit** (Sputnik 1957 to Apollo-Soyuz 1975)
 8. **Inside the B-52: Why a 1950s Bomber Is Still Flying** (in service since 1955)
-9. **The Battle of the Atlantic Explained in 20 Minutes** (1939 to 1945; keep it on convoys, codes and technology)
-10. **How the Aircraft Carrier Replaced the Battleship: The Whole Story in 20 Minutes** (Taranto 1940, Midway 1942)
+9. **The Battle of the Atlantic: Convoys, Codes and U-Boats** (1939 to 1945; keep it on convoys, codes and technology)
+10. **How the Aircraft Carrier Replaced the Battleship** (Taranto 1940, Midway 1942)
 
 **The first 14 days.**
 

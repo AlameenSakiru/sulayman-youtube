@@ -6,11 +6,27 @@ Measured on 3 December 2026 from YouTube's public pages. Every number below is f
 
 **Your Step 0 answers:** audience US, Canada, UK and Australia; AI voice with AI or stock visuals; one video every two to three days; target 1,000 subscribers and 4,000 watch hours. You ticked "no restrictions" together with three subjects to avoid, so I avoided true crime, finance and AI tools, and disasters and tragedy, and measured them only for comparison.
 
-**This report went through four rounds.** Round one compared 31 subject lanes. Round two tested the leading format (channels about one US state) on a larger sample; you set it aside because of the risk that YouTube refuses the channel. Round three picked old American industry and machines; you found it too slow and still worried about approval. Round four researched the three directions you then named, on new data. **The final pick is from round four.** The earlier rounds are kept below as they were written.
+**This report went through five rounds.** Round one compared 31 subject lanes. Round two tested the leading format (channels about one US state); you set it aside because of the risk that YouTube refuses the channel. Round three picked old American industry and machines; you found it too slow. Round four researched three directions you named. Round five measured eight more directions and rated all 13 together. **The pick is from round four and was confirmed in round five.** The earlier rounds are kept below as they were written.
 
 **The pick: a channel that explains wars and military machines from start to finish.** One complete story per video (a war, a crisis, a campaign or a machine) in 18 to 24 minutes, leaning toward the Cold War, with an AI voice over maps and archive film. Working name: "Steel and Strategy".
 
-**Why this one.** Round four measured 653 more channels, with no bot check and no video pages read. With the earlier samples that gives 132 physics and space channels, 138 everyday-life channels and 157 war and military channels.
+**The joint rating (round five).** 3,240 channels measured in all. Points are my rule, set out in round five; only directions with 20 or more new unflagged channels are ranked.
+
+| Rank | Direction | New channels without a risk flag past both thresholds | Copy and flag risk | Your avoid list | Points out of 10 |
+|---|---|---|---|---|---|
+| 1 | **Wars and military machines** | 9 of 67 (13%, range 7 to 24%) | low | partly | **8.5** |
+| 2 | Everyday life in the past | 4 of 46 (9%) | low | fits | 8 |
+| 3 | Countries, maps and geography | 4 of 29 (two of the four are mislabelled) | medium | fits | 7 |
+| 4 | Sleep history | 3 of 53 (6%) | low | fits | 7 |
+| 5 | Physics and space explainers | 3 of 25 | high | fits | 5 |
+| 6 | One US state | 6 of 67 without a flag (54 of 181 with) | high | fits | 5 |
+| 7 | Companies, brands and products | 0 of 21 | low | fits | 5 |
+
+Not ranked because the samples are too small or were drawn differently: old industry and machines, ancient history, inventions and technology, earth and prehistoric life, psychology, mythology.
+
+**No direction meets all your criteria.** The one nothing meets is 14 days: of 116 channels two weeks old or younger, across every direction, one was past both thresholds, and it is a Christmas channel in December.
+
+**Why the pick, against the two other directions you named in round four:**
 
 | | Wars and military machines | Physics and space | Everyday life in the past | One US state (round two) |
 |---|---|---|---|---|
@@ -30,7 +46,7 @@ Measured on 3 December 2026 from YouTube's public pages. Every number below is f
 - **It is slower than the one-state format** (30% of new channels), which is the one with the copying problem.
 
 **How to run it** (details in round four).
-- **Titles:** promise the whole story and its length ("…Explained in 18 Minutes": 24% of such videos passed 10,000 views against 9.2% for all), "Inside the…" for machines (18.9%), the other side's view when you have a real source (18%). Do not open with "Why" (5.8%).
+- **Titles:** one complete story per video, "Inside the…" for machines (18.9% of such videos passed 10,000 views against 9.2% for all), the other side's view when you have a real source (18%). Do not open with "Why" (5.8%). **Do not use the "The ENTIRE History of X in N Minutes" formula:** round five found 118 channels built on it, 65 of them under three months old, with 25.3% of titles copied.
 - **Length:** 18 to 24 minutes. Under 15 minutes almost never works (2.2%).
 - **Views needed:** about 280,000 for 1,000 subscribers (range 170,000 to 450,000).
 - **Your "avoid" list:** war history touches disasters and tragedy, which you asked me to avoid. Keep to machines, strategy, espionage and crises that ended without fighting.
@@ -40,4 +56,4 @@ Measured on 3 December 2026 from YouTube's public pages. Every number below is f
 - **Pay:** the $10.22 figure is the median for the broad Education & Science category in one 300-channel study; no published figure exists for military history. New small channels in their first six months had a median RPM of $0.88 to $1.40, or about $3.46 with mostly US viewers.
 - **Two things to check yourself** because I could not open the source pages: the reported rise in the watch-hour threshold to 8,000 for new applicants on 1 February 2027, and whether a stock AI voice needs the AI disclosure box (my reading is that it does not).
 
-The sections below follow your nine steps as first measured, then "Round two" (the one-state format, set aside), "Round three" (the industry format, set aside), "Round four" (the final recommendation, names, title rules and ten video ideas), and "What this research cannot tell you".
+The sections below follow your nine steps as first measured, then "Round two" (the one-state format, set aside), "Round three" (the industry format, set aside), "Round four" (the final recommendation, names, title rules and ten video ideas), "Round five" (all 13 directions rated together), and "What this research cannot tell you".

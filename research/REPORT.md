@@ -6,11 +6,27 @@ Measured on 3 December 2026 from YouTube's public pages. Every number below is f
 
 **Your Step 0 answers:** audience US, Canada, UK and Australia; AI voice with AI or stock visuals; one video every two to three days; target 1,000 subscribers and 4,000 watch hours. You ticked "no restrictions" together with three subjects to avoid, so I avoided true crime, finance and AI tools, and disasters and tragedy, and measured them only for comparison.
 
-**This report went through four rounds.** Round one compared 31 subject lanes. Round two tested the leading format (channels about one US state) on a larger sample; you set it aside because of the risk that YouTube refuses the channel. Round three picked old American industry and machines; you found it too slow and still worried about approval. Round four researched the three directions you then named, on new data. **The final pick is from round four.** The earlier rounds are kept below as they were written.
+**This report went through five rounds.** Round one compared 31 subject lanes. Round two tested the leading format (channels about one US state); you set it aside because of the risk that YouTube refuses the channel. Round three picked old American industry and machines; you found it too slow. Round four researched three directions you named. Round five measured eight more directions and rated all 13 together. **The pick is from round four and was confirmed in round five.** The earlier rounds are kept below as they were written.
 
 **The pick: a channel that explains wars and military machines from start to finish.** One complete story per video (a war, a crisis, a campaign or a machine) in 18 to 24 minutes, leaning toward the Cold War, with an AI voice over maps and archive film. Working name: "Steel and Strategy".
 
-**Why this one.** Round four measured 653 more channels, with no bot check and no video pages read. With the earlier samples that gives 132 physics and space channels, 138 everyday-life channels and 157 war and military channels.
+**The joint rating (round five).** 3,240 channels measured in all. Points are my rule, set out in round five; only directions with 20 or more new unflagged channels are ranked.
+
+| Rank | Direction | New channels without a risk flag past both thresholds | Copy and flag risk | Your avoid list | Points out of 10 |
+|---|---|---|---|---|---|
+| 1 | **Wars and military machines** | 9 of 67 (13%, range 7 to 24%) | low | partly | **8.5** |
+| 2 | Everyday life in the past | 4 of 46 (9%) | low | fits | 8 |
+| 3 | Countries, maps and geography | 4 of 29 (two of the four are mislabelled) | medium | fits | 7 |
+| 4 | Sleep history | 3 of 53 (6%) | low | fits | 7 |
+| 5 | Physics and space explainers | 3 of 25 | high | fits | 5 |
+| 6 | One US state | 6 of 67 without a flag (54 of 181 with) | high | fits | 5 |
+| 7 | Companies, brands and products | 0 of 21 | low | fits | 5 |
+
+Not ranked because the samples are too small or were drawn differently: old industry and machines, ancient history, inventions and technology, earth and prehistoric life, psychology, mythology.
+
+**No direction meets all your criteria.** The one nothing meets is 14 days: of 116 channels two weeks old or younger, across every direction, one was past both thresholds, and it is a Christmas channel in December.
+
+**Why the pick, against the two other directions you named in round four:**
 
 | | Wars and military machines | Physics and space | Everyday life in the past | One US state (round two) |
 |---|---|---|---|---|
@@ -30,7 +46,7 @@ Measured on 3 December 2026 from YouTube's public pages. Every number below is f
 - **It is slower than the one-state format** (30% of new channels), which is the one with the copying problem.
 
 **How to run it** (details in round four).
-- **Titles:** promise the whole story and its length ("…Explained in 18 Minutes": 24% of such videos passed 10,000 views against 9.2% for all), "Inside the…" for machines (18.9%), the other side's view when you have a real source (18%). Do not open with "Why" (5.8%).
+- **Titles:** one complete story per video, "Inside the…" for machines (18.9% of such videos passed 10,000 views against 9.2% for all), the other side's view when you have a real source (18%). Do not open with "Why" (5.8%). **Do not use the "The ENTIRE History of X in N Minutes" formula:** round five found 118 channels built on it, 65 of them under three months old, with 25.3% of titles copied.
 - **Length:** 18 to 24 minutes. Under 15 minutes almost never works (2.2%).
 - **Views needed:** about 280,000 for 1,000 subscribers (range 170,000 to 450,000).
 - **Your "avoid" list:** war history touches disasters and tragedy, which you asked me to avoid. Keep to machines, strategy, espionage and crises that ended without fighting.
@@ -40,7 +56,7 @@ Measured on 3 December 2026 from YouTube's public pages. Every number below is f
 - **Pay:** the $10.22 figure is the median for the broad Education & Science category in one 300-channel study; no published figure exists for military history. New small channels in their first six months had a median RPM of $0.88 to $1.40, or about $3.46 with mostly US viewers.
 - **Two things to check yourself** because I could not open the source pages: the reported rise in the watch-hour threshold to 8,000 for new applicants on 1 February 2027, and whether a stock AI voice needs the AI disclosure box (my reading is that it does not).
 
-The sections below follow your nine steps as first measured, then "Round two" (the one-state format, set aside), "Round three" (the industry format, set aside), "Round four" (the final recommendation, names, title rules and ten video ideas), and "What this research cannot tell you".
+The sections below follow your nine steps as first measured, then "Round two" (the one-state format, set aside), "Round three" (the industry format, set aside), "Round four" (the final recommendation, names, title rules and ten video ideas), "Round five" (all 13 directions rated together), and "What this research cannot tell you".
 
 ## Step 1. What pays (real earnings, not advertiser bids)
 
@@ -1409,7 +1425,7 @@ Three lists and seven single stories. I left out mine and factory disasters beca
 
 **If you want this tested as hard as the one-state format was,** the way to do it without the bot-check problem is a YouTube Data API key (free from Google), which your original brief named as the preferred route. With one I can measure several hundred channels of this kind.
 
-## Round four. A faster pick that is still rarely copied
+## Round four. A faster pick that is still rarely copied (confirmed as the overall pick in round five)
 
 You rejected the round-three pick (old American industry and machines) as too slow and still a worry for approval, and asked me to research three directions and choose by the numbers: physics and space explainers, everyday life in the past, and Cold War and military machines. This section is that research and it replaces the round-three recommendation.
 
@@ -1692,7 +1708,7 @@ I avoided names that imitate channels in the sample ("The Entire War", "The Oper
 
 **Title rules, from the tables above:**
 
-1. **Promise the whole story and say how long it takes.** "…Explained in 18 Minutes", "…From Start to Finish". 24% past 10,000 views against 9.2%.
+1. **Promise the whole story**, in your own words. Changed in round five: do not use the "The ENTIRE History of X in N Minutes" formula (24% of such war videos passed 10,000 views against 9.2% for all, but from only 4 channels, and the formula is being cloned across subjects; see round five, section 5).
 2. **Use "Inside the…" for machines** (18.9%; beats its own channel three times over 22.9% of the time).
 3. **Use the other side's view only when you have a real source** (18%).
 4. **Do not open with "Why".** 5.8% on 224 videos.
@@ -1700,18 +1716,18 @@ I avoided names that imitate channels in the sample ("The Entire War", "The Oper
 6. **Make every video 18 to 24 minutes.** Never under 15.
 7. **Write your own titles.** Before publishing, search the title; if the same wording exists, change it.
 
-**Ten first videos.** None of these titles exists in my data in the same wording. The facts in brackets are from general knowledge and must be verified before scripting.
+**Ten first videos** (five titles reworded in round five so that none uses the cloned "…in N minutes" formula). None of these titles exists in my data in the same wording. The facts in brackets are from general knowledge and must be verified before scripting.
 
-1. **The Cold War From Start to Finish: 1945 to 1991 in 22 Minutes** (the channel's anchor video)
-2. **The Berlin Airlift Explained in 18 Minutes** (June 1948 to September 1949)
+1. **The Cold War From Start to Finish: 1945 to 1991** (the channel's anchor video)
+2. **How the Berlin Airlift Fed a City by Air** (June 1948 to September 1949)
 3. **Inside the SR-71 Blackbird: The Jet Built to Outrun Missiles** (first flew 1964; cruised above Mach 3)
 4. **The Cuban Missile Crisis Explained Day by Day** (thirteen days in October 1962; it ended without fighting)
 5. **Inside a Typhoon-Class Submarine: The Largest Submarine Ever Built** (Soviet, 1980s; no title in my data mentions it)
 6. **What America Found Inside the MiG-25 After a Soviet Pilot Defected** (Viktor Belenko landed in Japan in September 1976)
-7. **The Space Race Explained in 20 Minutes** (Sputnik 1957 to Apollo-Soyuz 1975)
+7. **The Space Race, From Sputnik to the Handshake in Orbit** (Sputnik 1957 to Apollo-Soyuz 1975)
 8. **Inside the B-52: Why a 1950s Bomber Is Still Flying** (in service since 1955)
-9. **The Battle of the Atlantic Explained in 20 Minutes** (1939 to 1945; keep it on convoys, codes and technology)
-10. **How the Aircraft Carrier Replaced the Battleship: The Whole Story in 20 Minutes** (Taranto 1940, Midway 1942)
+9. **The Battle of the Atlantic: Convoys, Codes and U-Boats** (1939 to 1945; keep it on convoys, codes and technology)
+10. **How the Aircraft Carrier Replaced the Battleship** (Taranto 1940, Midway 1942)
 
 **The first 14 days.**
 
@@ -1729,6 +1745,205 @@ I avoided names that imitate channels in the sample ("The Entire War", "The Oper
 | War and military is the fastest of the three | 14 of 88 against 5 of 64 and 5 of 57; chance alone gives this about 1 time in 8 | Moderate |
 | "Whole story" titles work best inside it | 24% of 104 videos, from 4 channels | Moderate to low |
 | A new channel reaches both thresholds in 14 days | 1 of 17 | It is unlikely; high confidence in that |
+| YouTube approves the channel | Not measured | Unknown |
+
+## Round five. Every direction rated together
+
+You asked for one more round of research, all the candidates rated together, and the overall best chosen, ideally one that meets every criterion.
+
+**Result: no direction meets every criterion, and the round-four pick stays on top.** Wars and military machines explained from start to finish scores highest of the directions with enough data. The criterion nothing meets is 14 days. This round also changes one piece of my title advice.
+
+### What I collected
+
+- **Eight directions I had not tested in depth:** countries, maps and geography; companies, brands and products; ancient history and human origins; earth, oceans and prehistoric life; mythology and legends; psychology and human behaviour; sleep history; inventions and everyday technology.
+- **Why these:** some are where fast new channels had turned up in the earlier samples outside the directions already tested; the others are common faceless subjects I had never measured.
+- **Pages:** 160 search pages (10 search phrases per direction, each read in the default ranking and with newest uploads requested, as in round four), then 629 channels and the exact upload dates of 330 of them. Search and channel pages only.
+- **No bot check.** The channel reading stopped once on a dropped network connection after 253 channels. A single test page came back normal, so I resumed the same run.
+- **The analysis now covers 3,240 English channels.**
+- **Sample sizes are uneven.** A channel counts toward a direction only when half or more of its titles match that direction's word list. That leaves between 26 and 188 channels per new direction, so several are too thin to rank.
+
+### 1. The 14-day goal, across everything measured
+
+| Channel age (days since it was created) | Channels | …with 1,000 subscribers | …past both thresholds | 95% range |
+|---|---|---|---|---|
+| 14 or less | 116 | 1 | 1 | 0 to 5% |
+| 21 or less | 219 | 8 | 7 | 2 to 6% |
+| 30 or less | 376 | 14 | 12 | 2 to 5% |
+| 45 or less | 676 | 61 | 54 | 6 to 10% |
+
+- **Of 116 channels two weeks old or younger, one is past both thresholds**, and it is a Christmas channel in December.
+- **Of 219 channels three weeks old or younger, seven are.** Two of the seven are war and military channels (AWM Cold War and Battle Calendar). The others: one finance channel, one Christmas channel, two channels about US places, and one channel that puts Carl Jung's name on its videos.
+- **This is why I cannot give you a direction that meets the 14-day criterion.** Across 13 directions and 3,240 channels it happens about once in a hundred.
+
+### 2. Speed
+
+"Both thresholds" means 1,000 subscribers and an estimated 4,000 watch hours (views times length, **assuming** 20% of each video is watched).
+
+| Direction | Channels | New channels | …past both thresholds | Share % | 95% range % | Aged 21 days or less | …past both | Aged 45 days or less | …past both  | Youngest past both (days) | Youngest past both with no flag (days) | New channels with a 30,000+ video, % | New channels with a typical video under 1,000 views, % |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Wars and military machines | 157 | 88 | 14 | 16 | 10-25 | 19 | 2 | 56 | 8 | 15 | 15 | 21 | 76 |
+| Everyday life in the past | 138 | 57 | 5 | 9 | 4-19 | 9 | 1 | 37 | 1 | 11 | 11 | 14 | 86 |
+| Countries, maps and geography | 154 | 59 | 7 | 12 | 6-23 | 12 | 0 | 40 | 3 | 34 | 42 | 16 | 81 |
+| Sleep history (1 to 3 hour narrations) | 188 | 77 | 4 | 5 | 2-13 | 10 | 0 | 46 | 0 | 49 | 49 | 0 | 98 |
+| Physics and space explainers | 132 | 64 | 5 | 8 | 3-17 | 10 | 0 | 42 | 4 | 34 | 37 | 18 | 82 |
+| One US state | 369 | 181 | 54 | 30 | 24-37 | 31 | 1 | 98 | 12 | 18 | 37 | 38 | 51 |
+| Companies, brands and products | 64 | 30 | 1 | 3 | 1-17 | 8 | 0 | 18 | 0 | 81 |  | 9 | 91 |
+| Old industry and machines | 92 | 18 | 5 | 28 | 12-51 | 1 | 0 | 7 | 1 | 28 | 28 | 25 | 58 |
+| Ancient history and human origins | 35 | 12 | 2 | 17 | 5-45 | 2 | 0 | 7 | 0 | 57 | 66 | 10 | 90 |
+| Inventions and everyday technology | 36 | 13 | 1 | 8 | 1-33 | 3 | 0 | 7 | 0 | 66 | 66 | 10 | 90 |
+| Earth, oceans and prehistoric life | 55 | 18 | 5 | 28 | 12-51 | 1 | 0 | 8 | 1 | 27 | 61 | 33 | 60 |
+| Psychology and human behaviour | 50 | 18 | 4 | 22 | 9-45 | 2 | 1 | 10 | 2 | 16 | 45 | 27 | 73 |
+| Mythology and legends | 26 | 9 | 0 | 0 | 0-30 | 3 | 0 | 8 | 0 |  |  | 0 | 100 |
+
+- **Among the new directions, earth, oceans and prehistoric life looks fastest (5 of 18 new channels) and psychology next (4 of 18).** Both are small samples, and in both most of the fast channels carry a risk flag (next section).
+- **Countries, maps and geography: 7 of 59 (12%).** No channel under 34 days old was past the thresholds (0 of 25 aged 30 days or less).
+- **Companies and brands (1 of 30), mythology (0 of 9), inventions and technology (1 of 13) and sleep history (4 of 77) are slow.** Among sleep-history channels with 30 videos or fewer, none of the 53 new ones has a 30,000-view video.
+
+### 3. Views and subscribers
+
+| Direction | Small active channels | …with a 50,000+ video, % | 95% range % | Recent videos on small channels | …past 10,000 views, % | Subscribers per 100 views (new channels with 50,000+ views) | …channels in that figure | Views for 1,000 subscribers | Median video length (min) |
+|---|---|---|---|---|---|---|---|---|---|
+| Wars and military machines | 131 | 18 | 13-26 | 2,018 | 9.2 | 0.36 | 25 | 280,000 | 27.4 |
+| Everyday life in the past | 111 | 22 | 15-30 | 1,731 | 9.9 | 0.42 | 9 | 236,000 | 26.1 |
+| Countries, maps and geography | 112 | 21 | 14-29 | 1,682 | 11.5 | 0.3 | 16 | 331,000 | 22.5 |
+| Sleep history (1 to 3 hour narrations) | 156 | 9 | 5-14 | 2,440 | 5 | 0.76 | 5 | 132,000 | 112.5 |
+| Physics and space explainers | 99 | 14 | 9-22 | 1,746 | 5.4 | 0.52 | 13 | 192,000 | 24.7 |
+| One US state | 354 | 35 | 30-40 | 5,566 | 24.9 | 0.49 | 87 | 205,000 | 24.2 |
+| Companies, brands and products | 51 | 10 | 4-21 | 766 | 7.6 | 0.66 | 3 | 151,000 | 26 |
+| Old industry and machines | 61 | 36 | 25-49 | 1,028 | 18.6 | 0.28 | 7 | 354,000 | 22.1 |
+| Ancient history and human origins | 23 | 13 | 5-32 | 319 | 10 | 0.23 | 2 | 434,000 | 18.7 |
+| Inventions and everyday technology | 27 | 15 | 6-32 | 353 | 8.8 | 0.66 | 1 | 152,000 | 26.7 |
+| Earth, oceans and prehistoric life | 35 | 37 | 23-54 | 443 | 21.4 | 0.36 | 7 | 278,000 | 24.8 |
+| Psychology and human behaviour | 39 | 13 | 6-27 | 711 | 5.3 | 0.75 | 6 | 134,000 | 26.5 |
+| Mythology and legends | 18 | 22 | 9-45 | 250 | 20.4 |  | 0 |  | 19.9 |
+
+- Psychology and sleep history convert viewers to subscribers best (about 0.75 per 100 views), but on 6 and 5 channels.
+- Geography converts worst of the larger samples (0.30, so about 330,000 views for 1,000 subscribers).
+
+### 4. Approval risk
+
+Same four flags as round four, with two additions: more names of well-known speakers on the "real person" list, and sighting-style claims ("Geologists just found what … is hiding", "they saw a 110-foot megalodon") counted with news claims.
+
+| Direction | Long-video titles | Titles found word for word on another channel, % | Sharing 6 words in a row, % | Channels with 3+ copied titles, % | A real person's name in 20%+ of titles, % | Discovery, news or sighting claims in 20%+ of titles, % | Flooding uploads, % | Any flag, % | New channels with any flag, % | Channels created in the last 92 days, % |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Wars and military machines | 2,877 | 1 | 6.7 | 2 | 0 | 1 | 15 | 17 | 24 | 56 |
+| Everyday life in the past | 2,584 | 1.6 | 13.7 | 4 | 0 | 1 | 9 | 14 | 19 | 41 |
+| Countries, maps and geography | 2,856 | 6.6 | 21.8 | 13 | 0 | 2 | 18 | 32 | 51 | 38 |
+| Sleep history (1 to 3 hour narrations) | 3,495 | 0.8 | 23.2 | 2 | 0 | 1 | 15 | 17 | 31 | 41 |
+| Physics and space explainers | 2,636 | 8.8 | 29.6 | 23 | 14 | 13 | 18 | 48 | 61 | 48 |
+| One US state | 6,329 | 46 | 66.7 | 63 | 0 | 0 | 5 | 66 | 63 | 49 |
+| Companies, brands and products | 1,190 | 0.7 | 10.6 | 2 | 0 | 0 | 14 | 16 | 30 | 47 |
+| Old industry and machines | 2,169 | 0.2 | 6 | 0 | 0 | 2 | 3 | 5 | 22 | 20 |
+| Ancient history and human origins | 601 | 2.2 | 12.1 | 3 | 0 | 0 | 17 | 20 | 33 | 34 |
+| Inventions and everyday technology | 644 | 0 | 5 | 0 | 0 | 0 | 17 | 17 | 38 | 36 |
+| Earth, oceans and prehistoric life | 1,036 | 1.3 | 11.6 | 4 | 0 | 16 | 11 | 31 | 39 | 33 |
+| Psychology and human behaviour | 1,071 | 4.1 | 17 | 6 | 14 | 0 | 8 | 26 | 28 | 36 |
+| Mythology and legends | 502 | 3 | 9.2 | 12 | 0 | 0 | 15 | 27 | 33 | 35 |
+
+- **The fast channels in earth, oceans and prehistoric life are mostly the risky kind.** Of its 5 new channels past both thresholds, two use the cloned title "Geologists Just Found What [place] Is Hiding" and one publishes invented megalodon sightings. Without flagged channels it is 2 of 11.
+- **Psychology is the same story.** Three of its four fast channels are flagged (Carl Jung's name on every video, or flooding). Without them it is 1 of 13.
+- **Geography carries more copying than it first appears:** 6.6% of titles copied word for word and 51% of its new channels flagged.
+
+**The new channels past both thresholds in the eight new directions:**
+
+| Direction | Channel | Days since created | Videos | Subscribers | Total views | Any risk flag | Best-viewed titles |
+|---|---|---|---|---|---|---|---|
+| Ancient history and human origins | [Rome Retold](https://www.youtube.com/channel/UCr_360VzoGQQ78_XzFzH9ww) | 57 | 49 | 1,080 | 730,250 | yes | What Did Enslaved Romans Actually Do All Day? // Why Was It So Hard to Live a Long Life in Ancient Rome? |
+| Ancient history and human origins | [Roman Notebook](https://www.youtube.com/channel/UChRlYZYhuxXU6087ey2Fmew) | 66 | 24 | 3,370 | 1,078,409 |  | 10 Roman Army Punishments Soldiers Feared More Than Death // How Rome Fed 100,000 Soldiers During War |
+| Companies, brands and products | [The Human Enigma](https://www.youtube.com/channel/UC_sMDptwCagGk9gsCY_QA5w) | 81 | 14 | 3,550 | 535,842 | yes | 12 Smartest People in History – The Last One Will Blow Your Mind // 12 Richest People in History -  The Last One Will Blow Your Mind |
+| Countries, maps and geography | [Epoch History](https://www.youtube.com/channel/UCyipZE9KDDxjMis9vwzvH4g) | 34 | 33 | 2,420 | 97,146 | yes | The Entire History of Ukraine in 46 Minutes  // The Entire History of Israel in 40 Minutes  |
+| Countries, maps and geography | [Way Back Stories](https://www.youtube.com/channel/UCIUaDPizOd8KZBKr-HifVnQ) | 35 | 27 | 1,340 | 430,979 | yes | 15 Forgotten Singaporean Shops We Still Miss // 15 Forgotten Singaporean Snacks Only 70s and 80s Kids Remember |
+| Countries, maps and geography | [Global Life Documentary](https://www.youtube.com/channel/UC74gny-AcyZKKFCXz6tHF4w) | 42 | 13 | 7,060 | 1,532,147 |  | This is life in Iceland / The Strange Laws of the World’s Most Peaceful Nation / 4K Documentary // The Strange Laws of the World's Happiest Country /  |
+| Countries, maps and geography | [Where People Live](https://www.youtube.com/channel/UCML7wqmhkYz4SOH5af17esA) | 49 | 64 | 1,430 | 541,950 | yes | Living in Zambia / How People Live in the Land of 72 Tribes and Zero Wars in Africa / 4K Travel // Living in Cameroon / How People Live in Africa's Le |
+| Countries, maps and geography | [Behind the Map](https://www.youtube.com/channel/UCKHNb5Zo1zQXIDCpAmpREsg) | 52 | 32 | 1,830 | 696,826 |  | Chile Should Be Poor..  Here’s Why It Isn’t? // Why Is Greece Poor? It Owns the World’s Biggest Fleet |
+| Countries, maps and geography | [History Miscalculated](https://www.youtube.com/channel/UC-cd39W3COnh4ZXSlM2_0rA) | 69 | 26 | 4,510 | 1,533,762 |  | How Every Country Teaches World War II // What Every Army Thought of American Soldiers |
+| Countries, maps and geography | [NihoNix](https://www.youtube.com/channel/UCRTgNfI8u-Y3wmIq6FlrhuQ) | 82 | 52 | 7,470 | 2,282,631 |  | Japan's Nissan DROP A BOMBSHELL New Engine Will Destroy the Entire Electric Vehicle Industry! // Japan’s Latest Technology Could Replace Air Condition |
+| Earth, oceans and prehistoric life | [Bedrock Radar](https://www.youtube.com/channel/UCb-UZDAJ0ZGHttbuduavJqA) | 27 | 18 | 1,140 | 316,389 | yes | Geologists Just Found What Arizona’s Superstition Mountains Are Hiding // Geologists Just Found What Mount St. Helens Is Hiding |
+| Earth, oceans and prehistoric life | [The Geological Files](https://www.youtube.com/channel/UCZOH-Enti51XqPnabMF4kJw) | 48 | 34 | 4,890 | 1,699,996 | yes | Geologists Just Found What Western North Carolina Is Hiding // Something About Niagara Falls No Longer Makes Sense |
+| Earth, oceans and prehistoric life | [The Animals World](https://www.youtube.com/channel/UCJXl-w31nDbVd5WKM5L-leQ) | 61 | 20 | 2,570 | 815,889 |  | The Only Three Predators That Orcas Actively Avoid // Why the Papuan Jungle is Deadlier Than the Congo |
+| Earth, oceans and prehistoric life | [Harold Deep Sea](https://www.youtube.com/channel/UC-c7giWt_HgCT8j-EnLhPog) | 66 | 10 | 1,670 | 256,268 | yes | They Saw a 110-Foot Megalodon Off New Zealand — And Not One Crew Would Go Back Out // Drone Pilot Filmed the BIGGEST Megalodon Ever Recorded... It Was |
+| Earth, oceans and prehistoric life | [Beforelands](https://www.youtube.com/channel/UC-YFlrVo6KYJT3wdIitGXKw) | 90 | 34 | 1,260 | 99,591 |  | The Entire Age of Dinosaurs (As We Know It) / Prehistoric Documentary // Cretaceous Period: When Dinosaurs Ruled for the Last Time / Full Documentary |
+| Inventions and everyday technology | [Exploded Works](https://www.youtube.com/channel/UCbtcMFuRIpCfgLI9rHwRCXw) | 66 | 20 | 20,300 | 3,087,807 |  | How a Plane Works (3D Animation) // How the Internet Actually Works (3D Animation) |
+| Psychology and human behaviour | [JUNG MIND](https://www.youtube.com/channel/UCkRTzWrPw-TdJG5HMaETyTw) | 16 | 12 | 2,010 | 309,911 | yes | What A Healed Empath Actually Becomes Not What You Think / CARL JUNG // Why You Suddenly Feel Nothing For People You Once Loved // CARL JUNG |
+| Psychology and human behaviour | [Machiavellian Wealth Code](https://www.youtube.com/channel/UCh9wERKbcfn-SoTaeZj0fMg) | 45 | 18 | 2,280 | 292,428 |  | 8 Brutal Rules of Wealth the Rich Don't Want You to Know — Machiavelli // Why Intelligent Men Stay Poor While Average Men Get Rich — Machiavelli |
+| Psychology and human behaviour | [Kindle Meridian](https://www.youtube.com/channel/UC7bt2dKcgtIlbBVCHXfbEaA) | 47 | 25 | 7,920 | 338,635 | yes | Carl Jung Explained Who You Become After Being Rejected // Carl Jung Explained Who You Become After Being Betrayed |
+| Psychology and human behaviour | [Stoic Everyday](https://www.youtube.com/channel/UCAuKNWPSYx21i--EL6i31vg) | 50 | 49 | 2,930 | 121,058 | yes | Force Yourself to Be Consistent, Everything Falls Into Place / STOICISM // When You Focus on Yourself & Stay Silent, Everything Falls Into Place // St |
+| Sleep history (1 to 3 hour narrations) | [The Drowsy Chronicle](https://www.youtube.com/channel/UC-OasZ4zkY86zqS6QDUfr-Q) | 49 | 29 | 1,240 | 33,444 |  | WHAT REALLY HAPPENED When Victorian Ladies Fell for Their Servants / Boring History for Sleep // Boring History For Sleep / How Medieval PEASANTS Surv |
+| Sleep history (1 to 3 hour narrations) | [Sleepy Quiet Historian](https://www.youtube.com/channel/UClNq-P2k7NowmhK5ZOoAK9Q) | 72 | 47 | 6,110 | 613,579 |  | How People Slept Inside a Medieval Tower in Winter / History for Sleep // What Life Was Like Living ON Medieval London Bridge, 1350 / History for Slee |
+| Sleep history (1 to 3 hour narrations) | [Sleepy Lost World](https://www.youtube.com/channel/UCUd4r3dx7qISkHklC_oB16w) | 86 | 64 | 8,120 | 1,071,869 | yes | Life Inside a 1750 Colonial Farmhouse During the Hardest Winter / History for Sleep // How an Ordinary Family Survived the Great Blizzard of 1888 / Hi |
+| Sleep history (1 to 3 hour narrations) | [PesoArt](https://www.youtube.com/channel/UCkGklWQv-JYN7r_DSru_I1Q) | 91 | 44 | 1,680 | 244,967 |  | The Goddess Who Punished the Gods Themselves / Nemesis / Greek Mythology for Sleep // Every Witch in Greek Myth / Hecate, Circe, Medea, Lamia & Empusa |
+
+Two of the four unflagged geography channels in that list do not really belong there: History Miscalculated is a war-history channel ("What Every Army Thought of American Soldiers") and NihoNix publishes Japanese technology hype. That leaves 2 of 29 for unflagged geography channels.
+
+### 5. A correction to round four: the "ENTIRE history in N minutes" wording is being cloned
+
+While reading the new channels I found the same title formula across many subjects, so I measured it as a format of its own: channels where 40% or more of the titles promise a whole history in a stated time ("The ENTIRE History of … in 20 Minutes").
+
+| Channels built on this wording | Created in the last 92 days | …past both thresholds | 95% range % | …with a typical video under 1,000 views, % | Titles found word for word on another channel, % | Channels with 3+ copied titles, % | New channels with any flag, % |
+|---|---|---|---|---|---|---|---|
+| 118 | 65 | 6 | 4-19 | 92 | 25.3 | 42 | 60 |
+
+- **118 channels are built on this wording and 65 of them are under three months old.** Sixteen of the new ones have look-alike names of the form "[made-up word] History" (Ziro History, Zeno History, Rivo History, Orda History, Yuro History).
+- **25.3% of their titles exist word for word on another channel**, and 92% of the new ones with 30 videos or fewer have a typical video under 1,000 views. Only 6 of 65 are past both thresholds.
+- **In round four this was the strongest title family inside the war direction** (24% of such videos passed 10,000 views, from only 4 channels). The wider picture is that the wording itself is now a crowded template.
+- **Changed advice:** keep the idea (one complete story per video, with the length stated if you like), but do not use the "The ENTIRE History of X in N Minutes" formula, and do not use the same title shape on every upload. This lowers the chance of looking like one of the clones. I cannot measure whether it costs views.
+
+### 6. The joint rating
+
+The measured columns come from the tables above. **The points are my rule**, written out in full so you can change the thresholds and re-rank:
+
+- **Speed (0 to 4):** the share of new channels *without a risk flag* that are past both thresholds. 20% or more = 4; 12 to 19% = 3; 8 to 11% = 2; 3 to 7% = 1. I use unflagged channels because that is how you would run yours.
+- **Risk (0 to 3):** low (under 5% of titles copied and under 25% of channels flagged) = 3; high (8% or more copied, or 45% or more flagged) = 0; otherwise 2.
+- **Your avoid list (0 to 1):** fits = 1; partly = 0.5.
+- **Evidence (0 to 2):** 40 or more new unflagged channels = 2; 20 to 39 = 1; fewer = 0.
+- **A direction is ranked only with 20 or more new unflagged channels, sampled the same way.** The others are listed with their points but not ranked, because their speed score rests on one to four channels.
+
+| Rank | Direction | Round | New channels without a risk flag | …past both thresholds | Share % | 95% range % | Speed (0-4) | Copy and flag risk | Risk (0-3) | Your avoid list | Avoid (0-1) | Evidence (0-2) | Points out of 10 | Status |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | Wars and military machines | four | 67 | 9 | 13 | 7-24 | 3 | low | 3 | partly | 0.5 | 2 | 8.5 | ranked |
+| 2 | Everyday life in the past | four | 46 | 4 | 9 | 3-20 | 2 | low | 3 | fits | 1 | 2 | 8 | ranked |
+| 3 | Countries, maps and geography | five | 29 | 4 | 14 | 5-31 | 3 | medium | 2 | fits | 1 | 1 | 7 | ranked |
+| 4 | Sleep history (1 to 3 hour narrations) | five | 53 | 3 | 6 | 2-15 | 1 | low | 3 | fits | 1 | 2 | 7 | ranked |
+| 5 | Physics and space explainers | four | 25 | 3 | 12 | 4-30 | 3 | high | 0 | fits | 1 | 1 | 5 | ranked |
+| 6 | One US state | two | 67 | 6 | 9 | 4-18 | 2 | high | 0 | fits | 1 | 2 | 5 | ranked |
+| 7 | Companies, brands and products | five | 21 | 0 | 0 | 0-15 | 0 | low | 3 | fits | 1 | 1 | 5 | ranked |
+|  | Old industry and machines | three | 14 | 4 | 29 | 12-55 | 4 | low | 3 | fits | 1 | 0 | 8 | not ranked: sampled differently |
+|  | Ancient history and human origins | five | 8 | 1 | 12 | 2-47 | 3 | low | 3 | fits | 1 | 0 | 7 | not ranked: under 20 new unflagged channels |
+|  | Inventions and everyday technology | five | 8 | 1 | 12 | 2-47 | 3 | low | 3 | fits | 1 | 0 | 7 | not ranked: under 20 new unflagged channels |
+|  | Earth, oceans and prehistoric life | five | 11 | 2 | 18 | 5-48 | 3 | medium | 2 | fits | 1 | 0 | 6 | not ranked: under 20 new unflagged channels |
+|  | Psychology and human behaviour | five | 13 | 1 | 8 | 1-33 | 1 | medium | 2 | fits | 1 | 0 | 4 | not ranked: under 20 new unflagged channels |
+|  | Mythology and legends | five | 6 | 0 | 0 | 0-39 | 0 | medium | 2 | fits | 1 | 0 | 3 | not ranked: under 20 new unflagged channels |
+
+- **1. Wars and military machines: 8.5.** Best speed among directions with full evidence (9 of 67, range 7 to 24%), low copying, largest sample. It loses half a point because war history touches your avoid list.
+- **2. Everyday life in the past: 8.** Fits the avoid list fully, slower (4 of 46), and part of its recent speed is Christmas traffic.
+- **3. Countries, maps and geography: 7.** The table gives it 4 of 29, but two of those four are mislabelled (section 4), so its true speed is lower. More copying, and the slowest starts.
+- **4. Sleep history: 7.** Rarely copied but slow (3 of 53), and each video is one to three hours long.
+- **Physics and space, and the one-state format, score 5** because of copying and flags.
+- **Not ranked, worth knowing:** old industry and machines scores 8 on 14 channels from a differently drawn sample (round three). Earth and prehistoric life, ancient history, and inventions and technology each rest on 8 to 11 unflagged new channels. Any of these could be tested on a larger sample; none shows a faster start than war and military.
+
+### 7. Does the pick meet your criteria?
+
+| Criterion | Wars and military machines |
+|---|---|
+| Monetization-level numbers in 14 days | **No.** 1 of 17 channels had 1,000 subscribers within 14 days of first upload. No direction does better on real evidence. |
+| 1,000 subscribers and 4,000 hours | Possible: 9 of 67 unflagged new channels inside three months (13%, range 7 to 24%). |
+| Low approval risk | Lowest copying of the ranked directions except sleep history (1.0% of 2,877 titles; it was 0.9% in round four, before the new titles were added to the comparison). Approval itself is unmeasured. |
+| Avoid true crime, finance and AI tools | Yes. |
+| Avoid disasters and tragedy | Partly. Keep to machines, strategy, espionage and crises that ended without fighting. |
+| AI voice with AI or stock visuals | Yes, with maps and credited archive film. |
+| One video every two to three days | Yes. |
+| Audience in the US, Canada, UK and Australia | Not measurable from public pages. |
+
+**If the avoid list matters more to you than speed, take everyday life in the past** (rank 2). It is the only other direction with low risk and full evidence.
+
+### How sure I am
+
+| Claim | Evidence | Confidence |
+|---|---|---|
+| No direction makes 14 days likely | 1 of 116 channels aged 14 days or less, across 13 directions | High |
+| War and military is the best of the directions with enough data | 9 of 67 against 4 of 46, 4 of 29, 3 of 53, 3 of 25; ranges overlap | Moderate |
+| The "ENTIRE history in N minutes" wording is a cloned template | 118 channels, 25.3% of titles copied | High |
+| The unranked directions are worse than the pick | 6 to 14 unflagged new channels each | Low: they are untested, not disproven |
 | YouTube approves the channel | Not measured | Unknown |
 
 ## What this research cannot tell you
@@ -1757,6 +1972,8 @@ I avoided names that imitate channels in the sample ("The Entire War", "The Oper
 
 **Round four has its own limits.** It compared only the three directions you named, so a faster low-copy direction may exist that I did not look at. Channels are assigned to a direction by the words in their titles, which lets in some channels that do not belong (8 of the 138 everyday-life channels are about crime cases, old films or music). The sub-format labels inside the war and military direction are rough, because most of those channels mix several kinds of video. The lead of war and military over the other two directions would appear by chance about one time in eight. The four risk flags (copied titles, real scientists' names, news claims, flooding) are my stand-ins for what YouTube's rules describe; they are not YouTube's verdict, and I still could not read approval status. The age of a channel is exact, but the day it crossed a threshold is not visible. Handle checks show only that no channel answers at that handle today.
 
+**Round five has its own limits.** The eight new directions got 10 search phrases each against 25 in round four, and only channels with half or more of their titles on-topic are counted, so six of them have fewer than 20 new unflagged channels and are not ranked. Not ranked means untested, not ruled out. The word lists put some channels in the wrong direction (two of the four unflagged fast geography channels are really a war-history channel and a technology-hype channel). The points in the joint rating are my own rule, chosen after I had seen the scorecard; the measured columns are printed beside them so you can weigh them differently. Copy rates for the round-four directions moved slightly (war and military from 0.9% to 1.0%) because the new titles were added to the comparison.
+
 **What nobody can measure from outside.** Whether your scripts and thumbnails will be as good as the channels that broke out, and how YouTube's reviewers will judge an AI-voiced channel in early 2027.
 
 ## Where the raw data is
@@ -1780,6 +1997,9 @@ Everything is in the `research/` folder of the repository.
 | `data/r4_channels.csv`, `data/r4_channel_videos.csv` | Round four: the 653 extra channels and their 12,776 listed videos |
 | `data/r4_young_channel_rss.csv` | Round four: exact upload dates and views for 418 of those channels |
 | `data/tables/r4_*.csv`, `r4b_*.csv`, `r4c_*.csv` | Round four tables: the three directions compared, every channel with its direction, sub-format and risk flags, speed by channel age, new channels past both thresholds, and the title families, eras, lengths and top videos inside the war and military direction |
+| `data/r5_search_pages.csv`, `data/r5_search_results.csv` | Round five: the 160 search pages for eight more directions and the 3,180 results on them |
+| `data/r5_channels.csv`, `data/r5_channel_videos.csv`, `data/r5_young_channel_rss.csv` | Round five: the 629 extra channels, their 13,049 listed videos, and exact upload dates for 330 of them |
+| `data/tables/r5_scorecard.csv`, `r5_rating.csv`, `r5_all_channels.csv`, `r5_new_channels_past_both.csv`, `r5_videos.csv` | Round five tables: every direction on one scorecard, the joint rating with its points, all 3,240 channels with direction and risk flags |
 | `data/handle_check.csv` | The channel handles checked and what each returned |
 | `data/tables/` | Every table in this report as a CSV, plus longer versions (all new channels, all breakout titles, the full proof lists) |
 | `data/notes/` | Full notes for Step 1 (earnings) and Step 8 (policy), including rejected sources |

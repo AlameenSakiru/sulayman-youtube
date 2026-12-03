@@ -38,6 +38,7 @@ R5 = {
 }
 SLEEP = "sleep history"
 WHOLE = r"entire (?:history|story)|complete history|full (?:history|story)|whole story|(?:explained|history|story).{0,25}in (?:under )?\d+ minutes|in \d+ minutes"
+SIGHT = r"|megalodon|caught on camera|(?:pilot|crew|divers?|fishermen) (?:filmed|saw|captured)|they saw a|is hiding\b|no longer makes sense"   # sighting and 'geologists just found what X is hiding' claims
 WHOLE_NAME = "FORMAT: 'the whole history of X in N minutes' (any subject)"
 REAL = B.REAL + r"|alan watts|jordan peterson|dolores cannon|joe dispenza|denzel|jim rohn|bob proctor|sadhguru|eckhart tolle|mel robbins|huberman|gabor mat|[|\-–—]\s*carl jung\s*$|warren buffett|morgan freeman"
 P, E, W = "physics and space explainers", "everyday life in the past", "Cold War and military machines"
@@ -68,7 +69,7 @@ def main():
     lvc = M.copy_rates(ch, lv.copy())
     lvc["direction"] = lvc.channel_id.map(ch.set_index("channel_id").direction)
     lvc["real"] = lvc.title.str.contains(REAL, case=False, regex=True)
-    lvc["news"] = lvc.title.str.contains(B.NEWS, case=False, regex=True)
+    lvc["news"] = lvc.title.str.contains(B.NEWS + SIGHT, case=False, regex=True)
     ch["dup_titles"] = ch.channel_id.map(lvc.groupby("channel_id").dup.sum()).fillna(0)
     m = lvc.groupby("channel_id")[["real", "news"]].mean()
     ch = ch.join(m, on="channel_id")
