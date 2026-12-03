@@ -60,9 +60,11 @@ def main():
     y["best_three"] = y.best_three.str.replace(" || ", "<br>", regex=False)
     y["subs_per_100_views"] = y.subs_per_100_views.round(2)
     y["median_length_min"] = y.median_length_min.round(0)
-    y = y[["Channel", "niche", "joined_date", "days_since_joined", "total_videos", "subscribers", "total_views",
+    fm = pd.read_csv(os.path.join(T, "channel_formats.csv")).drop_duplicates("url").set_index("url")["format"]
+    y["format"] = y.url.map(fm).str.replace(r" \(.*\)", "", regex=True)
+    y = y[["Channel", "niche", "format", "joined_date", "days_since_joined", "total_videos", "subscribers", "total_views",
            "subs_per_100_views", "median_length_min", "country", "best_three"]]
-    y.columns = ["Channel", "Found under", "Joined", "Age (days)", "Videos", "Subscribers", "Total views",
+    y.columns = ["Channel", "Found under", "Format (my label)", "Joined", "Age (days)", "Videos", "Subscribers", "Total views",
                  "Subs per 100 views", "Median length (min)", "Country shown", "Best three videos (views, age, length)"]
     md(y, "step4.md")
 
@@ -85,15 +87,77 @@ def main():
     md(c, "step6.md")
 
     a = pd.read_csv(os.path.join(T, "fast_start_by_channel_age.csv"))
-    a.columns = ["Channel age (days since joined)", "Channels", "With 1,000+ subs", "%", "95% range %",
-                 "With 250,000+ total views", "% ", "Median total views", "Median subscribers"]
+    a = a[["channel_age_days", "channels", "with_1000_subs", "pct_1000_subs", "ci95_subs", "est_4000_hours",
+           "both", "pct_both", "ci95_both", "median_long_video_views", "median_subs"]]
+    a.columns = ["Channel age (days since joined)", "Channels measured", "With 1,000+ subs", "%", "95% range %",
+                 "With an estimated 4,000+ watch hours", "With both", "% with both", "95% range % ",
+                 "Median long-video views", "Median subscribers"]
     md(a, "fast_start.md")
 
-    k = pd.read_csv(os.path.join(T, "step7_title_features.csv"))
-    k = k[["feature", "titles_with", "channels_with", "breakouts_with", "breakout_rate_pct", "ci95", "rate_without_pct", "lift_vs_baseline"]]
-    k.columns = ["Title feature", "Titles with it", "Channels using it", "Breakouts", "Breakout rate %", "95% range %",
-                 "Rate without it %", "Rate ÷ baseline"]
-    md(k, "step7.md")
+    for src, dst in [("step7_title_features_promising_lanes.csv", "step7_promising.md"),
+                     ("step7_title_features_us_places.csv", "step7_us_places.md")]:
+        k = pd.read_csv(os.path.join(T, src))
+        k = k[["feature", "titles_with", "channels_with", "breakouts_with", "breakout_rate_pct", "ci95", "rate_without_pct", "lift_vs_baseline"]]
+        k.columns = ["Title feature", "Titles with it", "Channels using it", "Breakouts", "Breakout rate %", "95% range %",
+                     "Rate without it %", "Rate ÷ baseline"]
+        md(k, dst)
+
+    b = pd.read_csv(os.path.join(T, "step7_us_places_breakouts.csv")).head(40)
+    b["Title (word for word)"] = [f"[{t.replace('[', '(').replace(']', ')').replace('|', '/')}](https://www.youtube.com/watch?v={i})" for t, i in zip(b.title, b.video_id)]
+    b["Views"] = b.views.astype(int)
+    b["x channel median"] = b.ratio.round(0).astype(int)
+    b["Channel (subs)"] = [f"{n} ({int(x):,})" for n, x in zip(b.name, b.subscribers)]
+    md(b[["Title (word for word)", "Views", "x channel median", "age_text", "length_text", "Channel (subs)"]].rename(
+        columns={"age_text": "Uploaded", "length_text": "Length"}), "step7_breakouts.md")
+
+    f = pd.read_csv(os.path.join(T, "formats_summary.csv"))
+    f = f[["format", "channels", "small_active", "small_with_50k_video", "breakout_share_pct", "breakout_ci95",
+           "new_le30_videos", "new_with_hit_30k", "hit_share_pct", "hit_ci95", "struggling_share_pct", "median_video_minutes"]]
+    f.columns = ["Format (my label)", "Channels", "Small active", "…with a 50,000+ video", "Share %", "95% range %",
+                 "New channels with ≤ 30 videos", "…with a hit (30,000+)", "Hit share %", "95% range % ",
+                 "Struggling share %", "Median video length (min)"]
+    md(f, "formats.md")
+
+    fin = pd.read_csv(os.path.join(T, "finalists.csv"))
+    labels = [("channels", "Channels measured"), ("small_active", "Small active channels (Step 3 definition)"),
+              ("with_50k_video", "…with a 50,000+ video"), ("breakout_pct", "Small-channel breakout share %"),
+              ("breakout_ci95", "95% range %"), ("new_channels", "New channels (joined ≤ 92 days)"),
+              ("new_le30", "New channels with ≤ 30 videos"), ("new_hit_30k", "…with a hit (30,000+ views)"),
+              ("hit_pct", "New-channel hit share %"), ("hit_ci95", "95% range % "),
+              ("struggling_pct", "New-channel struggling share %"),
+              ("new_at_1000_subs_and_est_4000h", "New channels already at 1,000 subs and an estimated 4,000 hours"),
+              ("pct_new_at_both", "…as % of new channels"),
+              ("subs_per_100_views_median", "Subscribers per 100 views, median (channels under 100K)"),
+              ("subs_per_100_views_p25", "…25th percentile"), ("subs_per_100_views_p75", "…75th percentile"),
+              ("subs_per_100_views_new_median", "…median for new channels"),
+              ("median_video_minutes", "Median video length (min)"),
+              ("small_median_of_median_views", "Typical video of a small channel (median of medians)")]
+    out = pd.DataFrame({"Measure": [l for _, l in labels]})
+    for r in fin.itertuples():
+        out[r.lane] = [getattr(r, k) for k, _ in labels]
+    md(out, "finalists.md")
+
+    sc = pd.read_csv(os.path.join(T, "us_places_state_coverage.csv"))
+    sc.columns = ["State or region", "Dedicated channels in the sample", "…under 20K subs", "…new (≤ 92 days)", "…small with a 50,000+ video"]
+    md(sc, "state_coverage.md")
+
+    import glob
+    for pth in glob.glob(os.path.join(T, "proof_*.csv")):
+        d = pd.read_csv(pth).head(16)
+        rows = []
+        for r in d.itertuples():
+            vids = []
+            for item in str(r.best_videos).split(" || ")[:3]:
+                m = item.rsplit(" https://", 1)
+                txt = m[0].replace("[", "(").replace("]", ")").replace("|", "/")
+                vids.append(f"[{txt}](https://{m[1]})" if len(m) == 2 else txt)
+            rows.append({"Channel": link(r.channel, r.url), "Joined": r.joined, "Age (days)": int(r.age_days),
+                         "Subscribers": int(r.subscribers), "Videos": int(r.total_videos), "Total views": int(r.total_views),
+                         "Subs per 100 views": r.subs_per_100_views,
+                         "Est. watch hours (20%-35% watched)": f"{int(r.est_hours_low):,} to {int(r.est_hours_high):,}",
+                         "Best three videos (views, upload age, length)": "<br>".join(vids)})
+        md(pd.DataFrame(rows), os.path.basename(pth).replace(".csv", ".md"))
+
     print("wrote", sorted(os.listdir(G)))
 
 

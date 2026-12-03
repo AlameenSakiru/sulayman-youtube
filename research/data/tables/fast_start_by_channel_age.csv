@@ -1,5 +1,5 @@
-channel_age_days,channels,with_1000_subs,pct_1000_subs,ci95_subs,with_250k_total_views,pct_250k_views,median_total_views,median_subs
-0-14,20,1,5.0,1-24,0,0.0,269.0,2.0
-15-30,60,4,7.0,3-16,6,10.0,2021.0,8.0
-31-61,106,16,15.0,10-23,16,15.0,8249.5,37.0
-62-92,44,6,14.0,6-27,10,23.0,15810.0,42.0
+channel_age_days,channels,with_1000_subs,pct_1000_subs,ci95_subs,est_4000_hours,pct_est_4000_hours,both,pct_both,ci95_both,median_long_video_views,median_subs
+0-14,33,1,3.0,1-15,1,3.0,1,3.0,1-15,81.0,2.5
+15-30,84,5,6.0,3-13,7,8.0,4,5.0,2-12,446.5,9.0
+31-61,150,24,16.0,11-23,40,27.0,21,14.0,9-20,2760.0,37.0
+62-92,68,20,29.0,20-41,23,34.0,18,26.0,17-38,8157.5,94.0

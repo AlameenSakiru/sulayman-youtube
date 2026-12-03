@@ -1,0 +1,7 @@
+lane,channels,small_active,with_50k_video,breakout_pct,breakout_ci95,new_channels,new_le30,new_hit_30k,hit_pct,hit_ci95,struggling_pct,new_at_1000_subs_and_est_4000h,pct_new_at_both,subs_per_100_views_median,subs_per_100_views_p25,subs_per_100_views_p75,subs_per_100_views_new_median,n_conv,n_conv_new,median_video_minutes,small_median_of_median_views
+"A. US states, towns and regions",96,73,32,44.0,33-55,29,22,7,32.0,16-53,68.0,8,28.0,0.42,0.3,0.59,0.42,66,17,24.0,544.0
+"B. Industry, machines and megaprojects",95,64,22,34.0,24-47,20,14,3,21.0,8-48,64.0,5,25.0,0.3,0.21,0.53,0.31,71,14,22.0,869.0
+C. Everyday life in past decades,58,42,12,29.0,17-44,22,19,5,26.0,12-49,68.0,3,14.0,0.32,0.29,0.65,0.31,37,10,26.0,296.25
+(alt) Science and space explainers,27,13,5,38.0,18-64,6,3,2,67.0,21-94,33.0,2,33.0,0.44,0.39,0.8,0.88,15,3,26.0,626.0
+(alt) keyword lane: science,65,37,15,41.0,26-57,20,14,5,36.0,16-61,64.0,5,25.0,0.44,0.34,0.61,0.57,37,9,29.0,451.0
+(ref) every other measured channel,1029,524,112,21.0,18-25,257,201,26,13.0,9-18,84.0,26,10.0,0.43,0.26,0.71,0.35,498,87,25.0,167.0
