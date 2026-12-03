@@ -29,7 +29,10 @@ STATES = ["Michigan", "Ohio", "Pennsylvania", "Tennessee", "Georgia", "North Car
           "Arizona", "Minnesota", "Missouri", "Illinois", "New York", "Alabama", "Indiana", "Virginia",
           "Texas", "California", "Wisconsin", "Washington state", "Oregon", "Iowa", "Oklahoma", "Kentucky",
           "South Carolina", "Louisiana", "Massachusetts", "New Jersey", "Maryland", "Kansas", "Arkansas",
-          "Montana", "Maine", "West Virginia"]
+          "Montana", "Maine", "West Virginia",
+          # the remaining 16 states, added in a second run so that all 50 are covered
+          "Alaska", "Connecticut", "Delaware", "Hawaii", "Idaho", "Mississippi", "Nebraska", "Nevada",
+          "New Hampshire", "New Mexico", "North Dakota", "Rhode Island", "South Dakota", "Utah", "Vermont", "Wyoming"]
 MI_TOPICS = ["Great Lakes documentary", "Lake Superior", "Lake Michigan history", "Upper Peninsula Michigan",
              "Detroit history", "Michigan history", "Great Lakes freighter", "Great Lakes ships history",
              "Michigan geology", "Mackinac", "Michigan copper mining history", "Detroit auto industry history"]

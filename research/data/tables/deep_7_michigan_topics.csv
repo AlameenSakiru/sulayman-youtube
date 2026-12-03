@@ -1,0 +1,25 @@
+query,variant,videos,channels,median_views,pct_10k,pct_50k,pct_under_1k
+Lake Superior,month_long,20,15,21169.5,60.0,15.0,25.0
+Detroit history,month_long,20,17,17268.0,55.0,30.0,35.0
+Michigan history,month_long,20,17,4752.0,45.0,25.0,35.0
+Upper Peninsula Michigan,month_long,20,16,2683.0,35.0,10.0,35.0
+Great Lakes documentary,month_long,20,18,1977.0,35.0,10.0,35.0
+Mackinac,month_long,20,16,1124.0,25.0,5.0,50.0
+Great Lakes ships history,month_long,20,19,861.5,35.0,15.0,50.0
+Michigan geology,month_long,20,19,399.5,15.0,10.0,65.0
+Michigan copper mining history,month_long,20,19,372.5,15.0,5.0,75.0
+Lake Michigan history,month_long,20,17,253.0,20.0,10.0,65.0
+Great Lakes freighter,month_long,20,16,159.0,25.0,20.0,70.0
+Detroit auto industry history,month_long,20,17,133.5,5.0,0.0,80.0
+Lake Superior,year,20,19,81645.0,100.0,65.0,0.0
+Great Lakes documentary,year,20,15,68840.0,90.0,60.0,0.0
+Lake Michigan history,year,20,17,57528.0,70.0,60.0,15.0
+Michigan history,year,20,18,42877.5,65.0,50.0,25.0
+Detroit history,year,20,14,40709.0,85.0,45.0,5.0
+Mackinac,year,20,11,25176.5,90.0,30.0,0.0
+Upper Peninsula Michigan,year,20,16,19396.5,55.0,30.0,5.0
+Great Lakes freighter,year,20,16,18719.5,60.0,35.0,30.0
+Michigan geology,year,20,16,18569.0,50.0,40.0,35.0
+Great Lakes ships history,year,20,18,13153.5,55.0,30.0,15.0
+Michigan copper mining history,year,20,18,5974.0,40.0,15.0,30.0
+Detroit auto industry history,year,20,14,2352.5,35.0,30.0,30.0

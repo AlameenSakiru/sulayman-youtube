@@ -1,0 +1,14 @@
+topic,videos,channels,median_views,pct_10k,pct_50k,breakout_rate_pct,breakout_ci95
+ALL VIDEOS,5215,319,2100.0,25.7,6.6,20.3,
+towns / cities / places lists,2828,289,1800.0,24.0,6.6,23.2,22-25
+leaving / dying / worst / hated,546,215,3350.0,31.9,9.0,29.1,25-33
+retire / cheap / cost of living,508,152,969.5,11.8,3.3,15.7,13-19
+food and restaurants,447,135,8100.0,45.6,11.4,22.5,19-27
+"land and water (rivers, lakes, geology, beneath)",228,123,1050.0,22.4,6.6,19.9,15-26
+history of a place or building,229,110,2200.0,29.7,7.4,13.0,9-18
+crime / mob / dangerous,288,151,2400.0,30.6,10.8,26.3,21-32
+starts with Why,170,78,3900.0,35.9,8.8,24.1,18-31
+starts with How,100,55,4000.0,37.0,9.0,15.3,10-24
+hidden / secret / nobody talks about,197,116,2300.0,29.4,5.6,13.6,9-19
+strange / weird / forbidden,147,114,6300.0,41.5,15.0,32.4,25-41
+numbered list,2981,292,1900.0,25.4,7.0,21.9,20-24
