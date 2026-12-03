@@ -49,6 +49,16 @@ TOPICS = {
 }
 
 
+def names_state(title, st):
+    """True when the title names this state (and 'Virginia' is not part of 'West Virginia', 'Kansas' not part of 'Arkansas')."""
+    rest = title
+    for s in ORDER:
+        if s == st:
+            return bool(SPAT[s].search(rest))
+        rest = SPAT[s].sub(" ", rest)
+    return False
+
+
 def assign_state(titles):
     titles = [t for t in titles if isinstance(t, str) and t]
     if len(titles) < 3:
@@ -227,7 +237,7 @@ def main():
         rows = []
         for (grp, var), g in s[(s.group != "Michigan topics") & s.views.notna()].groupby(["group", "variant"]):
             st = grp.replace(" state", "")
-            g = g[g.title.str.contains(st, case=False, regex=False)].drop_duplicates("video_id")
+            g = g[g.title.fillna("").map(lambda t: names_state(t, st))].drop_duplicates("video_id")
             if len(g):
                 rows.append({"state": st, "variant": var, "videos": len(g), "channels": g.channel_id.nunique(),
                              "median_views": g.views.median(), "pct_10k": round(100 * (g.views >= 10000).mean(), 0),

@@ -2,7 +2,11 @@ state,variant,videos,channels,median_views,pct_10k,pct_50k
 Alabama,history,12,7,5630.5,33.0,8.0
 Alabama,towns_new,19,9,2879.0,37.0,11.0
 Alabama,why,20,13,12445.5,60.0,15.0
-Arizona,history,19,17,316.0,26.0,16.0
+Alaska,history,20,18,531.0,35.0,20.0
+Alaska,towns,18,17,172.0,17.0,11.0
+Alaska,towns_new,18,18,130.0,11.0,11.0
+Alaska,why,20,20,875.5,40.0,20.0
+Arizona,history,18,17,364.0,28.0,17.0
 Arizona,towns_new,20,10,14022.5,50.0,10.0
 Arizona,why,20,14,15289.5,50.0,30.0
 Arkansas,history,17,11,648.0,18.0,12.0
@@ -15,13 +19,28 @@ California,why,20,13,14842.0,55.0,35.0
 Colorado,history,11,9,342.0,9.0,0.0
 Colorado,towns_new,20,12,3453.5,25.0,10.0
 Colorado,why,18,17,3393.5,33.0,17.0
-Florida,history,15,9,8756.0,47.0,13.0
+Connecticut,history,12,11,667.0,25.0,8.0
+Connecticut,towns,19,6,512.0,21.0,0.0
+Connecticut,towns_new,19,6,751.0,21.0,0.0
+Connecticut,why,19,13,1087.0,26.0,5.0
+Delaware,history,16,15,120.5,12.0,6.0
+Delaware,towns_new,20,7,121.5,10.0,0.0
+Delaware,why,19,13,155.0,16.0,11.0
+Florida,history,14,9,7620.5,43.0,14.0
 Florida,towns_new,20,13,9720.0,50.0,25.0
 Florida,why,19,14,14439.0,53.0,26.0
 Georgia,history,16,14,265.0,19.0,12.0
 Georgia,towns,20,8,1972.0,30.0,5.0
 Georgia,towns_new,20,11,1773.5,30.0,5.0
 Georgia,why,20,13,5749.0,25.0,0.0
+Hawaii,history,17,17,98.0,18.0,6.0
+Hawaii,towns,17,9,1040.0,24.0,0.0
+Hawaii,towns_new,17,10,511.0,18.0,0.0
+Hawaii,why,20,20,89.0,20.0,15.0
+Idaho,history,16,15,280.0,12.0,6.0
+Idaho,towns,20,11,510.5,5.0,0.0
+Idaho,towns_new,19,9,1153.0,5.0,0.0
+Idaho,why,18,15,944.5,11.0,11.0
 Illinois,history,16,13,3330.5,44.0,19.0
 Illinois,towns_new,20,11,11675.5,50.0,10.0
 Illinois,why,17,9,6906.0,47.0,6.0
@@ -43,7 +62,7 @@ Kentucky,why,20,17,19510.0,70.0,30.0
 Louisiana,history,18,15,688.0,39.0,22.0
 Louisiana,towns,20,11,8187.0,45.0,15.0
 Louisiana,towns_new,20,12,15124.5,55.0,30.0
-Louisiana,why,20,12,14444.5,65.0,30.0
+Louisiana,why,19,11,11759.0,63.0,26.0
 Maine,history,16,13,987.0,6.0,0.0
 Maine,towns,19,13,806.0,26.0,0.0
 Maine,towns_new,15,10,1239.0,33.0,0.0
@@ -62,6 +81,10 @@ Michigan,why,20,18,9610.0,45.0,20.0
 Minnesota,history,11,9,935.0,36.0,18.0
 Minnesota,towns_new,20,6,15363.0,55.0,20.0
 Minnesota,why,20,15,14912.0,55.0,20.0
+Mississippi,history,17,16,53981.0,65.0,53.0
+Mississippi,towns,20,13,9389.0,45.0,15.0
+Mississippi,towns_new,20,12,9389.0,45.0,15.0
+Mississippi,why,19,16,37614.0,74.0,42.0
 Missouri,history,15,14,314.0,7.0,0.0
 Missouri,towns_new,19,8,7255.0,47.0,5.0
 Missouri,why,19,12,12954.0,53.0,16.0
@@ -69,16 +92,35 @@ Montana,history,18,16,481.5,17.0,11.0
 Montana,towns,19,10,642.0,5.0,0.0
 Montana,towns_new,18,10,658.0,6.0,0.0
 Montana,why,19,16,646.0,21.0,11.0
+Nebraska,history,13,12,1372.0,23.0,8.0
+Nebraska,towns,19,5,7582.0,32.0,0.0
+Nebraska,towns_new,19,5,7582.0,32.0,0.0
+Nebraska,why,19,11,10808.0,53.0,11.0
+Nevada,history,18,11,875.0,22.0,6.0
+Nevada,towns,20,10,15529.0,65.0,10.0
+Nevada,towns_new,20,10,12612.5,60.0,10.0
+New Hampshire,history,4,4,7017.5,50.0,0.0
+New Hampshire,towns,14,8,178.5,7.0,0.0
+New Hampshire,towns_new,14,8,178.5,7.0,0.0
+New Hampshire,why,16,15,295.5,31.0,6.0
 New Jersey,history,18,17,466.0,33.0,11.0
 New Jersey,towns,17,12,517.0,12.0,0.0
 New Jersey,towns_new,19,13,284.0,11.0,0.0
 New Jersey,why,18,13,20639.5,83.0,33.0
+New Mexico,history,12,10,5141.0,42.0,17.0
+New Mexico,towns,20,9,6247.0,45.0,10.0
+New Mexico,towns_new,20,8,3458.5,30.0,10.0
+New Mexico,why,19,10,27135.0,68.0,32.0
 New York,history,15,14,981.0,40.0,27.0
 New York,towns_new,17,12,1455.0,35.0,18.0
 New York,why,18,14,194422.0,94.0,78.0
 North Carolina,history,9,8,11037.0,56.0,22.0
 North Carolina,towns_new,19,13,1427.0,26.0,11.0
 North Carolina,why,18,16,40812.0,78.0,50.0
+North Dakota,history,7,7,88.0,14.0,0.0
+North Dakota,towns,15,10,171.0,0.0,0.0
+North Dakota,towns_new,14,9,169.0,0.0,0.0
+North Dakota,why,19,18,136.0,21.0,5.0
 Ohio,history,19,14,35515.0,84.0,37.0
 Ohio,towns_new,20,15,11208.0,55.0,20.0
 Ohio,why,20,18,5459.5,40.0,15.0
@@ -93,19 +135,35 @@ Oregon,why,19,16,10966.0,53.0,5.0
 Pennsylvania,history,15,15,366.0,20.0,20.0
 Pennsylvania,towns_new,18,10,16992.0,61.0,22.0
 Pennsylvania,why,19,14,2568.0,42.0,21.0
+Rhode Island,history,8,8,4878.0,25.0,25.0
+Rhode Island,towns,17,10,2192.0,18.0,6.0
+Rhode Island,towns_new,17,10,2192.0,18.0,6.0
+Rhode Island,why,18,15,6369.0,28.0,11.0
 South Carolina,history,16,8,23356.0,81.0,19.0
 South Carolina,towns,19,11,4973.0,32.0,5.0
 South Carolina,towns_new,19,12,4620.0,21.0,5.0
 South Carolina,why,19,16,16718.0,74.0,42.0
+South Dakota,history,12,7,367.5,33.0,17.0
+South Dakota,towns,20,7,4243.0,40.0,10.0
+South Dakota,towns_new,20,6,2029.5,30.0,5.0
+South Dakota,why,19,12,9188.0,47.0,11.0
 Tennessee,history,15,10,1252.0,20.0,13.0
 Tennessee,towns_new,20,12,738.0,20.0,10.0
 Tennessee,why,19,15,6295.0,32.0,16.0
 Texas,history,19,15,17804.0,53.0,37.0
 Texas,towns_new,19,13,9267.0,47.0,26.0
 Texas,why,18,13,20514.5,61.0,39.0
-Virginia,history,12,12,28771.0,58.0,42.0
-Virginia,towns_new,19,12,32969.0,79.0,32.0
-Virginia,why,20,13,23989.5,75.0,30.0
+Utah,history,15,15,171.0,20.0,7.0
+Utah,towns,18,10,6713.5,39.0,11.0
+Utah,towns_new,20,10,2629.5,35.0,10.0
+Utah,why,20,14,2042.0,30.0,15.0
+Vermont,history,15,10,2514.0,40.0,13.0
+Vermont,towns,19,13,667.0,32.0,5.0
+Vermont,towns_new,20,15,633.5,30.0,5.0
+Vermont,why,17,15,3695.0,41.0,29.0
+Virginia,history,8,8,4839.5,38.0,38.0
+Virginia,towns_new,13,7,15482.0,69.0,23.0
+Virginia,why,14,7,13502.5,64.0,29.0
 Washington,history,17,13,2787.0,35.0,29.0
 Washington,towns,19,8,11955.0,53.0,16.0
 Washington,towns_new,19,10,9717.0,47.0,16.0
@@ -118,3 +176,7 @@ Wisconsin,history,15,8,6462.0,33.0,27.0
 Wisconsin,towns,20,11,5059.5,35.0,10.0
 Wisconsin,towns_new,20,11,5062.0,35.0,10.0
 Wisconsin,why,20,13,7885.0,40.0,10.0
+Wyoming,history,16,15,132.5,12.0,6.0
+Wyoming,towns,20,7,2294.5,5.0,0.0
+Wyoming,towns_new,20,7,2294.5,5.0,0.0
+Wyoming,why,18,15,666.5,6.0,0.0

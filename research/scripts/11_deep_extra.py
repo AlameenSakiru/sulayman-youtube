@@ -172,6 +172,34 @@ def main():
           "| population vs video median:", round(ok.population_m.rank().corr(ok.video_median_views.rank()), 2),
           "| new per million vs video median:", round(ok.new_per_million_people.rank().corr(ok.video_median_views.rank()), 2), "| states", len(ok))
 
+    # i. states scored on four separate measures (videos of new channels, and three kinds of search page)
+    sr = pd.read_csv(os.path.join(DATA, "deep_search_results.csv"))
+    sr = sr[(sr.group != "Michigan topics") & sr.views.notna()].copy()
+    sr["state"] = sr.group.str.replace(" state", "")
+    sr = sr[[D.names_state(str(t), st) for st, t in zip(sr.state, sr.title)]].drop_duplicates(["state", "video_id"])
+    pool = sr.groupby("state").agg(page_videos=("views", "size"), page_channels=("channel_id", "nunique"), page_median=("views", "median"),
+                                   page_pct_10k=("views", lambda x: round(100 * (x >= 10000).mean())))
+    tw = sr[sr.variant.isin(["towns", "towns_new"])].groupby("state").views.median().rename("towns_pages_median")
+    wy = sr[sr.variant == "why"].groupby("state").views.median().rename("why_page_median")
+    hi = sr[sr.variant == "history"].groupby("state").views.median().rename("history_page_median")
+    sc = tg.set_index("state").join(pool, how="outer").join(tw).join(wy).join(hi)
+    sc["population_m"] = [POP.get(s) for s in sc.index]
+    sc.loc[sc.videos_by_new_channels.fillna(0) < 20, "video_median_views"] = np.nan   # too few videos to use
+    sc["score"] = sc[["video_median_views", "page_median", "towns_pages_median", "why_page_median"]].rank(pct=True).mean(axis=1).round(2)
+    sc = sc.sort_values("score", ascending=False)
+    sc.to_csv(os.path.join(OUT, "deep2_i_state_scores.csv"))
+    okk = sc.dropna(subset=["video_median_views", "page_median"])
+    print("\nI state scores; rank correlation new-channel video median vs search-page median:",
+          round(okk.video_median_views.rank().corr(okk.page_median.rank()), 2), "states", len(okk))
+    print(sc[["population_m", "explainer_channels", "new_channels", "new_at_both", "videos_by_new_channels", "video_median_views", "page_videos",
+              "page_channels", "page_median", "page_pct_10k", "towns_pages_median", "why_page_median", "history_page_median", "score"]].to_string())
+    vt = v[v.channel_id.isin(new.channel_id) & (v.length_sec >= 480) & v.views.notna()].copy()
+    vt["lv"] = np.log10(vt.views.clip(lower=1))
+    vt["state"] = vt.channel_id.map(new.set_index("channel_id").state)
+    tot = ((vt.lv - vt.lv.mean()) ** 2).mean()
+    print("   share of the spread in (log) views: between states", round(((vt.groupby("state").lv.transform("mean") - vt.lv.mean()) ** 2).mean() / tot, 2),
+          "| between channels", round(((vt.groupby("channel_id").lv.transform("mean") - vt.lv.mean()) ** 2).mean() / tot, 2), "| videos", len(vt))
+
     # h. topics in new explainer channels
     topics = dict(D.TOPICS)
     topics["numbered list"] = D.LIST.pattern

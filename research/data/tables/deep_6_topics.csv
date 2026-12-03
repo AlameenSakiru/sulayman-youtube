@@ -1,14 +1,14 @@
 topic,videos,channels,median_views,pct_10k,pct_50k,breakout_rate_pct,breakout_ci95
-ALL VIDEOS,5215,319,2100.0,25.7,6.6,20.3,
-towns / cities / places lists,2828,289,1800.0,24.0,6.6,23.2,22-25
-leaving / dying / worst / hated,546,215,3350.0,31.9,9.0,29.1,25-33
-retire / cheap / cost of living,508,152,969.5,11.8,3.3,15.7,13-19
-food and restaurants,447,135,8100.0,45.6,11.4,22.5,19-27
-"land and water (rivers, lakes, geology, beneath)",228,123,1050.0,22.4,6.6,19.9,15-26
-history of a place or building,229,110,2200.0,29.7,7.4,13.0,9-18
-crime / mob / dangerous,288,151,2400.0,30.6,10.8,26.3,21-32
-starts with Why,170,78,3900.0,35.9,8.8,24.1,18-31
-starts with How,100,55,4000.0,37.0,9.0,15.3,10-24
-hidden / secret / nobody talks about,197,116,2300.0,29.4,5.6,13.6,9-19
-strange / weird / forbidden,147,114,6300.0,41.5,15.0,32.4,25-41
-numbered list,2981,292,1900.0,25.4,7.0,21.9,20-24
+ALL VIDEOS,5867,367,2000.0,24.4,6.0,19.9,
+towns / cities / places lists,3200,334,1600.0,22.9,6.1,23.2,22-25
+leaving / dying / worst / hated,598,244,3100.0,30.9,8.2,29.7,26-34
+retire / cheap / cost of living,559,166,935.0,12.0,3.0,16.6,14-20
+food and restaurants,505,159,6900.0,43.2,10.3,22.1,19-26
+"land and water (rivers, lakes, geology, beneath)",293,135,1000.0,18.8,5.1,19.4,15-25
+history of a place or building,247,122,1800.0,29.6,6.9,12.4,9-17
+crime / mob / dangerous,331,178,2100.0,29.6,9.7,25.5,21-31
+starts with Why,180,84,3900.0,35.0,8.3,23.3,18-30
+starts with How,111,63,3200.0,34.2,9.0,13.9,9-22
+hidden / secret / nobody talks about,216,133,2200.0,28.7,5.1,13.5,9-19
+strange / weird / forbidden,160,125,6150.0,40.6,13.8,32.2,25-40
+numbered list,3317,337,1800.0,24.5,6.5,21.6,20-23

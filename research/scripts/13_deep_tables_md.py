@@ -84,6 +84,36 @@ def main():
     m["variant"] = m.variant.replace({"month_long": "this month, over 20 min", "year": "this year, any length"})
     m.columns = ["Search", "Filter", "Videos", "Channels", "Median views", "% with 10,000+", "% with 50,000+", "% under 1,000"]
     md(m, "deep_michigan_topics.md")
+    c = pd.read_csv(os.path.join(T, "deep5_state_choice.csv"))
+    c = c[c.recent_with_5_videos >= 4]
+    c = c[["state", "population_m", "one_state_channels", "started_recently", "recent_with_5_videos", "typical_video_2000_plus",
+           "share_2000_plus_pct", "median_of_typical_video", "recent_at_both", "search_page_median", "search_page_pct_10k", "score_4_measures"]]
+    c.columns = ["State", "People (millions)", "One-state channels found", "…started recently", "…with 5+ long videos",
+                 "…whose typical video has 2,000+ views", "Share %", "Median typical video (views)", "Recent channels at both thresholds",
+                 "Search pages: median views", "Search pages: % with 10,000+", "Score on four measures (0 to 1)"]
+    md(c, "deep_state_choice.md")
+
+    g = pd.read_csv(os.path.join(T, "deep5_family_gaps_shortlist.csv"))
+    g = g[["family", "all_states_videos", "all_states_median", "all_states_pct_10k", "Oregon: videos", "Oregon: best views",
+           "Washington: videos", "Washington: best views"]]
+    g.columns = ["Video idea (title family)", "Videos, all states", "Median views, all states", "% with 10,000+, all states",
+                 "Oregon: videos so far", "Oregon: best so far (views)", "Washington: videos so far", "Washington: best so far (views)"]
+    md(g, "deep_gaps.md")
+
+    x = pd.read_csv(os.path.join(T, "deep2_explainer_channels.csv"))
+    x = x[x.state.isin(["Oregon", "Washington", "Michigan"]) & (x.new | x.restarted)].sort_values(["state", "days_since_joined"])
+    x = pd.DataFrame({"State": x.state, "Channel": [link(n, u) for n, u in zip(x.name, x.url)], "Days since joined": x.days_since_joined.astype(int),
+                      "Videos": x.total_videos.astype(int), "Subscribers": x.subscribers, "Total views": x.total_views,
+                      "Typical video (views)": x.median_views_listed, "Best video (views)": x.max_views_listed,
+                      "Numbered lists, % of titles": (100 * x.list_share).round(0)})
+    md(x, "deep_channels_three_states.md")
+
+    s9 = pd.read_csv(os.path.join(T, "deep2_i_state_scores.csv")).head(12)
+    s9 = s9[["state", "population_m", "videos_by_new_channels", "video_median_views", "page_videos", "page_median", "page_pct_10k",
+             "towns_pages_median", "why_page_median", "score"]]
+    s9.columns = ["State", "People (millions)", "Videos by new channels", "…median views", "Search-page videos naming the state",
+                  "…median views ", "…% with 10,000+", "Towns pages: median", "'Why' page: median", "Score (0 to 1)"]
+    md(s9, "deep_state_scores.md")
     print("deeper-pass fragments written")
 
 
