@@ -16,7 +16,7 @@ import urllib.parse
 sys.path.insert(0, os.path.dirname(__file__))
 from ytlib import BotCheck, fetch, initial_data, parse_age_days, parse_count, parse_length, text_of, walk
 
-DATA = os.path.join(os.path.dirname(__file__), "..", "data")
+DATA = os.environ.get("YT_DATA_DIR") or os.path.join(os.path.dirname(__file__), "..", "data")
 VARIANTS = {"month_long": "EgYIBBABGAI%3D", "year": "EgQIBRAB"}
 RES = os.path.join(DATA, "search_results.csv")
 PAGES = os.path.join(DATA, "search_pages.csv")

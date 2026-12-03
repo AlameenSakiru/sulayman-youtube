@@ -8,7 +8,7 @@ import sys
 import numpy as np
 import pandas as pd
 
-DATA = os.path.join(os.path.dirname(__file__), "..", "data")
+DATA = os.environ.get("YT_DATA_DIR") or os.path.join(os.path.dirname(__file__), "..", "data")
 OUT = os.path.join(DATA, "tables")
 os.makedirs(OUT, exist_ok=True)
 pd.set_option("display.width", 250, "display.max_columns", 40, "display.max_rows", 400,

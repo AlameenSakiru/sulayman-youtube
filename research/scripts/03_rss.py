@@ -10,7 +10,7 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from ytlib import BotCheck, fetch
 
-DATA = os.path.join(os.path.dirname(__file__), "..", "data")
+DATA = os.environ.get("YT_DATA_DIR") or os.path.join(os.path.dirname(__file__), "..", "data")
 OUT = os.path.join(DATA, "young_channel_rss.csv")
 COLS = ["channel_id", "video_id", "title", "published", "days_ago", "views_exact", "fetched_at"]
 

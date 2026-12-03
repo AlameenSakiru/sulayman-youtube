@@ -18,7 +18,7 @@ from collections import Counter, defaultdict
 sys.path.insert(0, os.path.dirname(__file__))
 from ytlib import BotCheck, fetch, initial_data, parse_age_days, parse_count, parse_length, walk
 
-DATA = os.path.join(os.path.dirname(__file__), "..", "data")
+DATA = os.environ.get("YT_DATA_DIR") or os.path.join(os.path.dirname(__file__), "..", "data")
 CH = os.path.join(DATA, "channels.csv")
 VID = os.path.join(DATA, "channel_videos.csv")
 BASELINE = {"true_crime", "finance", "ai_tools", "disasters"}  # user asked to avoid these
